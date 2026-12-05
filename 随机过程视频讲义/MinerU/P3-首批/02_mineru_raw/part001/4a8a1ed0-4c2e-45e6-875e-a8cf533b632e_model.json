@@ -1,0 +1,656 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.003,
+                0.0,
+                0.247,
+                0.038
+            ],
+            "angle": 0,
+            "content": "二、平稳过程的功率谱密度"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.108,
+                0.105,
+                0.22,
+                0.148
+            ],
+            "angle": 0,
+            "content": "\\(X(t) = \\{x(t)\\mid x(t)\\)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.002,
+                0.105,
+                0.592,
+                0.206
+            ],
+            "angle": 0,
+            "content": "随机过程 \\(X(t) = \\{x(t) | x(t)\\) 是样本函数 \\(\\}\\) 的任一样本 \\(x(t)\\) 是一个确定的功率信号，它的功率谱密度为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.103,
+                0.224,
+                0.486,
+                0.306
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {x} (f) \\stackrel {\\text {def}} {=} \\lim _ {T \\to + \\infty} \\frac {\\left| X _ {T} (f) \\right| ^ {2}}{T} (\\text {其中} X _ {T} (f) \\xleftarrow {F T} x (t) G _ {T} (t))\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.038,
+                0.324,
+                0.376,
+                0.36
+            ],
+            "angle": 0,
+            "content": "【定义】将所有样本的功率谱的统计平均，即",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.177,
+                0.373,
+                0.447,
+                0.469
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {X} (f) \\stackrel {\\text { def }} {=} E \\left\\{P _ {x} (f) \\right\\} = \\lim _ {T \\rightarrow + \\infty} \\frac {E \\left\\{\\left| X _ {T} (f) \\right| ^ {2} \\right\\}}{T}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.002,
+                0.498,
+                0.255,
+                0.536
+            ],
+            "angle": 0,
+            "content": "称为随机过程  \\( X(t) \\)  的功率谱密度。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.003,
+                0.558,
+                0.593,
+                0.714
+            ],
+            "angle": 0,
+            "content": "该定义相当直观，但用它来计算功率谱却很难。那如何方便地求一个随机过程的功率谱 \\(P_{X}(f)\\) 呢？对于确定性功率信号 \\(x(t)\\) 有 \\(P_{x}(f) \\xleftarrow{FT} R_{xx}(\\tau)\\) 。其实这种关系对平稳随机过程同样成立。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.038,
+                0.732,
+                0.471,
+                0.772
+            ],
+            "angle": 0,
+            "content": "【定理】（维纳辛钦定理）平稳过程有： \\( R_{X}(\\tau)\\xleftarrow{FT}P_{X}(f) \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.033,
+                0.792,
+                0.282,
+                0.829
+            ],
+            "angle": 0,
+            "content": "由维纳辛钦定理，可有以下结论：",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.011,
+                0.846,
+                0.363,
+                0.897
+            ],
+            "angle": 0,
+            "content": "(1) 平稳过程的平均功率  \\( R_{X}(0)=\\int_{-\\infty}^{+\\infty}P_{X}(f)df \\) ;",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.01,
+                0.91,
+                0.488,
+                0.947
+            ],
+            "angle": 0,
+            "content": "(2) 各态历经过程的任一样本函数的功率谱等于过程的功率谱;",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.012,
+                0.966,
+                0.27,
+                1.0
+            ],
+            "angle": 0,
+            "content": "(3) \\(P_{X}(f)\\geq 0\\) ，且 \\(P_{X}(f)\\) 偶对称；",
+            "merge_prev": false
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.839,
+                0.029,
+                0.988,
+                0.149
+            ],
+            "angle": 0,
+            "content": "ESAME\n— 芝 | 麻 | 研 | 途 —"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.11,
+                0.502,
+                0.142,
+                0.535
+            ],
+            "latex": "",
+            "score": 0.4736
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.092,
+                0.618,
+                0.136,
+                0.655
+            ],
+            "latex": "",
+            "score": 0.9341
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.325,
+                0.618,
+                0.352,
+                0.653
+            ],
+            "latex": "",
+            "score": 0.4586
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.373,
+                0.615,
+                0.507,
+                0.655
+            ],
+            "latex": "",
+            "score": 0.9534
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.332,
+                0.732,
+                0.468,
+                0.772
+            ],
+            "latex": "",
+            "score": 0.9582
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.211,
+                0.846,
+                0.352,
+                0.897
+            ],
+            "latex": "",
+            "score": 0.9603
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.057,
+                0.969,
+                0.129,
+                1.0
+            ],
+            "latex": "",
+            "score": 0.9484
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.164,
+                0.968,
+                0.208,
+                1.0
+            ],
+            "latex": "",
+            "score": 0.9254
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.035,
+                0.107,
+                0.591,
+                0.15
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.008,
+                0.17,
+                0.175,
+                0.205
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.045,
+                0.33,
+                0.372,
+                0.356
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.007,
+                0.503,
+                0.108,
+                0.531
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.145,
+                0.502,
+                0.253,
+                0.533
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.038,
+                0.563,
+                0.589,
+                0.59
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.007,
+                0.62,
+                0.092,
+                0.648
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.619,
+                0.325,
+                0.651
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.353,
+                0.619,
+                0.372,
+                0.651
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.617,
+                0.59,
+                0.648
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.007,
+                0.682,
+                0.232,
+                0.709
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.043,
+                0.737,
+                0.319,
+                0.764
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.039,
+                0.798,
+                0.277,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.014,
+                0.854,
+                0.208,
+                0.887
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.352,
+                0.856,
+                0.363,
+                0.894
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.016,
+                0.915,
+                0.484,
+                0.943
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.01,
+                0.964,
+                0.045,
+                1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.129,
+                0.962,
+                0.163,
+                1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.209,
+                0.965,
+                0.269,
+                1
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.053,
+                0.085,
+                0.502,
+                0.137
+            ],
+            "angle": 0,
+            "content": "设输入随机过程为  \\( X(t)=\\left\\{x(t)\\mid x(t) \\)  是所有可能的输入  \\( \\} \\)"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.211,
+                0.087,
+                0.337,
+                0.135
+            ],
+            "angle": 0,
+            "content": "\\(X(t) = \\{x(t)\\mid x(t)\\)"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.16,
+                0.178,
+                0.545,
+                0.314
+            ],
+            "angle": 0,
+            "content": "\\[\nx (t) \\longrightarrow \\boxed { \\begin{array}{c} L T I \\\\ h (t) \\\\ H (f) \\end{array} } \\longrightarrow y (t) = x (t) * h (t)   Y (f) = F (f) X (f)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.334,
+                0.178,
+                0.375
+            ],
+            "angle": 0,
+            "content": "则输出随机过程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.082,
+                0.401,
+                0.619,
+                0.481
+            ],
+            "angle": 0,
+            "content": "\\[\nY (t) = \\left\\{y (t) = x (t) * h (t) = \\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) x (t - \\upsilon) d \\upsilon \\mid x (t) \\text {是所有可能的输入} \\right\\}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.511,
+                0.045,
+                0.55
+            ],
+            "angle": 0,
+            "content": "即",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.202,
+                0.556,
+                0.503,
+                0.638
+            ],
+            "angle": 0,
+            "content": "\\[\n\\boxed {Y (t) = X (t) * h (t) = \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) X (t - \\tau) \\mathrm{d} \\tau}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.664,
+                0.687,
+                0.864
+            ],
+            "angle": 0,
+            "content": "下面我们讨论, 当输入随机过程 \\(X(t)\\) 是平稳的 (均值为 \\(a\\), 自相关函数为 \\(R_{X}(\\tau)\\), 功率谱密度 \\(P_{X}(\\omega)\\)) 时, 求输出过程 \\(Y(t)\\) 的统计特性 (均值、自相关函数、功率谱、概率分布)。",
+            "merge_prev": false
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.838,
+                0.029,
+                0.987,
+                0.149
+            ],
+            "angle": 0,
+            "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.024,
+                0.755,
+                0.072,
+                0.795
+            ],
+            "latex": "",
+            "score": 0.9407
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.193,
+                0.754,
+                0.252,
+                0.795
+            ],
+            "latex": "",
+            "score": 0.9141
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.025,
+                0.338,
+                0.175,
+                0.371
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.511,
+                0.044,
+                0.553
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.67,
+                0.682,
+                0.702
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.076,
+                0.758,
+                0.191,
+                0.787
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.252,
+                0.757,
+                0.681,
+                0.79
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.826,
+                0.23,
+                0.858
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

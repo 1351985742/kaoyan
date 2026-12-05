@@ -25796,6 +25796,27 @@
           "next_action": "推进矩阵 #17-#18。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "54e7643380e37345",
+          "session_id": "2026-11-28-zhuanti-048-4-unclear-54e7643380e37345",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户表示专题卡 048-4（a_ij=±A_ij）没怎么懂；本次讲解，无作答证据。",
+            "整体流程": "讲解：A*=(A_ji)=Aᵀ，AAᵀ=|A|E，对角元为行平方和 >0 定号，取行列式得 |A|^{n-2}=1。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "卡片勘误：048-4 结论 |A|=±1、AAᵀ=E 需 n≥3；n=2 反例 A=((1,1),(-1,1)) 满足 a_ij=A_ij 但 |A|=2。原卡文件未改，待用户决定。",
+            "二轮 #15 已理顺，048-4 讲后待检验。"
+          ],
+          "next_action": "等用户反馈。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -27944,6 +27965,46 @@
             "https://app.notion.com/p/3e1af6c306058185b6c5f4c6ac593e52"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "f9e9c6e12bf0fcd1",
+          "session_id": "2026-11-25-r2-walkthrough-adj-max-indep",
+          "date": "2026-11-25",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 51/53/56/60，并逐一用具体 3×3 矩阵慢拆 q368（查奇异点判等价）与 q430（夹出 r(A*)=1 选保证非零的第 1 行）；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q368/q430，Notion#18-#19）。"
+          ],
+          "next_action": "推进第四章线性方程组 #34-#36。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "f9e9c6e12bf0fcd1",
+          "session_id": "2026-11-26-r2-walkthrough-adj-max-indep",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 51/53/56/58/60，用具体 3×3 矩阵拆透 q368 奇异点查等价与 q430 伴随阵夹秩选非零行；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q368/q430）。"
+          ],
+          "next_action": "进入第四章线性方程组 #34-#36。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -28018,6 +28079,46 @@
             "https://app.notion.com/p/3e1af6c30605812ca081f08d07319c51"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "00ee98b23f499633",
+          "session_id": "2026-11-25-r2-walkthrough-row-coord-trans",
+          "date": "2026-11-25",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 58，并用具体 2×2 元素展开着重拆透行坐标写进列等式必带转置 αX^T=βY^T、倒序转置及 Y 可逆消去条件；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q432，Notion#17）。"
+          ],
+          "next_action": "推进第四章线性方程组 #34-#36。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "00ee98b23f499633",
+          "session_id": "2026-11-26-r2-walkthrough-row-coord-and-spaces",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：用尺子与读数类比拆透 q432 行坐标变换 B=(A^-1)^T 及 Y 可逆条件，并彻底打通左乘/右乘、行满秩/列满秩（矮胖右/高瘦左）、行空间/列空间与 Ax=0 正交补关系；尚未独立做题检验。",
+            "整体流程": "用户对行空间与 Ax=0 正交产生关键领悟；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q432）。"
+          ],
+          "next_action": "进入第四章线性方程组 #34-#36。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -28552,6 +28653,26 @@
             "https://app.notion.com/p/3e9af6c3060581faaa85f69dbd4f124a"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "3863735b3ae15e53",
+          "session_id": "2026-11-26-r2-walkthrough-ortho-unique-sol",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 61/62/63/65/67/48，理顺方阵断点代回 vs 长方阵右下角赶羊、正规方程秩夹逼与无关解个数反推秩、正交阵某元为1定唯一解，并重新用可逆阵 U/V 拆透列满秩左乘保秩与行满秩右乘保秩；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q546 + Notion#12-#16）；列满秩/行满秩保秩列为易忘抽查点。"
+          ],
+          "next_action": "推进第四章公共解 #37-#39。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -28662,6 +28783,26 @@
             "https://app.notion.com/p/3e9af6c306058193bebbd6664cf84144"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "de8f91f878ff8c2c",
+          "session_id": "2026-11-26-r2-walkthrough-param-common-sol",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 64/68/66/69/71，理顺含参非齐次公共解抓方阵断点代回、零解分支检查及 q555 参数解映回原向量；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q551/q555，Notion#10-#11）。"
+          ],
+          "next_action": "推进第四章收尾 #40-#41。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -28812,6 +28953,26 @@
             "https://app.notion.com/p/3e9af6c3060581db8da1c83a74052ff0"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "399d63c6cb4190bf",
+          "session_id": "2026-11-26-r2-walkthrough-ortho-kernel-common",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：结合行空间与解空间正交补，理顺已知基础解系反构矩阵 A（解正交齐次方程取无关行）及两组通解有非零公共解转化为系数非零解；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q558，Notion#9）。"
+          ],
+          "next_action": "推进第四章收尾 #40-#41。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -28925,6 +29086,46 @@
             "https://app.notion.com/p/3eaaf6c3060581f2878ecd44f9f0833d"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "3f4e16c1486ba5cf",
+          "session_id": "2026-11-26-r2-walkthrough-same-sol-system",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 70，建立“解空间↔行空间正交对偶 + 三秩(r(A),r(B),r(A;B)) + 拿题四问分流主线”系统框架，覆盖分块同解 q562 与解集包含 q563；尚未独立做题检验。",
+            "整体流程": "用户明确认可该系统视角；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q562/q563，Notion#7-#8）。"
+          ],
+          "next_action": "进入第五章特征值与特征向量（沿用底层主线+四问分流+全景表风格）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "3f4e16c1486ba5cf",
+          "session_id": "2026-11-26-r2-walkthrough-equiv-system-map",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 70，吸收三个秩 r(A)/r(B)/r([A;B]) 与四问主线框架，并将 q562/q563 统一到解空间与行空间对偶系统中；尚未独立做题检验。",
+            "整体流程": "已构建完整 16 条路径体系；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q562/q563，Notion#7-#8）。"
+          ],
+          "next_action": "确认解的关系 16 条全景体系后，按需细拆新拼图或进入第五章特征值与特征向量。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -29054,6 +29255,46 @@
             "https://app.notion.com/p/3eaaf6c3060581b7b032f57ed38b25d5"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "4dd316782cdab53a",
+          "session_id": "2026-11-26-r2-walkthrough-kernel-inclusion-system",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：归入“解的关系↔行空间对偶”统一框架，理顺列向量表出 A=BC 转置为行表出 A^T=C^TB^T 从而 B^Tx=0 解包含于 A^Tx=0；尚未独立做题检验。",
+            "整体流程": "用户明确认可系统视角；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q574，Notion#6）。"
+          ],
+          "next_action": "进入第五章特征值与特征向量。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "4dd316782cdab53a",
+          "session_id": "2026-11-26-r2-walkthrough-kernel-inclusion-map",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：以行空间与解空间正交补统一解释列向量表出转置核包含（q574）及严格包含/可逆阵位置路径；尚未独立做题检验。",
+            "整体流程": "已构建完整 16 条路径体系；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q574，Notion#6）。"
+          ],
+          "next_action": "确认解的关系 16 条全景体系后，按需细拆新拼图或进入第五章特征值与特征向量。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -29286,6 +29527,26 @@
             "https://app.notion.com/p/3ebaf6c306058162bf4dec44546d5754"
           ],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "053182c52a01d9fc",
+          "session_id": "2026-11-26-r2-walkthrough-spec-map",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 72/75/76/77，理顺逆/伴随/多项式谱映射一律退守定义法 Aξ=λξ（先验 λ!=0），不碰行列式；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q658，Notion#4-#5）。"
+          ],
+          "next_action": "推进第五章相似判定与定参 #44-#46。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -29387,6 +29648,26 @@
             "https://app.notion.com/p/3ebaf6c3060581c286e1d43eb6fdffee"
           ],
           "notion_sync": "已核验"
+        },
+        {
+          "path_id": "adf368d12d498116",
+          "session_id": "2026-11-26-r2-walkthrough-ortho-eigenbasis",
+          "date": "2026-11-26",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮路径理顺：已完整复习墨墨卡 91-92，理顺给全特征向量未给特征值先算两两内积，并证清实对称充要等价于可正交相似对角化；尚未独立做题检验。",
+            "整体流程": "用户确认继续；独立应用待做题检验。",
+            "中间处理": "未验证。",
+            "完整执行": "未验证。"
+          },
+          "fragments": [],
+          "followups": [
+            "二轮状态：路径已理顺，待做题检验（q665，Notion#3）。"
+          ],
+          "next_action": "推进第五章相似判定与定参 #44-#46。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -31468,6 +31749,152 @@
           "next_action": "先讲矩阵各符号的构造与维度，再按用户反馈推进。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "71f14090c65b46a7",
+          "session_id": "2026-11-28-momo-card-94-98-71f14090c65b46a7",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡94–95",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：二次型是含交叉项和二次项的多项式，写成矩阵是对应的对称矩阵。系数怎么放（交叉项平分）与小检验 f=x1²+4x1x2-2x2x3 用户选择跳过。",
+              "review_mark": "主要概念清楚",
+              "mark_reason": "说出对称矩阵；漏了“齐次”（不能有一次项、常数项）这一限定。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "关键处理是交叉项系数 2a_ij 平分到 a_ij=a_ji；用户跳过，未谈到。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "二轮记忆卡联动：卡94–95 定义已回忆，漏“齐次”。",
+            "整体流程": "本次无题目作答。",
+            "中间处理": "交叉项平分本次跳过，未验证；11-12 用户曾说对横排竖排与读矩阵不熟，该证据仍有效。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "交叉项减半写对称矩阵：本次跳过，仍待验证（可用 f=x1²+4x1x2-2x2x3 小检验）。"
+          ],
+          "next_action": "继续墨墨卡 99–101（标准形、规范形、惯性定理）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "71f14090c65b46a7",
+          "session_id": "2026-11-28-r2-dispatch-P1-71f14090c65b46a7",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #54 做题检验出题：P1 由表达式写对称矩阵，一次发齐 q788、q783、q784。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "788",
+              "decision": "思路回顾",
+              "fragment": "无须单列（纯交叉项，平分即得）",
+              "rationale": "选项可一眼由交叉项减半识别；原题 C、D 重复不影响。",
+              "evidence_basis": "今日卡94–95 交叉项平分自选跳过，用此题低成本补证据。",
+              "followup": "无"
+            },
+            {
+              "question_id": "783",
+              "decision": "写关键过程",
+              "fragment": "交叉项 4,6,8 平分为 2,3,4 写出对称矩阵，再行变换求秩",
+              "rationale": "平分与求秩是本题全部关键步骤，今日未验证过交叉项平分。",
+              "evidence_basis": "11-12 用户曾说对从二次型读矩阵不熟。",
+              "followup": "若平分出错，回访卡94–95。"
+            },
+            {
+              "question_id": "784",
+              "decision": "写关键过程",
+              "fragment": "x^Tαβ^Tx 中 αβ^T 非对称，须先对称化为 (αβ^T+βα^T)/2 再论秩",
+              "rationale": "非对称外积直接取秩是 Notion 复发入口错。",
+              "evidence_basis": "Notion#29–#31 均曾复发或入口错（二轮 #54）。",
+              "followup": "若仍直接用 r(αβ^T)≤1，记需纠偏。"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "P1 三题已发，待作答。P2（q782、q785、q787）在 P1 反馈后发。"
+          ],
+          "next_action": "等待 P1 题组集中作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "71f14090c65b46a7",
+          "session_id": "2026-11-28-r2-feedback-P1-71f14090c65b46a7",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "788",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“第一题可以直接过掉了，最简单的定义。”未报选项。",
+              "review_mark": "主要路径清楚",
+              "mark_reason": "识别为由定义写矩阵；未写出选项（答案 B），按本题结构视为能直接读出。",
+              "calculation_mark": "无须单列",
+              "calculation_reason": "纯交叉项平分，无非常规中间处理。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "783",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“也是换成矩阵，然后用正规路径去求秩吗？…此外我还想到了一个配方法，可能会稍微简单一点。”未写矩阵与计算。",
+              "review_mark": "路径已预测",
+              "mark_reason": "写矩阵求秩与配方两条路线都正确；配方路线为自主想到，确实更快：f=(x1+2x2+3x3)²-(x2+2x3)²，秩 2。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "交叉项 4、6、8 平分为 2、3、4 及求秩未写出；出题时要求写关键过程，用户未写。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "784",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“三维列向量相乘的话，只能是0和1吧？因为这个是相当于把一个列用三种系数组合起来，或者是一个行用三种系数组合起来。”",
+              "review_mark": "需纠偏",
+              "mark_reason": "r(αβᵀ)≤1 的理由正确，但二次型矩阵应为对称化后的 (αβᵀ+βαᵀ)/2，秩可为 0、1、2，答案 C。",
+              "calculation_mark": "处理有误",
+              "calculation_reason": "未先对称化，直接以 αβᵀ 的秩作二次型的秩；与 Notion#29–#31 记录的入口错同类，复发。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "788、783 正确；783 自主想到配方路线。784 入口错复发。",
+            "整体流程": "783 路径已预测；784 需纠偏。",
+            "中间处理": "非对称矩阵对称化：处理有误（复发）。交叉项平分仍未展示。",
+            "完整执行": "三题均未展示计算。"
+          },
+          "fragments": [
+            {
+              "fragment_id": "784-symmetrize",
+              "question_id": "784",
+              "input_context": "f=xᵀαβᵀx，αβᵀ 一般不对称",
+              "conditions": "二次型矩阵须对称；xᵀMx=xᵀ((M+Mᵀ)/2)x",
+              "task_kind": "识别与选择",
+              "result": "处理有误",
+              "evidence": "用户直接用 r(αβᵀ)≤1 得只能 0、1"
+            }
+          ],
+          "followups": [
+            "784 对称化入口错复发：补验题 α=(1,1,0)ᵀ, β=(1,-1,0)ᵀ 已随 P2 发出。",
+            "交叉项平分仍未展示过一次具体计算（可在 P2 或后续题顺带）。",
+            "Notion q784 记录待同步（连接断开），见 pending/784-2026-11-28-asym-outer.md。"
+          ],
+          "next_action": "P2 题组 + 784 补验已发，等作答。",
+          "problem_records": [
+            "考研/路径复习台账/pending/784-2026-11-28-asym-outer.md"
+          ],
+          "notion_sync": "待同步"
         }
       ]
     },
@@ -31619,6 +32046,354 @@
             "通过同一非对称系数例子对照横排、竖排、交叉项减半与 x=Py 的方向。"
           ],
           "next_action": "先讲矩阵各符号的构造与维度，再按用户反馈推进。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-dispatch-P2-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #54 P2 出题：q782、q785、q787 一次发齐，附 P1 q784 补验。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "782",
+              "decision": "写关键过程",
+              "fragment": "写出三个线性式的系数矩阵 C，用 r(f)=r(CᵀC)=r(C) 求秩；警惕把三个平方和直接当成秩 3",
+              "rationale": "C 行列式为 0，是专题卡 051 伪配方陷阱；且用户今日自述 DᵀD 不熟。",
+              "evidence_basis": "Notion#29–#31 复发；今日 Q23。",
+              "followup": "若答 3，记伪配方陷阱未识别。"
+            },
+            {
+              "question_id": "785",
+              "decision": "思路回顾",
+              "fragment": "同 782，由 |C|=0 定 a",
+              "rationale": "与 782 同构，只需确认能迁移。",
+              "evidence_basis": "同上",
+              "followup": "无"
+            },
+            {
+              "question_id": "787",
+              "decision": "写关键过程",
+              "fragment": "说明为何 r(AAᵀ)=r(A)，再由 |A|=0 解 a 并检验各根确为秩 2",
+              "rationale": "r(AAᵀ)=r(A) 正是今日讲后仍不熟的 DᵀD；两根都需验秩。",
+              "evidence_basis": "今日 Q23 自述不熟。",
+              "followup": "若理由说不出，回访 DᵀD 与 B1。"
+            },
+            {
+              "question_id": "784补验",
+              "decision": "写关键过程",
+              "fragment": "α=(1,1,0)ᵀ, β=(1,-1,0)ᵀ，写出对称化后的二次型矩阵并求秩",
+              "rationale": "检验 784 纠偏是否落地。",
+              "evidence_basis": "本日 784 处理有误。",
+              "followup": "仍错则标红。"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "P2 三题 + 784 补验待作答。"
+          ],
+          "next_action": "等待集中作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-feedback-P2-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "782",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“首先它这个拼起来的不是通过可逆变换拼起来的，所以说是不是先要拆开？拆开之后，然后再去配方。”未写系数矩阵与结果。",
+              "review_mark": "主要路径清楚",
+              "mark_reason": "独立识别出伪配方陷阱（三个括号对应变换不可逆，不能直接读秩 3），拆开再配方可行；但没用 r(f)=r(C) 直接求秩，路线偏慢。答案 2 未写出。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "关键处理是识别代换不可逆、不能按三个平方读秩；用户明确说出。r(CᵀC)=r(C) 捷径未涉及。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "785",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“第5题是不是同理也要拆开？”",
+              "review_mark": "方向待确认",
+              "mark_reason": "能迁移 782 的处理，但以问句表达，未给出 a 或定 a 的依据（|C|=0）。答案 a=-1。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "由系数矩阵行列式 -(1+a)=0 定 a 未谈到。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "787",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“AAᵀ的秩为2的话，那么它这个A就不可能是满秩，秩只能等于2。”",
+              "review_mark": "路径已预测",
+              "mark_reason": "直接由 r(AAᵀ)=2 推 r(A)=2，路径正确；之后 |A|=2a(2-3a)=0 得 a=0 或 2/3 并验秩未写出。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "关键处理 r(AAᵀ)=r(A) 已正确使用；为何成立未说明（出题要求说明），与今日 DᵀD 讲解同一结论。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "三题方向都对；782 独立识别伪配方陷阱，用上了专题卡 051。",
+            "整体流程": "782/785 走展开配方，偏慢；787 直接用 r(AAᵀ)=r(A)。",
+            "中间处理": "r(AAᵀ)=r(A) 会用；成立理由未说明。r(f)=r(C) 用于平方和式未想到。",
+            "完整执行": "三题均未展示计算。"
+          },
+          "fragments": [
+            {
+              "fragment_id": "782-pseudo-square",
+              "question_id": "782",
+              "input_context": "f 为三个线性式平方和，代换矩阵行列式为 0",
+              "conditions": "代换不可逆时不能按平方项个数读秩",
+              "task_kind": "识别与选择",
+              "result": "已识别",
+              "evidence": "用户原话：不是通过可逆变换拼起来的，先要拆开"
+            },
+            {
+              "fragment_id": "787-gram-rank",
+              "question_id": "787",
+              "input_context": "f=xᵀAAᵀx",
+              "conditions": "r(AAᵀ)=r(A)",
+              "task_kind": "识别与选择",
+              "result": "已使用，理由未说明",
+              "evidence": "用户原话：AAᵀ秩为2则A秩只能等于2"
+            }
+          ],
+          "followups": [
+            "平方和式 f=Σ(线性式)² 可直接 r(f)=r(C)，不必展开；讲后待检验。",
+            "r(CᵀC)=r(C) 的理由（CᵀCx=0 ⇔ ‖Cx‖²=0 ⇔ Cx=0）仍与 DᵀD 一起回访。",
+            "784 补验仍待作答。"
+          ],
+          "next_action": "等 784 补验；之后进入二轮 #55（正交变换列顺序）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-feedback-P2-correction-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "782",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户更正上次评价：“我不是说拆开吗？…我说我只会拆开，除了最后一题。”即只会展开再配方，不会用系数矩阵直接求秩。",
+              "review_mark": "受阻",
+              "mark_reason": "更正上次“主要路径清楚”：本路径 P2 的方法（列系数矩阵 C，r(f)=r(C)）用户不会，只能退回展开配方。曾说出“不是通过可逆变换拼起来的”，只是不能直接读秩的理由，不等于掌握本路径。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "r(f)=r(C) 用于平方和式：用户明确只会展开。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "785",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "同上，用户明确只会展开。",
+              "review_mark": "受阻",
+              "mark_reason": "更正上次“方向待确认”：本路径方法不会。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "由 |C|=0 定 a：不会。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "787",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户确认最后一题除外。",
+              "review_mark": "路径已预测",
+              "mark_reason": "不变：r(AAᵀ)=r(A) 已用；理由未说明。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "不变。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "更正：782、785 只会展开配方，P2 主方法受阻；787 会用 r(AAᵀ)=r(A)，但没迁移到平方和式。",
+            "整体流程": "782/785 受阻（仅有展开退路）。",
+            "中间处理": "r(f)=r(C) 受阻。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "平方和式 → 写系数矩阵 C → r(f)=r(C)：讲后待独立检验（标红）。",
+            "787 与 782 是同一结论（f=‖Cx‖² 即 xᵀCᵀCx），用户未把两者连起来，待检验能否迁移。",
+            "784 补验仍待作答。"
+          ],
+          "next_action": "等用户反馈；784 补验待答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-reexplain-P2-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户追问为何先前评“方向对”，要求重讲 782、785。本次为讲解，无作答证据。",
+            "整体流程": "讲解：从用户会的展开配方出发，说明展开得到的矩阵正是 CᵀC，再接 787 已会的 r(AAᵀ)=r(A) 得 r(f)=r(C)；785 对比展开矩阵含参行列式与 |C|=-(1+a)。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "平方和式写 C 求秩：讲后待新题独立检验（标红不变）。",
+            "评价规则自查：能解出题≠会本路径方法，问句不记为迁移。"
+          ],
+          "next_action": "等用户反馈；784 补验待答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-reexplain2-P2-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户对 CᵀC 版重讲“完全没看懂”。改用不含矩阵的讲法：数括号里有几个独立的一次式（782：第三个=第一个-第二个；785：a=-1 时同理），再出一个两变量小问题定位卡点。",
+            "整体流程": "讲解中，无作答证据。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "CᵀC 矩阵讲法用户完全没看懂；后续优先用“独立一次式个数”讲法，矩阵版暂缓。",
+            "定位小问题 (x1+x2)²+(2x1+2x2)² 待作答。"
+          ],
+          "next_action": "等用户答定位小问题。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-why-bracket-rank-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户问“括号和秩为什么有对应关系”。讲解：秩=可逆变换后平方项个数（卡101）；括号独立⇒令y=括号是可逆变换；不独立则用独立括号作新变量（补 y3=x3 保可逆）再配方，782 得 2(y1-y2/2)²+(3/2)y2²。无作答证据。",
+            "整体流程": "讲解中",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "括号个数⇔秩的原理讲后待用户反馈是否看懂。"
+          ],
+          "next_action": "等用户反馈。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-why-invertible-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户追问：括号不独立时变换不可逆，为何秩还对应。讲解：区分两套代换——三括号硬代换不可逆、数出 3 是错的；另选 y1,y2=独立括号、y3=x3 才可逆，秩从这套数；f 在新坐标只含 y1,y2 且为平方和，只在 y1=y2=0 时为 0，故两个正平方项，秩 2。无作答证据。",
+            "整体流程": "讲解中；上一条讲解未把两套代换分清，用户的疑问正对此。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "“独立括号个数=秩”的理由讲后待用户确认。"
+          ],
+          "next_action": "等用户反馈。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-eyeball-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户对原理推导不耐烦，要求只给“直接瞪眼”做法。给出口诀：括号两两加减看能否凑出另一个，凑出几个就减几。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "瞪眼法待新题检验；原理推导暂不再展开，除非用户要求。"
+          ],
+          "next_action": "等用户反馈或给新题检验。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-not-a-substitution-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户追问：瞪眼法是否建立在不可逆变换上、为何能用。澄清：“凑出第三个括号”是关于 x 的恒等式，不是换元；秩按可逆换元 y1=x1+x2, y2=x2-x3, y3=x3 数出。另给不依赖换元的理由：f≥0 且 f=0 ⇔ 三括号同为 0，有效方程 2 个，零方向 1 维，秩 3-1=2。无作答证据。",
+            "整体流程": "讲解；用户多次表示前述讲解混乱。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "瞪眼法成立理由：待用户确认是否讲通；若仍不通，标为用户暂不接受该捷径，回到展开配方。"
+          ],
+          "next_action": "等用户反馈。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-fromscratch-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户“完全不能理解”，要求从头逐条原理、不跳步。讲解：原理1 秩=r(A)；原理2 可逆代换 PᵀAP 保秩（卡98）；原理3 对角/分块矩阵直接读秩；782 选可逆代换 y1=x1+x2,y2=x2-x3,y3=x3（行列式1），第三括号=y1-y2，y 下矩阵 [[2,-1,0],[-1,2,0],[0,0,0]] 秩2；785 同法，第三括号=y1-y2+(1+a)y3，a=-1 时 y3 消失秩2；最后才归纳为瞪眼法。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "从头版讲解待用户确认每一步是否看懂；若某步不懂，从该原理处补。"
+          ],
+          "next_action": "等用户指出卡在哪一步。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a0ebd28e828a50c",
+          "session_id": "2026-11-28-r2-P2-paused-6a0ebd28e828a50c",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "多轮讲解后用户说“算了，继续吧”，未确认看懂。",
+            "整体流程": "暂停；782/785 仍受阻。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "平方和式求秩（782/785）讲解多次未通，用户主动跳过；保留标红。回访时先问卡在哪个原理，不再连续换讲法。用户可用展开配方作退路。",
+            "784 补验跳过，保留。"
+          ],
+          "next_action": "二轮 #55 正交基列顺序（q803、q804）。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -31940,6 +32715,38 @@
           "next_action": "下一批从正交变换 P3 秩、行和与外积直接读谱开始。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "a30961bb0ad73a36",
+          "session_id": "2026-11-28-momo-card-103-a30961bb0ad73a36",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡103",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：没有平方项时“是不是说 x1 加 x2…y2 等于 x1 减 x2，y3 等于 x3”；具体原理不确定。",
+              "review_mark": "方向待确认",
+              "mark_reason": "说出了和差代换的形式，但用户自己表示不确定，原理（平方差公式造平方项）未说出；新旧变量方向表述不清。",
+              "calculation_mark": "处理有疑惑",
+              "calculation_reason": "和差代换本身说出，用户对为何这样代换表达犹豫。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "能想起和差代换。",
+            "整体流程": "代换后要再配方、两次变换要相乘未说出。",
+            "中间处理": "处理有疑惑",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "和差代换原理：(y1+y2)(y1-y2)=y1²-y2²；代换后可能还要再配方；总变换为两次矩阵相乘。讲后待检验。"
+          ],
+          "next_action": "继续墨墨卡 106–108。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -31989,6 +32796,121 @@
             "用同一具体矩阵说明新基的列、正交矩阵及其逆向坐标；讲解后尚无独立应用证据。"
           ],
           "next_action": "逐项解释定义与具体坐标变换。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "8e96de9885d1dd0d",
+          "session_id": "2026-11-28-momo-card-104-8e96de9885d1dd0d",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡104",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：正交变换化标准形的步骤“已经完全不记得了”。",
+              "review_mark": "受阻",
+              "mark_reason": "用户明确完全不记得步骤。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "重特征值空间内施密特正交化、单位化等步骤均未回忆。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "受阻",
+            "整体流程": "受阻",
+            "中间处理": "受阻",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "正交变换五步（写A→特征值→特征向量→重根空间施密特正交化、全部单位化→拼Q，标准形系数为特征值）讲后待独立回忆；与二轮 #55 正交基列顺序一起回访。"
+          ],
+          "next_action": "继续墨墨卡 106–108。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "8e96de9885d1dd0d",
+          "session_id": "2026-11-28-schmidt-explain-8e96de9885d1dd0d",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户请求详细讲解施密特正交化中间步骤；本次为讲解，无新作答证据。",
+            "整体流程": "讲解卡104例子：解(E-A)x=0取ξ1,ξ2、投影减法得η2、验正交、单位化、拼Q；附三阶叉积捷径。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "小检验待作答：x1+x2+x3=0 的基 ξ1=(-1,1,0)ᵀ, ξ2=(-1,0,1)ᵀ 正交化。",
+            "正交变换五步讲后待独立回忆。"
+          ],
+          "next_action": "等用户做正交化小检验，或进入墨墨卡 106–108。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "8e96de9885d1dd0d",
+          "session_id": "2026-11-28-cross-insight-8e96de9885d1dd0d",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "自提推论：一重+二重时的叉积用法",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "听完叉积捷径后用户自己提出：先求一重特征值的特征向量，随便找一个与之垂直的向量，再取两者叉积得第三个；并追问只知道一个二重特征向量时能否同样处理。",
+              "review_mark": "路径已预测",
+              "mark_reason": "推论正确（前提：实对称、三阶、一重+二重）；第二问为提问，未给结论。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "能预见“与单根向量垂直的任意向量即为二重根特征向量”这一关键转换；用户未说明为何成立（二重特征空间=单根向量正交补），已讲解补充。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "讲解叉积捷径后独立推出更省步骤的做法。",
+            "整体流程": "一重向量→任取垂直向量→叉积，路径正确。",
+            "中间处理": "能预见；成立理由与适用条件为讲解补充。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "只知一个二重根特征向量时不能定出单根向量（垂直只给一个条件）；知两个无关二重根向量时叉积可得单根向量。讲后待检验。",
+            "正交化小检验（x1+x2+x3=0）仍待作答。"
+          ],
+          "next_action": "等用户做正交化小检验，或进入墨墨卡 106–108。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "8e96de9885d1dd0d",
+          "session_id": "2026-11-28-schmidt-check-skipped-8e96de9885d1dd0d",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "正交化小检验 x1+x2+x3=0",
+              "mode": "思路回顾",
+              "independence": "未说明",
+              "evidence": "用户回复“继续”，未作答，跳过。"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "未作答",
+            "整体流程": "未作答",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "正交化小检验（x1+x2+x3=0，ξ1=(-1,1,0)ᵀ, ξ2=(-1,0,1)ᵀ）跳过，保留到回访。",
+            "正交变换五步讲后待独立回忆。",
+            "只知一个二重根特征向量不能叉积定单根向量：待检验。"
+          ],
+          "next_action": "墨墨卡 106–108（正定）。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -32123,6 +33045,87 @@
             "说明一般可逆变换标准形系数可作同号缩放，正交变换系数等于原对称矩阵特征值。"
           ],
           "next_action": "先讲正交与一般坐标变换的桥梁，再具体拆解 P4。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "224a66c4a1bdf1e7",
+          "session_id": "2026-11-28-r2-dispatch-P4-224a66c4a1bdf1e7",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #55 出题：q803、q804 一次发齐。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "803",
+              "decision": "写关键过程",
+              "fragment": "Q 的每一列对应哪个特征值；列变号不改特征值",
+              "rationale": "11-12 用户明确 P4 换列没看懂；今日讲过系数顺序跟列顺序。",
+              "evidence_basis": "台账 224a66c4a1bdf1e7 历史。",
+              "followup": "错则回到 Q 列与特征值一一对应。"
+            },
+            {
+              "question_id": "804",
+              "decision": "思路回顾",
+              "fragment": "同 803",
+              "rationale": "同构确认，只看能否迁移。",
+              "evidence_basis": "同上",
+              "followup": "无"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "q803、q804 待作答。"
+          ],
+          "next_action": "等待集中作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "224a66c4a1bdf1e7",
+          "session_id": "2026-11-28-r2-feedback-P4-224a66c4a1bdf1e7",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "803",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“正交矩阵的变换结果是不是特征值的排列？这样来看的话，应该是2、-1、1这样吗？”",
+              "review_mark": "路径已预测",
+              "mark_reason": "答出 2、-1、1，对应选项 A，正确；依据为 Q 列对应特征值排列。以问句表达，但给出了明确结果。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "-e3 仍对应 -1：用户结果里已按特征值 -1 处理，未单独说明变号为何不影响。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "804",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“（题）8 好像也是这样。”未给出结果。",
+              "review_mark": "方向待确认",
+              "mark_reason": "说同法，但未给系数或选项（答案 A：-2,1,3）。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "未写出排列结果。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "803 独立答对；11-12 曾标“P4 换列没看懂”，本次已能用。",
+            "整体流程": "803 路径已预测；804 只说同法。",
+            "中间处理": "列变号不影响系数：结果正确，理由未说明。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "列变号为何不改系数（-e 仍是同一特征值的单位特征向量）：已讲，待下次口述。"
+          ],
+          "next_action": "二轮 #56 求二次型最值。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -32332,6 +33335,46 @@
           "next_action": "下一原路径为规范形 P2 矩阵恒等式限制谱符号。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "0d1770919df32957",
+          "session_id": "2026-11-28-zhuanti-049-0d1770919df32957",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "呈现专题卡 049（配方法 vs 正交变换法：C 可逆、C⁻¹≠Cᵀ、Λ 不一定是特征值；Q⁻¹=Qᵀ 故同时相似；惯性相同）全文；无作答证据。",
+            "整体流程": "未作答",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "双路线对照题待检验。"
+          ],
+          "next_action": "按 #55 路径题检验。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "0d1770919df32957",
+          "session_id": "2026-11-28-zhuanti-049-unclear-0d1770919df32957",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户截图专题卡 048-4 与 049，表示“这个没怎么懂”；本次讲解，无作答证据。",
+            "整体流程": "讲解：A=((1,2),(2,1)) 配方得 diag(1,-3)，正交得 diag(3,-1)；C 只合同，Q 同时相似故系数为特征值；惯性一正一负相同。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "049 配方 vs 正交系数区别：讲后待用户自己用例子复述。"
+          ],
+          "next_action": "等用户反馈 049/048-4 是否讲通。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -32361,6 +33404,38 @@
             "本次路径讲解不视为掌握或题目已做。"
           ],
           "next_action": "下一原路径为规范形 P2 矩阵恒等式限制谱符号。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "94b730b9456aaf98",
+          "session_id": "2026-11-28-momo-card-99-100-94b730b9456aaf98",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡99–100",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：标准形只有平方项、不唯一；规范形平方项系数只能取正负一；都可以化成标准形；矩阵语言是转化成对角矩阵。",
+              "review_mark": "主要概念清楚",
+              "mark_reason": "标准形定义与不唯一正确；规范形漏系数 0；矩阵语言未点明是“合同于”对角阵。",
+              "calculation_mark": "无须单列",
+              "calculation_reason": "概念卡，无具体中间处理。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "卡99–100 大体回忆。",
+            "整体流程": "无题目作答。",
+            "中间处理": "不适用",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "规范形系数取 1、-1、0（秩不满时有 0），并按正、负、零排序。"
+          ],
+          "next_action": "继续墨墨卡 102–105。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -32640,6 +33715,26 @@
             "原题库未作答题保留；路径介绍不代表掌握。"
           ],
           "next_action": "下一原路径为普通+正交变换求变换矩阵的双路线判定。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "7789fd8bf221d39d",
+          "session_id": "2026-11-28-zhuanti-052-7789fd8bf221d39d",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "呈现专题卡 052（相似传递性，中间矩阵常为 Λ）全文，讲解 Q_AᵀAQ_A=Λ=Q_BᵀBQ_B ⇒ Q=Q_AQ_Bᵀ；无作答证据。",
+            "整体流程": "未作答",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "同谱正交基合成 Q=Q_AQ_Bᵀ 及特征值排列须一致：待题目检验。"
+          ],
+          "next_action": "按原路径题检验。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -33023,6 +34118,349 @@
           "next_action": "先提供基础直观说明，不推进下一路径。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-dispatch-P1-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #56 P1 出题：q859、q860、q862 一次发齐。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "859",
+              "decision": "思路回顾",
+              "fragment": "(II) xᵀx=1 下 f 最大值=最大特征值；(I) 正交变换只需说思路",
+              "rationale": "用户今日已讲过正交变换五步，(I) 不重复要求手算；(II) 是本路径入口。",
+              "evidence_basis": "11-12 台账“三条都没看懂”。",
+              "followup": "若说不出最大值=最大特征值，回到正交坐标下的加权平方和。"
+            },
+            {
+              "question_id": "860",
+              "decision": "思路回顾",
+              "fragment": "f/(xᵀx) 最小值=最小特征值 2，说明等号在何处取到",
+              "rationale": "检验能否把 P1 用到最小值和比值形式。",
+              "evidence_basis": "同上",
+              "followup": "无"
+            },
+            {
+              "question_id": "862",
+              "decision": "写关键过程",
+              "fragment": "求 A=((1,2,2),(2,1,2),(2,2,1)) 的最大特征值（可借全 1 矩阵结构）",
+              "rationale": "唯一要真正求出特征值的题；结构 A=2J−E 可快速得 5，-1，-1。",
+              "evidence_basis": "今日未展示过任何特征值计算。",
+              "followup": "若算不出，标特征值计算待补。"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "q859、q860、q862 待作答。"
+          ],
+          "next_action": "等待集中作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-hint-P1-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "859/860/862 题组",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户作答前问：“正交变换换成标准型，是不是先要求特征值呀？求这个最大值相关的理论我又忘了，给我复习一下。”"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "正交变换先求特征值：用户自己说出。最值理论明确“又忘了”，请求复习。",
+            "整体流程": "作答前请求讲解；之后三题作答记为提示后。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "最值理论讲解：x=Qy 下 xᵀx=yᵀy（QᵀQ=E），f=Σλᵢyᵢ²≤λmax，等号在最大特征值的单位特征向量；比值形式同理；一般可逆变换不保 xᵀx。讲后三题记提示后。",
+            "隔天脱离笔记口述一次：为什么 xᵀx=1 下最大值是最大特征值。"
+          ],
+          "next_action": "等用户在讲解后作答 859、860、862。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-step3-unclear-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户对“放大和取等”一步“完全没看懂”。改用具体数字 5、3、1 与“把总量 1 分给三个平方”的分配讲法重讲。无作答证据。",
+            "整体流程": "讲解中",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "放大取等步骤：数字版讲后待用户确认。"
+          ],
+          "next_action": "等用户反馈，再做 859、860、862。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-step3-insight-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "数字版讲解后用户自己指出：“这里是不是就和二次型没什么关系了，完全就是一个函数的问题。”判断正确：化成标准形之后只剩加权分配的初等最值。",
+            "整体流程": "已理解放大取等这一步（据用户自主概括判断，非作答）。",
+            "中间处理": "二次型的作用在前两步（正交变换化标准形、xᵀx 不变）：已讲。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "859、860、862 待作答（提示后）。"
+          ],
+          "next_action": "等用户作答 859、860、862。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-fullredo-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户要求从头再讲最值理论。用同一个二元例子 f=2x1²+2x1x2+2x2²（特征值 3、1）逐步走：交叉项难看最值→正交变换代入算出 3y1²+y2²→约束代入算出 y1²+y2²→分配求最值→取等点换回 x 并验算。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "从头版讲解待用户确认；859、860、862 仍待作答（提示后）。"
+          ],
+          "next_action": "等用户反馈或作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-why-substitute-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户问“这个 y 凭什么能换到这里”。讲解：x=Qy 可逆，x 与 y 一一对应；对应点上 f 值相同、约束同时成立，所以两边 f 取到的值完全一样，最值相同。用 x=(1,0) 对应 y=(1/√2,1/√2) 验证。无作答证据。",
+            "整体流程": "讲解中",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "换元合法性（一一对应、值相同）讲后待用户确认。"
+          ],
+          "next_action": "等用户反馈；859、860、862 待作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-substitution-blocked-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "多次讲解后用户仍“完全看不懂原理”（换元为何保最值）。改为先定位卡点，不再连续换讲法。",
+            "整体流程": "受阻：最值理论原理",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "最值原理受阻：先定位卡在换元、代入计算、约束变化还是最值相等哪一环，再只补那一环。",
+            "与 P2 平方和求秩同样出现“连续换讲法未通”，回访时先定位。"
+          ],
+          "next_action": "等用户选择卡点。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-locate-step2-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "定位结果：换元求最值（1）懂，分配求最值（4）懂；卡在（2）“不懂为什么会这样变换，意义是什么”；（3）未回答。补讲：类比 t=x+1 消一次项，这里换元目的是消交叉项；f=(3/2)(x1+x2)²+(1/2)(x1−x2)²，自然的新变量是 x1+x2、x1−x2，除以 √2 是为了让约束仍为 y1²+y2²=1；这两个组合就是特征向量方向。无作答证据。",
+            "整体流程": "讲解中",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "换元的动机（消交叉项 + 保约束）讲后待确认；第 3 问未答。"
+          ],
+          "next_action": "等用户反馈。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-continue-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户问“题目关于 y 会给什么”（已答：y 是自设换元），随后说“继续”，未确认原理是否看懂，未作答 859、860、862。",
+            "整体流程": "讲解结束；三题仍待作答（提示后）。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "859、860、862 再次提示作答。",
+            "最值原理：用户已懂换元求最值（1）与分配（4），第 2 步动机讲后未确认。"
+          ],
+          "next_action": "等待作答 859、860、862。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-why-constraint-general-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "859/860/862 题组",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户作答前再问：“正交变换这里是不是就是说特征值和特征向量拼出来的Q？为什么正交变换前后的约束是一样的？”"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "用户知道 Q 由特征向量拼成；把特征值也算进 Q，需区分：Q 只放单位特征向量，特征值进标准形。",
+            "整体流程": "讲解：xᵀx=yᵀQᵀQy；QᵀQ 第(i,j)元=第i列·第j列，单位且两两正交故=E；用二维 Q 逐元算出 QᵀQ=E。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "Q 只含单位特征向量、特征值进标准形：讲后待确认。",
+            "约束不变的一般理由（QᵀQ=E）讲后待确认。",
+            "859、860、862 仍待作答。"
+          ],
+          "next_action": "等用户作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-understood-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户表示“明白了”（约束不变 QᵀQ=E 的讲解后）。自述理解，非作答证据。",
+            "整体流程": "原理讲解已被用户确认；三题待作答（提示后）。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "859、860、862 待作答。"
+          ],
+          "next_action": "等用户作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-feedback-partial-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "859",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户：“这个第9题是好理解的”。未给出特征值或最大值（答案：特征值 3、5、6，最大值 6）。",
+              "review_mark": "方向待确认",
+              "mark_reason": "自述好理解，但没有写出任何步骤或结果；且作答前已听讲解。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "特征值计算未展示。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "860",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户：“第10题第2问不太清楚。”",
+              "review_mark": "受阻",
+              "mark_reason": "比值形式的最小值证明不清楚，已讲解。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "比值 f/(xᵀx) 如何化成标准形并放缩、说明取等：不清楚。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "859 自述懂；860(II) 比值证明受阻，已讲解。",
+            "整体流程": "859 未展示；860 讲后待独立复述。",
+            "中间处理": "比值放缩 4y²≥2y²：讲后待验证。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "860(II) 证明框架（换元→分子≥2·分母→取等点）讲后待独立写一次。",
+            "859 最大值未写出，待补一句结果。",
+            "862 待作答。"
+          ],
+          "next_action": "等 862 作答及 859 结果。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "de1b104399367764",
+          "session_id": "2026-11-28-r2-P1-close-de1b104399367764",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "862",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户：“第11题不就是完全跟第9题一样吗？继续吧。”未写特征值计算。",
+              "review_mark": "主要路径清楚",
+              "mark_reason": "识别与 859 同路径（最大值=最大特征值）正确；未给出结果 5。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "出题要求写特征值计算（A=2J−E 得 5、−1、−1），未展示。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "P1 三题均在讲解后作答：859、862 识别同路径；860(II) 比值证明受阻已讲。",
+            "整体流程": "本轮已复习；11-12 “三条都没看懂”中的 P1 原理用户已确认看懂（QᵀQ=E 保约束）。",
+            "中间处理": "特征值计算三题均未展示。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "P1 结果数值（859 最大值 6、862 最大值 5）未写出，特征值计算待一次实算检验。",
+            "860(II) 证明两部分（≥ 与取到）讲后待独立写。"
+          ],
+          "next_action": "二轮 #56 P2（q865、q866）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -33073,6 +34511,250 @@
             "用同一例子比较约束、排除方向及分母变换。"
           ],
           "next_action": "先提供基础直观说明，不推进下一路径。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-dispatch-P2-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #56 P2 出题：q865、q866 一次发齐。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "865",
+              "decision": "思路回顾",
+              "fragment": "xᵀξ1=0 在 y 坐标下即 y1=0，最大值变为 λ2",
+              "rationale": "P2 核心转换；直接连接刚确认的 x=Qy 讲解。",
+              "evidence_basis": "11-12 “三条都没看懂”。",
+              "followup": "若选 λ1，回到 y1=0 的含义。"
+            },
+            {
+              "question_id": "866",
+              "decision": "写关键过程",
+              "fragment": "(1) 由平方和无穷多零点得系数行列式=0 定 a；(2) 排除最大特征值方向后取第二大特征值",
+              "rationale": "(1) 与今日 782/785 同类，可顺带检验平方和求秩；(2) 是 P2 迁移。",
+              "evidence_basis": "782/785 今日受阻。",
+              "followup": "(1) 若仍只会展开，记平方和求秩未通。"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "q865、q866 待作答。"
+          ],
+          "next_action": "等待集中作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-feedback-P2-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "865",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“xᵀx=1 可以用正交变换换成 yᵀy，大小不变…因为 xᵀξ1=0，所以第一个特征值应该就是没有了。因此得到的最大值应该就是选第四个选项。”并问“为什么等于特征值相加来着”。",
+              "review_mark": "需纠偏",
+              "mark_reason": "关键转换（xᵀξ1=0 ⇒ λ1 项消失）独立说出，正确；但最终选 D（λ2+λ3），正确为 B（λ2）。",
+              "calculation_mark": "处理有误",
+              "calculation_reason": "把剩余系数相加：误以为 y2²、y3² 可同时取 1；约束 y2²+y3²=1 是共享总量。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "866",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：(1)“等于0有无穷多解代表秩小于3，然后应该就能求出来…重新把二次型画出来，只能把原式子展开吗？”(2)“分子取最小的话，应该就是分子取最小的那个特征值，对吗？”",
+              "review_mark": "需纠偏",
+              "mark_reason": "(1) 无穷多解⇒秩<3 正确，定 a 未写出（a=2）；(2) 应取排除最大后的第二大特征值 5−√7，用户说取最小特征值，错误。",
+              "calculation_mark": "处理有误",
+              "calculation_reason": "(2) 排除最大特征值方向后取次大值：误为取最小值；与 865 同一断点。(1) 行列式定 a 未展示。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "P2 入口（ξ1 方向被排除）独立识别；正交变换保约束会用。",
+            "整体流程": "最后一步取值两题都错：865 相加、866 取最小。",
+            "中间处理": "排除方向后在剩余系数中取最大：处理有误（两题）。",
+            "完整执行": "未展示"
+          },
+          "fragments": [
+            {
+              "fragment_id": "P2-remaining-max",
+              "question_id": "865",
+              "input_context": "y1=0 后 f=λ2y2²+λ3y3²，y2²+y3²=1",
+              "conditions": "总量 1 共享",
+              "task_kind": "执行",
+              "result": "处理有误",
+              "evidence": "选 λ2+λ3"
+            }
+          ],
+          "followups": [
+            "排除方向后取剩余最大特征值（不是相加、不是最小）：讲后待新题检验（标红）。",
+            "866(1) |C|=a−2 ⇒ a=2 未写；写二次型矩阵可用 A=CᵀC 列点积，展开也可。"
+          ],
+          "next_action": "二轮 #56 P3（q863，正定分母）或回访。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-ratio-no-constraint-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "866",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户追问：“第13题也没有约束条件啊。该怎么控制分子和分母同时的变化？”",
+              "review_mark": "需纠偏",
+              "mark_reason": "比值形式如何处理不清楚（与 860(II) 同一问题，讲过一次仍未迁移）。",
+              "calculation_mark": "处理有疑惑",
+              "calculation_reason": "比值无约束时的处理：缩放不变可设 xᵀx=1，或直接比较分子≤λ·分母。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "比值形式未能从 860 迁移到 866。",
+            "整体流程": "讲解：两种处理（缩放归一、直接比较分子与分母），866 在 y 坐标下 y1=0，比值≤5−√7，y=(0,1,0) 取等。",
+            "中间处理": "比值处理：讲后待检验",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "比值 f/(xᵀx) 无约束：两种处理讲后待新题检验（860、866 均卡此处，标红）。"
+          ],
+          "next_action": "等用户反馈；之后 #56 P3（q863）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-ratio-locate-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "比值形式两种方法用户“都没怎么看懂”。按已定规则先定位卡点，不再换新讲法。",
+            "整体流程": "受阻：比值形式",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "比值形式卡点定位中（缩放倍数 / 比值不变 / 只看单位向量 / 回到已会问题）。"
+          ],
+          "next_action": "等用户回答定位问题。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-ratio-skipped-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "定位问题未回答，用户说“继续”。",
+            "整体流程": "比值形式原理保留受阻。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "比值形式原理受阻，用户跳过定位；考场用法：比值最值=xᵀx=1 下 f 的最值。回访先做 4 个定位问题。"
+          ],
+          "next_action": "#56 P3（q863）。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-treat-as-zero-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户提出：变式2“当做特征值为0就好了”。部分正确：被排除项确实变为0；但应理解为该位置被删除（y1=0，不能分配总量），而非一个系数为0、仍可分配的位置。剩余特征值全为负（如 3,−1,−2 排除 3，真最大值 −1，按0处理得 0）或求最小值时会出错。866 恰好剩余含正数，故两种理解答案相同。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "“被排除=删除位置，不是系数变0”：讲后待检验（可用剩余特征值全负的例子）。"
+          ],
+          "next_action": "等用户反馈；回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-derive-from-x-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户要求从原始形式推导排除方向变式。例：f=x1²+4x1x2+x2²−2x3²（特征值 3,−1,−2，ξ1=(1,1,0)），约束 xᵀx=1、x1+x2=0。路线一直接在 x 下消元得 f=2x1²−2，x1²∈[0,1/2]，最大值 −1；路线二 x=Qy 得 y1=(x1+x2)/√2=0，f=−y2²−2y3²，最大值 −1；“当作 0”会错得 0。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "排除方向变式：讲后待新题检验。"
+          ],
+          "next_action": "等用户反馈；回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-no-norm-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户问不提 xᵀx=1 时怎么办。讲解：完全无归一化则 f(kx)=k²f(x)，有正值方向即无上界，题目必给 xᵀx=1 或比值形式；比值形式缩放不变，且 xᵀξ1=0 对 kx 仍成立，故可补设 xᵀx=1，结果同（866 即此）。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "比值形式 + 排除方向：讲后待检验。"
+          ],
+          "next_action": "等用户反馈；回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b36e2ff660df3a94",
+          "session_id": "2026-11-28-r2-ratio-summary-b36e2ff660df3a94",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户自己概括：“比值形式直接就补上条件就好了吗”。结论正确（分母为 xᵀx 时）；补充两点限制：分母为一般正定 g 时先用 y=Dx 化成 yᵀy 再补；证明题须写出缩放不变的理由或用“≤ 且能取到”。",
+            "整体流程": "比值形式：用户能概括用法（先前标受阻的原理此次能说出结论）。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "比值形式：用法已能概括，待新题实际使用一次再降级标红。"
+          ],
+          "next_action": "回访标红项。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -33188,6 +34870,90 @@
           "next_action": "回答考纲边界的不确定性及可用的简化流程。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "feab4f6384a4ae20",
+          "session_id": "2026-11-28-r2-dispatch-P3-feab4f6384a4ae20",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "二轮 #56 P3 出题：q863。",
+            "整体流程": "待作答",
+            "中间处理": "待作答",
+            "完整执行": "待作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "863",
+              "decision": "思路回顾",
+              "fragment": "(1) B 正定⇔存在可逆 D 使 B=DᵀD；(2) 令 y=Dx 把分母化成 yᵀy，回到 P1",
+              "rationale": "今日 DᵀD 讲后不熟、比值形式受阻；本题同时依赖两者，只要求说思路，不要求实算，避免加重负担。",
+              "evidence_basis": "Q23、比值形式受阻（本日）。",
+              "followup": "若 (2) 无从下手，记 P3 受阻，与比值形式一起回访。"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "q863 待作答。"
+          ],
+          "next_action": "等待作答。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "feab4f6384a4ae20",
+          "session_id": "2026-11-28-r2-feedback-P3-feab4f6384a4ae20",
+          "date": "2026-11-28",
+          "status": "本轮已复习",
+          "questions": [
+            {
+              "question_id": "863",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户：“1.证明要求特征值 2.能不能把分母正价（正交/正定）变换后然后聚焦于分子？”",
+              "review_mark": "主要路径清楚",
+              "mark_reason": "(2) 独立提出先变换分母、再只看分子，正是本路径主方法（以问句提出）；(1) 只说“要求特征值”，未说出 B 正定 ⇒ B=DᵀD 的衔接。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "关键处理“y=Dx 把 g 化成 yᵀy”的方向已说出；新分子矩阵的特征值（应为 2，而非 A 的最大特征值 5）未涉及。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "(2) 方法独立说出；(1) 判据方向对，衔接未说。",
+            "整体流程": "主要路径清楚；11-12 “正定分母比值归一化不理解”此次能提出方法。",
+            "中间处理": "取新矩阵特征值而非 A 的：未涉及，已讲。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "(1) B 正定（顺序主子式 1、1 或特征值全正）⇒ 存在可逆 D 使 B=DᵀD；D 可由配方 g=(x1−x2)²+x2² 直接得到。讲后待检验。",
+            "(2) 取变换后分子矩阵的最大特征值 2，不能直接取 A 的 5：讲后待检验。"
+          ],
+          "next_action": "二次型二轮 #54–#56 本轮完成；下一步回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "feab4f6384a4ae20",
+          "session_id": "2026-11-28-r2-recap-max-feab4f6384a4ae20",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户追问“正定⇒B=DᵀD”为何成立，并要求从头捋二次型最大值。讲解：正定→配方各平方系数 dᵢ>0→吸收 √dᵢ 得 D（或 D=Λ^{1/2}Qᵀ）；最大值主线：x=Qy 消交叉项且保约束→分配→λmax，及比值、排除方向、正定分母三种变式。无作答证据。",
+            "整体流程": "讲解",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "正定⇒DᵀD 的构造讲后待检验。",
+            "最大值主线总结讲后待用户独立复述一次。"
+          ],
+          "next_action": "等用户反馈；回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -33270,6 +35036,62 @@
           "fragments": [],
           "followups": [],
           "next_action": "继续原路径介绍；按需回访或做题",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "605a0363e4c75ff2",
+          "session_id": "2026-11-28-momo-card-102-605a0363e4c75ff2",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡102",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：有平方项时“把所有的平方项开根号，前面的系数开根号，然后聚到一起凑平方差”；如何确认变换可逆“不太能够给确定答案”，问官方步骤。",
+              "review_mark": "需纠偏",
+              "mark_reason": "描述的是对系数开根号凑平方，不是标准步骤“先把含 x1 的项全部收拢配成一个完全平方，再对剩余变量重复”；可逆性检验不会。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "可逆性确认（新变量系数矩阵行列式≠0 / 逐次配方得三角阵）用户明确不确定。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "知道用配方法，但步骤描述偏离：逐个变量收拢的顺序未说出。",
+            "整体流程": "需纠偏",
+            "中间处理": "可逆性检验受阻",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "配方法标准顺序：选一个有平方项的变量，把含它的所有项收拢配方，再处理剩余变量；讲后待独立回忆。",
+            "可逆性：写出 y=Cx 的系数矩阵查行列式；警惕凑出 (x1-x2)²+(x2-x3)²+(x3-x1)² 这类不可逆代换。",
+            "卡105“瞎配相关”：本地无正文，墨墨网站沙箱无法访问，需用户提供截图或文字。"
+          ],
+          "next_action": "继续墨墨卡 106–108；卡105 待用户提供原卡。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "605a0363e4c75ff2",
+          "session_id": "2026-11-28-zhuanti-050-051-605a0363e4c75ff2",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "呈现线代专题卡 050（求惯性指数：配方/看特征值/转化）与 051（伪配方法：变换可逆才能判正定）全文；本次为呈现讲解，无作答证据。",
+            "整体流程": "未作答",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "配方法逐变量收拢顺序：讲后待独立回忆。",
+            "伪配方法：平方和式须查变换矩阵可逆；不可逆会改变 f=1 的封闭性（椭球变柱面）。小检验 (x1+x2)²+(x2+x3)²+(x3+x1)² 是否正定，待作答。",
+            "卡105“瞎配相关”已对应到专题卡 051 伪配方法（按标题与用户指引对应），原卡待办关闭。"
+          ],
+          "next_action": "等用户答伪配方小检验；之后按 #54–#56 路径题检验或回访标红项。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -33616,6 +35438,71 @@
           "next_action": "继续原题库合同路径",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "162233f5f0d6cb7b",
+          "session_id": "2026-11-28-momo-card-94-98-162233f5f0d6cb7b",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡96–98",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：x=Cy 后新矩阵写成“CTAT”（应为 CᵀAC，判为笔误或记混待确认）；可逆线性变换要求 C 可逆；合同保持秩、正负惯性指数，其余不确定；相似是 P⁻¹AP、合同是 PᵀAP，认为两者关系不大。",
+              "review_mark": "主要概念清楚",
+              "mark_reason": "可逆变换、两种变换的公式区别都对；漏合同的等价关系三性质；未说出实对称矩阵经正交矩阵时相似⇒合同这一联系。",
+              "calculation_mark": "处理有误",
+              "calculation_reason": "新矩阵写成 CTAT，与 CᵀAC 不符；可能只是口误，待下次确认。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "卡96–98 大体回忆；合同保秩、保惯性已说出。",
+            "整体流程": "本次无题目作答；路径 P1“分别比较谱与惯性”所需的相似与合同联系未说出。",
+            "中间处理": "CᵀAC 书写有误，待确认。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "确认 x=Cy 后矩阵 CᵀAC（两侧都是 C）。",
+            "实对称矩阵：相似⇒合同（正交阵 Qᵀ=Q⁻¹），合同不推相似；在合同 P1 题上检验。"
+          ],
+          "next_action": "继续墨墨卡 99–101。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "162233f5f0d6cb7b",
+          "session_id": "2026-11-28-momo-card-96-98-correction-162233f5f0d6cb7b",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡96–98",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "更正：用户说明“CTAT”是语音识别没念清楚，本意 CᵀAC；用户确认第一批没问题。",
+              "review_mark": "主要概念清楚",
+              "mark_reason": "同上次；合同等价关系三性质与相似⇒合同是讲解后补充，未独立说出。",
+              "calculation_mark": "处理能预见",
+              "calculation_reason": "更正上次“处理有误”：CᵀAC 为口述转写错误，用户本意正确。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "卡96–98 已回忆。",
+            "整体流程": "相似⇒合同的联系由讲解补充，用户确认无问题，但未独立应用。",
+            "中间处理": "CᵀAC 已确认。",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "实对称矩阵：相似⇒合同，合同不推相似；在合同 P1 题上检验。"
+          ],
+          "next_action": "继续墨墨卡 102–105。",
+          "problem_records": [],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -33642,6 +35529,39 @@
           "fragments": [],
           "followups": [],
           "next_action": "继续原题库合同路径",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "d1b43516a14001d5",
+          "session_id": "2026-11-28-momo-card-101-d1b43516a14001d5",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡101",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：不同可逆变换下正负惯性指数不变，秩不变；合同充要条件“确实不知道了”。",
+              "review_mark": "受阻",
+              "mark_reason": "惯性不变说出；未说 r=p+q；合同充要条件明确说不知道。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "用惯性指数（或正负特征值个数）判断两实对称矩阵合同，用户明确不会。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "合同判别依据受阻，直接影响 P2“惯性筛选合同候选”。",
+            "整体流程": "无题目作答。",
+            "中间处理": "受阻",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "合同充要条件：同阶实对称，p、q 分别相同（等价于秩与 p 相同，或正、负特征值个数相同）。讲解后待独立回忆。",
+            "r=p+q 待回忆。"
+          ],
+          "next_action": "继续墨墨卡 102–105；之后在合同 P2 题上检验。",
           "problem_records": [],
           "notion_sync": "未使用"
         }
@@ -33738,7 +35658,64 @@
         "已知正定反求参数 题目",
         "路径 P1｜主子式不等式求交集"
       ],
-      "history": []
+      "history": [
+        {
+          "path_id": "1606c20a2d8ac4b8",
+          "session_id": "2026-11-28-momo-card-106-108-1606c20a2d8ac4b8",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "墨墨卡106",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：正定就是正惯性指数是满的，或者正特征值是满的。未说出定义 xᵀAx>0 对任意非零 x。",
+              "review_mark": "需纠偏",
+              "mark_reason": "说出的是充要条件而非定义；量词“任意非零向量”未涉及。",
+              "calculation_mark": "无须单列",
+              "calculation_reason": "概念卡。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "墨墨卡107",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：p=n、特征值全正（与上同一句）；顺序主子式“我不知道”。",
+              "review_mark": "受阻",
+              "mark_reason": "说出 2 个判法；顺序主子式判法与定义明确不知道。",
+              "calculation_mark": "处理受阻",
+              "calculation_reason": "顺序主子式（左上角 k 阶子式）判正定，用户明确不知道；这是含参正定题主路径。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "墨墨卡108",
+              "mode": "思路回顾",
+              "independence": "独立",
+              "evidence": "用户答：对角元“不知道”，“对角元相加（原话：对角元的秩应该是相加的秩）应该大于0吧，行列式也是大于0吧”，自述“这一节都不太确定”。原话转写不清，理解为迹>0，有不确定。",
+              "review_mark": "方向待确认",
+              "mark_reason": "行列式>0 正确；迹>0 正确但不是卡上的对角元各自>0；未谈是否充分；用户自述不确定。",
+              "calculation_mark": "处理有疑惑",
+              "calculation_reason": "必要条件与充要条件的区分，用户表达犹豫。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "正定只记得惯性/特征值判法；定义与顺序主子式缺失。",
+            "整体流程": "无题目作答；P1 主子式不等式求交集的入口受阻。",
+            "中间处理": "顺序主子式受阻",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "正定定义（任意非零 x，xᵀAx>0）讲后待回忆。",
+            "顺序主子式判正定讲后待独立回忆，并在 P1 含参题上检验。",
+            "必要条件（a_ii>0、|A|>0）不充分，反例 diag(-1,-1)、((1,2),(2,1))：讲后待检验。"
+          ],
+          "next_action": "二次型记忆卡已全部过完；下一步按二轮 #54–#56 做题检验，或先回访标红项。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        }
+      ]
     },
     "96e9fd5e167cc11c": {
       "path_id": "96e9fd5e167cc11c",
@@ -33756,7 +35733,49 @@
         "已知正定反求参数 题目",
         "路径 P3｜平方范数与满列秩"
       ],
-      "history": []
+      "history": [
+        {
+          "path_id": "698fbb1337846604",
+          "session_id": "2026-11-28-dtd-why-698fbb1337846604",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户追问卡107“A=DᵀD”为何正定；本次为讲解，无作答证据。",
+            "整体流程": "讲解：对称性、xᵀDᵀDx=‖Dx‖²≥0、取等⟺Dx=0⟺x=0（D可逆/满列秩）；非满列秩只半正定。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "DᵀD 正定 ⟺ D 满列秩（r(D)=n）：讲后待在 P3 题上检验。"
+          ],
+          "next_action": "二次型记忆卡已过完；按 #54–#56 路径题检验或回访四项标红。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "698fbb1337846604",
+          "session_id": "2026-11-28-dtd-unfamiliar-698fbb1337846604",
+          "date": "2026-11-28",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "讲解 DᵀD 正定后用户自述“这个确实没那么熟悉”。",
+            "整体流程": "讲解后仍不熟，无作答证据。",
+            "中间处理": "未验证",
+            "完整执行": "未展示"
+          },
+          "fragments": [],
+          "followups": [
+            "DᵀD 正定 ⟺ D 列满秩：用户自述不熟，标红回访，与易忘基石 B1 联动。",
+            "用户要求联动线代专题记忆卡中的二次型卡；专题卡不在已连接的教材文件夹（台账链接指向 Documents/obsidian-/40 Efforts），访问未获批，待用户授权或提供。"
+          ],
+          "next_action": "取得线代专题记忆卡二次型部分后完整呈现并对应台账。",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        }
+      ]
     },
     "fe63e114fbc45149": {
       "path_id": "fe63e114fbc45149",
@@ -33985,7 +36004,46 @@
         "求  $ f(x) $  或  $ f(x) $  的不定积分。 题目",
         "路径 P2｜先还原复合自变量"
       ],
-      "history": []
+      "history": [
+        {
+          "path_id": "8c82b1c315351950",
+          "session_id": "2026-11-29-indef-p2-issued",
+          "date": "2026-11-29",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "未作答",
+            "整体流程": "未作答",
+            "中间处理": "未作答",
+            "完整执行": "未作答"
+          },
+          "fragment_decisions": [
+            {
+              "question_id": "967",
+              "decision": "思路回顾",
+              "fragment": "复合变量换回与微分因子配平，再分部积分拆有理分式",
+              "rationale": "学生当前无纸笔仅能口述，检验能否预测变量还原/直接换元后的微分因子 1/u 与分部拆项衔接",
+              "evidence_basis": "用户明确表示当前无纸笔；本路径尚无历史记录",
+              "followup": "若口述遗漏微分因子或分部拆项，反馈时针对性校准"
+            },
+            {
+              "question_id": "1064",
+              "decision": "思路回顾",
+              "fragment": "f'(ln x) 不误作 [f(ln x)]'、分段定义域同步映射到 t<=0 与 t>0、以及两段常数 C1/C2 在 0 处连续拼接",
+              "rationale": "用户无纸笔，口述即可检验是否混淆导数记号、是否同步转换分段区间及双常数连续拼接",
+              "evidence_basis": "用户明确表示当前无纸笔；本路径尚无历史记录",
+              "followup": "若口述漏分段区间转换或漏双常数连续拼接，反馈时纠偏"
+            }
+          ],
+          "fragments": [],
+          "followups": [
+            "等待本组 2 题（q967, q1064）口述反馈"
+          ],
+          "next_action": "接收 q967、q1064 集中反馈并评价",
+          "problem_records": [],
+          "notion_sync": "未使用"
+        }
+      ]
     },
     "965429ac647c638d": {
       "path_id": "965429ac647c638d",

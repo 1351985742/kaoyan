@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信号流图｜第 154 卡交互讲解</title>
+<style>
+:root{color-scheme:light;--paper:#EEF2F0;--grid:#DCE4E1;--ink:#1D2B3A;--muted:#5E6E7A;--int:#2C5FA0;--fb:#B8322A;--fw:#2F7A4F;--mark:#F0B429;--line:#C6D0D4;
+--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong",serif;--sans:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--math:"Times New Roman","STIX Two Text",Times,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.75 var(--sans)}
+main{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+h1{font:600 2.6rem/1.15 var(--serif);margin:0 0 .4rem;letter-spacing:.02em}
+h2{font:600 1.5rem/1.3 var(--serif);margin:3rem 0 .6rem}
+h3{font:600 1.1rem/1.4 var(--serif);margin:1.4rem 0 .3rem}
+p{margin:.5rem 0;max-width:42em}
+sup{font-size:.68em;line-height:0}
+.lede{color:var(--muted);font-size:1.05rem}
+.sys{font-family:var(--math);font-size:1.5rem;margin:1.2rem 0 0}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:3px;padding:20px 22px;margin:1rem 0}
+svg{display:block;width:100%;height:auto;font-family:var(--math)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin:.8rem 0 0;padding:0;list-style:none;font-size:.92rem;color:var(--muted)}
+.legend i{display:inline-block;width:26px;border-top:3px solid;vertical-align:middle;margin-right:8px}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em}
+.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .35em .1em}
+.frac>span:last-child{padding:.1em .35em 0}
+.formula{font-family:var(--math);font-size:1.3rem;line-height:1.5;overflow-x:auto;padding:.4rem 0;white-space:nowrap}
+.term{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid;border-radius:3px;padding:0 .12em;cursor:pointer;outline-offset:2px;vertical-align:middle}
+.panel[hidden]{display:none}
+.term.fw{border-color:var(--fw)}.term.fb{border-color:var(--fb)}
+.term.on,.readback button.on{background:rgba(240,180,41,.38)}
+:focus-visible{outline:2px solid var(--int)}
+.tabs{display:flex;border-bottom:2px solid var(--ink);margin-top:1rem}
+.tabs button{font:600 1.05rem var(--serif);background:none;border:0;padding:.6rem 1.2rem;color:var(--muted);cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:.8rem 0 .3rem}
+.steps button{font:inherit;font-size:.92rem;background:#fff;border:1px solid var(--ink);border-radius:2px;padding:.25rem .8rem;cursor:pointer;color:var(--ink)}
+.steps button[aria-pressed=true]{background:var(--ink);color:#fff}
+.steptext{min-height:3.5em}
+.cap{min-height:3.2em;background:#F6F8F7;border-left:3px solid var(--mark);padding:.5rem .8rem;margin:.6rem 0 0;max-width:none}
+.readback{list-style:none;padding:0;margin:.4rem 0;display:flex;flex-wrap:wrap;gap:8px}
+.readback button{color:inherit;background:#fff;border:1px solid var(--line);border-radius:2px;padding:.2rem .7rem;cursor:pointer;font-size:.95rem;font-family:var(--math)}
+.note{border:1px dashed var(--fb);background:#fff;padding:.7rem 1rem;margin-top:1.2rem;font-size:.95rem;max-width:none}
+.branch{transition:opacity .35s}
+.branch .halo{stroke:var(--mark);stroke-width:11;stroke-opacity:0;fill:none;stroke-linecap:round;transition:stroke-opacity .2s}
+.branch .wire{fill:none;stroke-width:2.2}
+.glab{font-size:17px;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.focusing .branch{opacity:.15}
+.focusing .branch.on{opacity:1}
+.branch.on .halo{stroke-opacity:.55}
+svg[data-step="1"] .branch[data-s="2"],svg[data-step="1"] .branch[data-s="3"],svg[data-step="2"] .branch[data-s="3"]{opacity:0}
+.band{fill:#2C5FA0;fill-opacity:.05;transition:fill-opacity .2s}.band.on{fill-opacity:.16}
+.nlab{font-size:17px;fill:var(--muted)}.nbig{font-size:20px;font-weight:bold;fill:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}
+th,td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left;vertical-align:top}
+th{font-family:var(--serif);background:#F6F8F7;font-weight:600}
+.series{font-family:var(--math);font-size:1.3rem;min-height:2em;margin:.6rem 0 0}
+.go{font:inherit;background:var(--ink);color:#fff;border:0;border-radius:2px;padding:.4rem 1rem;cursor:pointer}
+.meter{position:relative;height:18px;background:#E6ECEA;border-radius:2px;margin:1.6rem 0 .4rem;max-width:560px}
+.meter .fill{height:100%;width:0;background:var(--int);border-radius:2px;transition:width .4s}
+.meter .target{position:absolute;top:-6px;bottom:-6px;left:83.33%;border-left:2px dashed var(--fb)}
+.meter .target span{position:absolute;top:-1.5rem;left:-3.2rem;white-space:nowrap;font:.9rem var(--math);color:var(--fb)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ghost{font:inherit;background:none;border:1px solid var(--ink);border-radius:2px;padding:.35rem .9rem;cursor:pointer;color:var(--ink)}
+.go:disabled{opacity:.4;cursor:default}
+ol.bone{padding-left:1.4em;max-width:42em}ol.bone li{margin:.3rem 0}
+@media (prefers-reduced-motion:reduce){.branch,.branch .halo,.band{transition:none}}
+@media (max-width:600px){h1{font-size:2rem}.sheet{padding:12px}.tabs button{padding:.5rem .7rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>信号流图</h1>
+<p class="lede">第 154 卡。三种画法都用同一个系统，和你手写笔记里的一样：</p>
+<p class="sys">H(s) = <span class="frac"><span>s + 5</span><span>(s + 1)(s + 4)</span></span> = <span class="frac"><span>s + 5</span><span>s² + 5s + 4</span></span></p>
+</header>
+
+<section>
+<h2>先认识三样东西</h2>
+<p>信号流图里只有节点和带箭头的支路。节点代表一个信号，支路把信号乘上自己的增益再送过去。一个节点的值，等于所有流进它的支路之和。</p>
+<div class="sheet"><svg id="primer" viewBox="0 0 800 140" role="img" aria-label="支路乘增益，积分器乘 s⁻¹，节点把流入的信号相加"></svg></div>
+<p>积分器 s⁻¹ 就是除以 s。三种画法都只用积分器、常数增益和节点，不用 s（微分器），所以画图前总要先把 H(s) 改写成只含 s⁻¹ 的形式。</p>
+</section>
+
+<section>
+<h2>为什么分母要写成 1 − (…)</h2>
+<p>看最简单的回路：W 收到输入 X，W 自己乘上 L 又绕回来流进 W。列方程 W = X + L·W，解出来 W = X / (1 − L)。</p>
+<p>也可以一圈一圈地看。点下面的按钮，让信号在回路里多绕几圈，看 W 怎么变化。</p>
+<div class="sheet">
+<svg id="loopsvg" viewBox="0 0 480 140" role="img" aria-label="单回路：X 流入 W，W 经增益 L 绕回自身，再输出到 Y"></svg>
+<div class="row" role="group" aria-label="选择回路增益"><span>回路增益 L 取</span><button class="ghost" data-gain="0.5" aria-pressed="true">0.5</button><button class="ghost" data-gain="-0.5" aria-pressed="false">−0.5</button></div>
+<div class="meter" aria-hidden="true"><div class="fill"></div><div class="target"><span></span></div></div>
+<p class="series" aria-live="polite"></p>
+<div class="row"><button class="go" id="loopgo">让信号再绕一圈</button><button class="ghost" id="loopreset">重来</button></div>
+<p class="cap" id="loopcap"></p>
+</div>
+<p>真实的图里，L 会带着 s⁻¹ 和负号，比如 −5s⁻¹，但代数关系完全一样。所以只要把分母凑成 1 − (…)，括号里的每一项就是一条回路的增益，可以直接读出来画。</p>
+</section>
+
+<section>
+<h2>三种画法</h2>
+<ul class="legend">
+<li><i style="border-color:var(--int)"></i>积分器 s⁻¹</li>
+<li><i style="border-color:var(--fb)"></i>回路，来自分母</li>
+<li><i style="border-color:var(--fw)"></i>前向输出，来自分子</li>
+<li><i style="border-color:var(--ink)"></i>普通增益</li>
+</ul>
+<p>公式里带下划线的项都可以点。点一下，图里对应的支路会亮起来；再点一次取消。</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="tab-d" aria-controls="p-d" aria-selected="true">直接型</button>
+<button role="tab" id="tab-p" aria-controls="p-p" aria-selected="false" tabindex="-1">并联型</button>
+<button role="tab" id="tab-c" aria-controls="p-c" aria-selected="false" tabindex="-1">级联型</button>
+</div>
+<div class="panel" id="p-d" role="tabpanel" aria-labelledby="tab-d">
+<p>先同除 s 的最高次 s²，让分母以 1 开头，再把分母写成 1 − (…)：</p>
+<p class="formula" data-g="gd">H(s) = <span class="frac"><span><button class="term fw" data-k="fw1">1·s⁻¹</button> + <button class="term fw" data-k="fw2">5·s⁻²</button></span><span>1 − ( <button class="term fb" data-k="fb1">−5s⁻¹</button> <button class="term fb" data-k="fb2">−4s⁻²</button> )</span></span></p>
+<div class="steps" role="group" aria-label="分步画图"><button data-step="1" aria-pressed="false">第 1 步：主链</button><button data-step="2" aria-pressed="false">第 2 步：分母画回路</button><button data-step="3" aria-pressed="true">第 3 步：分子画输出</button></div>
+<p class="cap steptext" id="dcap" aria-live="polite"></p>
+<div class="sheet"><svg id="gd" viewBox="0 0 800 300" data-step="3" role="img" aria-label="直接型信号流图"></svg></div>
+<h3>画完读回去检查</h3>
+<p>两条回路都经过 W，所以互相接触。两条前向通路也都经过 W，和所有回路都接触。这种情况可以直接套 H = 前向之和 ÷ (1 − 回路之和)。</p>
+<div class="readback" data-g="gd"><button data-k="fb1 fb2">回路之和：−5s⁻¹ − 4s⁻²</button><button data-k="fw1 fw2">前向之和：s⁻¹ + 5s⁻²</button></div>
+<p>代回去就是上面那个式子，图画对了。</p>
+<p class="note">原卡的文字写的是"根据分母画前向通路，根据分子画回路"，正好写反了。你手写的图是对的：分母画回路，分子画输出。建议把卡片上这句改过来。</p>
+</div>
+
+<div class="panel" id="p-p" role="tabpanel" aria-labelledby="tab-p" hidden>
+<p>先做部分分式展开，每一项改写成一阶的标准形式：</p>
+<p class="formula" data-g="gp">H(s) = <button class="term fw" data-k="up"><span class="frac"><span>4/3</span><span>s + 1</span></span></button> + <button class="term fw" data-k="dn"><span class="frac"><span>−1/3</span><span>s + 4</span></span></button> = <button class="term fw" data-k="pfw1">4/3</button>·<span class="frac"><span>s⁻¹</span><span>1 − (<button class="term fb" data-k="pfb1">−s⁻¹</button>)</span></span> + (<button class="term fw" data-k="pfw2">−1/3</button>)·<span class="frac"><span>s⁻¹</span><span>1 − (<button class="term fb" data-k="pfb2">−4s⁻¹</button>)</span></span></p>
+<div class="sheet"><svg id="gp" viewBox="0 0 800 320" role="img" aria-label="并联型信号流图"></svg></div>
+<p>每一项都是同一个形状：一个积分器，带一条自环，后面乘输出增益。自环增益 −a 对应极点 s = −a，所以并联型一眼就能看出每个极点。</p>
+<h3>画完读回去检查</h3>
+<p>这里的两条回路互不接触，不能把它们直接加在一起套公式。要每条支路单独按单回路读出来，再相加。</p>
+<div class="readback" data-g="gp"><button data-k="up">上支路：(4/3)·s⁻¹ / (1 + s⁻¹) = (4/3)/(s+1)</button><button data-k="dn">下支路：(−1/3)·s⁻¹ / (1 + 4s⁻¹) = (−1/3)/(s+4)</button></div>
+<p>两条相加就是 H(s)。</p>
+</div>
+
+<div class="panel" id="p-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+<p>先把分子分母拆成因子相乘，每个因子按一阶直接型画成一节，再首尾相接：</p>
+<p class="formula" data-g="gc">H(s) = <button class="term fw" data-k="sec1"><span class="frac"><span>s + 5</span><span>s + 1</span></span></button> · <button class="term fw" data-k="sec2"><span class="frac"><span>1</span><span>s + 4</span></span></button> = <span class="frac"><span><button class="term fw" data-k="cff">1</button> + <button class="term fw" data-k="c5">5s⁻¹</button></span><span>1 − (<button class="term fb" data-k="cfb1">−s⁻¹</button>)</span></span> · <span class="frac"><span><button class="term fw" data-k="cout">s⁻¹</button></span><span>1 − (<button class="term fb" data-k="cfb2">−4s⁻¹</button>)</span></span></p>
+<div class="sheet"><svg id="gc" viewBox="0 0 800 260" role="img" aria-label="级联型信号流图"></svg></div>
+<p>第一节的分子有常数项 1，所以要画一条绕过积分器的直通支路。第二节的分子只有 s⁻¹，就只从积分器后面输出。拆法不唯一，拆成 (s+5)/(s+4) · 1/(s+1) 也可以，图不同，系统一样。</p>
+<h3>画完读回去检查</h3>
+<p>两节的回路也互不接触。每一节单独读出来，再相乘。</p>
+<div class="readback" data-g="gc"><button data-k="sec1">第一节：(1 + 5s⁻¹)/(1 + s⁻¹) = (s+5)/(s+1)</button><button data-k="sec2">第二节：s⁻¹/(1 + 4s⁻¹) = 1/(s+4)</button></div>
+<p>两节相乘就是 H(s)。</p>
+</div>
+</section>
+
+<section>
+<h2>三种画法对比</h2>
+<table>
+<thead><tr><th></th><th>直接型</th><th>并联型</th><th>级联型</th></tr></thead>
+<tbody>
+<tr><th>先做什么</th><td>同除 sⁿ，分母写成 1 − (…)</td><td>部分分式展开</td><td>分子分母因式分解</td></tr>
+<tr><th>怎么画</th><td>一条积分器链；分母画回路，分子画输出</td><td>每一项一条支路，最后相加</td><td>每个因子一节，首尾串联</td></tr>
+<tr><th>怎么读回去</th><td>回路都接触，直接套公式</td><td>每条支路单独读，再相加</td><td>每一节单独读，再相乘</td></tr>
+<tr><th>能直接看出</th><td>多项式系数</td><td>每个极点</td><td>每组零点和极点</td></tr>
+</tbody>
+</table>
+<p>如果分母里有复数极点，比如 s² + 2s + 5，并联型和级联型就不再拆成一阶，而是把这个二阶因子保留下来，按二阶直接型画成一节。</p>
+</section>
+
+<section>
+<h2>骨架</h2>
+<ol class="bone">
+<li>先把 H(s) 改成只含 s⁻¹、分母以 1 开头的形式，写成 1 − (…)，括号里就是回路增益。</li>
+<li>直接型：分母画回路，分子画输出。并联型：部分分式展开，每项一条支路。级联型：因式分解，每个因子一节。</li>
+<li>检查：把图读回 H(s)。直接型套"前向之和 ÷ (1 − 回路之和)"，并联型逐支路相加，级联型逐节相乘。</li>
+</ol>
+</section>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg';
+const COL={int:'#2C5FA0',fb:'#B8322A',fw:'#2F7A4F',ink:'#1D2B3A'};
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+function draw(svg,spec){
+  (spec.bands||[]).forEach(b=>el('rect',{class:'band',x:b.x,y:b.y,width:b.w,height:b.h,rx:4,'data-k':b.k},svg));
+  const N=spec.nodes;
+  spec.edges.forEach(e=>{
+    const [x0,y0]=[N[e.f].x,N[e.f].y],[x2,y2]=[N[e.t].x,N[e.t].y];
+    const c=e.c||[0,0];const cx=(x0+x2)/2+c[0],cy=(y0+y2)/2+c[1];
+    const d=(c[0]||c[1])?`M${x0},${y0} Q${cx},${cy} ${x2},${y2}`:`M${x0},${y0} L${x2},${y2}`;
+    const g=el('g',{class:'branch','data-k':e.k||'','data-s':e.s||1},svg);
+    el('path',{class:'halo',d},g);
+    el('path',{class:'wire',d,stroke:COL[e.kind]},g);
+    const mx=.25*x0+.5*cx+.25*x2,my=.25*y0+.5*cy+.25*y2;
+    const L=Math.hypot(x2-x0,y2-y0),ux=(x2-x0)/L,uy=(y2-y0)/L,s=9;
+    el('polygon',{points:`${mx+ux*s},${my+uy*s} ${mx-ux*s-uy*s*.6},${my-uy*s+ux*s*.6} ${mx-ux*s+uy*s*.6},${my-uy*s-ux*s*.6}`,fill:COL[e.kind]},g);
+    const off=e.lab||(c[1]?[0,Math.sign(c[1])*16]:[0,-12]);
+    const t=el('text',{class:'glab',x:mx+off[0],y:my+off[1]+(off[1]>0?6:0),'text-anchor':'middle',fill:COL[e.kind]},g);
+    t.textContent=e.g;
+  });
+  for(const id in N){const n=N[id];el('circle',{cx:n.x,cy:n.y,r:4.5,fill:COL.ink},svg);
+    if(n.label){const lp=n.lp||[0,-14];const t=el('text',{class:n.big?'nbig':'nlab',x:n.x+lp[0],y:n.y+lp[1],'text-anchor':n.anchor||'middle'},svg);t.textContent=n.label}}
+}
+/* 三种基本元素 */
+draw(document.getElementById('primer'),{nodes:{
+  a1:{x:40,y:70,label:'a'},a2:{x:200,y:70,label:'k·a'},
+  b1:{x:300,y:70,label:'a'},b2:{x:460,y:70,label:'a / s'},
+  c1:{x:560,y:30,label:'a',lp:[-14,5],anchor:'end'},c2:{x:560,y:110,label:'b',lp:[-14,5],anchor:'end'},c3:{x:740,y:70,label:'a + b',lp:[0,-14]}},
+ edges:[{f:'a1',t:'a2',g:'k',kind:'ink'},{f:'b1',t:'b2',g:'s⁻¹',kind:'int'},{f:'c1',t:'c3',g:'1',kind:'ink'},{f:'c2',t:'c3',g:'1',kind:'ink',lab:[0,22]}]});
+/* 直接型 */
+draw(document.getElementById('gd'),{nodes:{
+  X:{x:50,y:120,label:'X(s)',big:1,lp:[0,-16]},W:{x:200,y:120,label:'W',lp:[-14,-10]},A:{x:400,y:120,label:'s⁻¹W',lp:[0,-30]},B:{x:600,y:120,label:'s⁻²W',lp:[0,-14]},Y:{x:750,y:120,label:'Y(s)',big:1,lp:[0,-16]}},
+ edges:[
+  {f:'X',t:'W',g:'1',kind:'ink',k:'fw1 fw2',s:1},
+  {f:'W',t:'A',g:'s⁻¹',kind:'int',k:'fw1 fw2 fb1 fb2',s:1},
+  {f:'A',t:'B',g:'s⁻¹',kind:'int',k:'fw2 fb2',s:1},
+  {f:'A',t:'W',g:'−5',kind:'fb',k:'fb1',s:2,c:[0,100]},
+  {f:'B',t:'W',g:'−4',kind:'fb',k:'fb2',s:2,c:[0,230]},
+  {f:'A',t:'Y',g:'1',kind:'fw',k:'fw1',s:3,c:[0,-170]},
+  {f:'B',t:'Y',g:'5',kind:'fw',k:'fw2',s:3}]});
+/* 并联型 */
+draw(document.getElementById('gp'),{
+ bands:[{x:170,y:20,w:490,h:120,k:'up'},{x:170,y:180,w:490,h:130,k:'dn'}],
+ nodes:{X:{x:50,y:160,label:'X(s)',big:1,lp:[0,-16]},U0:{x:240,y:100},U1:{x:460,y:100},D0:{x:240,y:220},D1:{x:460,y:220},Y:{x:750,y:160,label:'Y(s)',big:1,lp:[0,-16]}},
+ edges:[
+  {f:'X',t:'U0',g:'1',kind:'ink',k:'up'},
+  {f:'U0',t:'U1',g:'s⁻¹',kind:'int',k:'up pfb1',lab:[0,22]},
+  {f:'U1',t:'U0',g:'−1',kind:'fb',k:'up pfb1',c:[0,-120]},
+  {f:'U1',t:'Y',g:'4/3',kind:'fw',k:'up pfw1'},
+  {f:'X',t:'D0',g:'1',kind:'ink',k:'dn',lab:[0,24]},
+  {f:'D0',t:'D1',g:'s⁻¹',kind:'int',k:'dn pfb2'},
+  {f:'D1',t:'D0',g:'−4',kind:'fb',k:'dn pfb2',c:[0,120]},
+  {f:'D1',t:'Y',g:'−1/3',kind:'fw',k:'dn pfw2',lab:[0,26]}]});
+/* 级联型 */
+draw(document.getElementById('gc'),{
+ bands:[{x:105,y:30,w:345,h:215,k:'sec1'},{x:470,y:30,w:215,h:215,k:'sec2'}],
+ nodes:{X:{x:40,y:140,label:'X(s)',big:1,lp:[0,-16]},N0:{x:140,y:140},N1:{x:300,y:140},M:{x:430,y:140},P0:{x:500,y:140},P1:{x:650,y:140},Y:{x:760,y:140,label:'Y(s)',big:1,lp:[0,-16]}},
+ edges:[
+  {f:'X',t:'N0',g:'1',kind:'ink'},
+  {f:'N0',t:'N1',g:'s⁻¹',kind:'int',k:'sec1 c5 cfb1',lab:[0,-12]},
+  {f:'N1',t:'N0',g:'−1',kind:'fb',k:'sec1 cfb1',c:[0,150]},
+  {f:'N0',t:'M',g:'1',kind:'fw',k:'sec1 cff',c:[0,-170]},
+  {f:'N1',t:'M',g:'5',kind:'fw',k:'sec1 c5'},
+  {f:'M',t:'P0',g:'1',kind:'ink',k:'sec2'},
+  {f:'P0',t:'P1',g:'s⁻¹',kind:'int',k:'sec2 cfb2 cout'},
+  {f:'P1',t:'P0',g:'−4',kind:'fb',k:'sec2 cfb2',c:[0,150]},
+  {f:'P1',t:'Y',g:'1',kind:'fw',k:'sec2 cout'}]});
+/* 单回路图 */
+draw(document.getElementById('loopsvg'),{nodes:{X:{x:50,y:90,label:'X = 1',big:1,lp:[0,-16]},W:{x:210,y:90,label:'W',lp:[-16,-8]},V:{x:330,y:90},Y:{x:440,y:90,label:'Y',big:1,lp:[0,-16]}},
+ edges:[{f:'X',t:'W',g:'1',kind:'ink'},{f:'W',t:'V',g:'1',kind:'ink'},{f:'V',t:'W',g:'L',kind:'fb',c:[0,-110]},{f:'V',t:'Y',g:'1',kind:'ink'}]});
+
+/* 点公式项 → 支路高亮 */
+function highlight(svgId,keys){
+  const svg=document.getElementById(svgId);
+  const set=new Set(keys?keys.split(' '):[]);
+  svg.classList.toggle('focusing',set.size>0);
+  svg.querySelectorAll('.branch,.band').forEach(b=>{
+    const ks=(b.dataset.k||'').split(' ');b.classList.toggle('on',ks.some(k=>set.has(k)))});
+  document.querySelectorAll(`[data-g="${svgId}"] [data-k]`).forEach(t=>{
+    const on=keys===t.dataset.k;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on)});
+}
+document.querySelectorAll('[data-g] [data-k]').forEach(t=>{
+  t.setAttribute('aria-pressed','false');
+  t.addEventListener('click',()=>{
+    const g=t.closest('[data-g]').dataset.g;
+    if(g==='gd')setStep(3,true);
+    highlight(g,t.classList.contains('on')?'':t.dataset.k)})
+});
+
+/* 直接型分步 */
+const DCAP={1:'先画主链：分母最高是 s²，所以串两个积分器。三个节点依次是 W、s⁻¹W、s⁻²W。',
+ 2:'分母 1 − (−5s⁻¹ − 4s⁻²) 的括号里有两项，就画两条红色回路：s⁻¹W 乘 −5 回到 W，s⁻²W 乘 −4 回到 W。',
+ 3:'分子 1·s⁻¹ + 5·s⁻² 有两项，就画两条绿色输出：s⁻¹W 乘 1 送到 Y，s⁻²W 乘 5 送到 Y。这就是你笔记里的图。'};
+function setStep(n,silent){
+  document.getElementById('gd').dataset.step=n;
+  document.querySelectorAll('#p-d .steps button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.step==n));
+  document.getElementById('dcap').textContent=DCAP[n];
+  if(!silent)highlight('gd','');
+}
+document.querySelectorAll('#p-d .steps button').forEach(b=>b.addEventListener('click',()=>setStep(+b.dataset.step)));
+setStep(3);
+
+/* 选项卡 */
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function openTab(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+  document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>openTab(t));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];openTab(n);n.focus()}})});
+
+/* 回路逐圈累加 */
+let L=0.5,k=0;
+const fill=document.querySelector('.meter .fill'),tgt=document.querySelector('.meter .target'),
+ ser=document.querySelector('.series'),cap=document.getElementById('loopcap'),go=document.getElementById('loopgo');
+const fmt=x=>(Math.round(x*1000)/1000).toString().replace('-','−');
+function render(){
+  const lim=1/(1-L),sum=(1-Math.pow(L,k+1))/(1-L),scale=2.4;
+  fill.style.width=Math.max(0,sum/scale*100)+'%';
+  tgt.style.left=(lim/scale*100)+'%';tgt.firstElementChild.textContent='1/(1−L) = '+fmt(lim);
+  const terms=[];for(let i=0;i<=k;i++)terms.push(i===0?'1':fmt(Math.pow(L,i)));
+  ser.textContent='W = '+terms.join(' + ').replace(/\+ −/g,'− ')+' = '+fmt(sum);
+  const fresh=fmt(Math.pow(L,k)),prev=fmt(Math.pow(L,k-1));
+  cap.textContent=k===0?'第 0 圈：输入 X = 1 刚流进 W，还没有东西绕回来，所以 W = 1。'
+   :(k<4?'第 '+k+' 圈：上一圈新加进来的 '+prev+' 沿红色回路走一圈，乘上 L = '+fmt(L)+'，变成 '+fresh+' 又流回 W。W 现在是 '+fmt(sum)+'。'
+   :'已经绕了 '+k+' 圈，每圈带回来的量越来越小，W 停在 '+fmt(1/(1-L))+' 附近不再明显变化。这个数就是 1/(1−L)。');
+  go.disabled=k>=10;
+}
+document.querySelectorAll('[data-gain]').forEach(b=>b.addEventListener('click',()=>{
+  L=+b.dataset.gain;k=0;document.querySelectorAll('[data-gain]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}));
+go.addEventListener('click',()=>{k++;render()});
+document.getElementById('loopreset').addEventListener('click',()=>{k=0;render()});
+render();
+</script>
+</body>
+</html>
+
+
+
+

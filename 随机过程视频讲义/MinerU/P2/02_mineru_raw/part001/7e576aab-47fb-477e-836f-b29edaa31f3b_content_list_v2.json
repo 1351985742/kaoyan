@@ -1,0 +1,1512 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）"
+                    }
+                ]
+            },
+            "bbox": [
+                250,
+                90,
+                838,
+                933
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "E SAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                838,
+                29,
+                986,
+                150
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "今天做的结果应该和明天做的结果是一样的！今天的统计特性和明天的统计特性应该是一样的。平稳性：科学的可重复性"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                11,
+                100,
+                615,
+                177
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "背景: 研究者发现, 现实中有些随机过程的统计特性与观测开始的时间起点无关 (即时间平移不影响其任何统计特性), 这时被称为严格意义下的平稳随机过程 (简称严平稳随机过程), 反之称为不平稳的。通常平稳随机过程源于稳定的物理现象, 非平稳随机过程源于不稳定的物理现象。"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                181,
+                617,
+                340
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】如果随机过程   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的任意有限维概率密度函数与时间起点无关。即对任意正整数 k，任意选定 k 个时刻   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t_{1}, t_{2}, \\cdots, t_{k}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，如果将观测时间任意推移一个固定值   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\Delta \\in R"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  均有"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                357,
+                617,
+                540
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f _ {X} \\left(x _ {1}, x _ {2}, \\dots , x _ {k}; t _ {1}, t _ {2}, \\dots , t _ {k}\\right) = f _ {X} \\left(x _ {1}, x _ {2}, \\dots , x _ {k}; t _ {1} + \\Delta , t _ {2} + \\Delta , \\dots , t _ {k} + \\Delta\\right)",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8662effba9b9648336bd87abfe2af284c2ae0383c9a901ed19e8b628c3066826.jpg"
+                }
+            },
+            "bbox": [
+                75,
+                559,
+                551,
+                601
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则称随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是严格意义上的平稳或者说是严平稳或者说是狭义平稳。"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                638,
+                582,
+                677
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Remark: 上式中, 有限维的分布只与随机变量间的相对时间差有关, 与绝对时间无关。严平稳的一维和二维情况:"
+                    }
+                ]
+            },
+            "bbox": [
+                38,
+                701,
+                615,
+                777
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(1) k=1 时：一维分布与时间 t 无关，故   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f_{X}(x,t)=f_{X}(x)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                48,
+                798,
+                485,
+                838
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(2)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k = 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 时: 二维分布只与观测时间间隔  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau = t_{2} - t_{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有关, 与观测的具体时 间起点  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t_{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 无关, 故  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f_{X}(x_{1}, x_{2}; t_{1}, t_{2}) = f_{X}(x_{1}, x_{2}; \\tau)"
+                    }
+                ]
+            },
+            "bbox": [
+                10,
+                877,
+                615,
+                1000
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "一、平稳性定义、数字特征（均值与相关函数）"
+                    }
+                ]
+            },
+            "bbox": [
+                11,
+                1,
+                433,
+                46
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                29,
+                986,
+                150
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "上面两点可以推出严平稳随机过程一定具有的两个最简明的数字特征:"
+                    }
+                ]
+            },
+            "bbox": [
+                84,
+                105,
+                707,
+                150
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "① 均值   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  与 t 无关，恒为常数；"
+                    }
+                ]
+            },
+            "bbox": [
+                82,
+                172,
+                382,
+                218
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "② 自相关函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(t_{1}, t_{2})"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 只与时间间隔  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau = t_{2} - t_{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有关。即  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(t_{1}, t_{1} + \\tau) = R_{X}(\\tau)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ";"
+                    }
+                ]
+            },
+            "bbox": [
+                82,
+                266,
+                752,
+                314
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Remark：严平稳随机过程的自协方差  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "B_{X}(t_{1},t_{1} + \\tau) = R_{X}(\\tau) - a^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 也只与  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有关。而且该等式还表明，如果确定了随机过程的均值和自相关函数，就能唯一得到。"
+                    }
+                ]
+            },
+            "bbox": [
+                48,
+                338,
+                758,
+                427
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "ESAM\n— 艺 | 麻 | 研 | 途"
+                    }
+                ]
+            },
+            "bbox": [
+                875,
+                0,
+                1000,
+                112
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】同时满足①②两个数字特征的随机过程称为广义平稳随机过程，并简称平稳过程（平稳的）。"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                100,
+                697,
+                187
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Remark:"
+                    }
+                ]
+            },
+            "bbox": [
+                42,
+                198,
+                108,
+                227
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "①严平稳一定广义平稳,反之不成立。因为广义平稳只涉及一维和二维平稳。"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                235,
+                696,
+                277
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "② 通信中遇到的信号和噪声, 大多数建模至广义平稳就够了, 还没有必要限制到严平稳, 只有当涉及到需要高阶统计量 (即两维以上) 的时候 (如雷达), 才有必要考虑严平稳。所以后面当我们未特别说明时, 都只讨论广义平稳。"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                283,
+                695,
+                414
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "③ 由广义平稳的定义可知，它的方差也是常数、自协方差也仅与  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有关；"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                420,
+                678,
+                459
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【性质】实平稳随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的自相关函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\tau) = E\\{X(t)X(t + \\tau)\\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的性质："
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                483,
+                705,
+                529
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(1)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(0) = E\\{X(t)\\}^{2}\\geq 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，表示  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的平均功率；"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                574,
+                452,
+                624
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(2)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\tau) = R_{X}(-\\tau)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，即偶对称；"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                666,
+                302,
+                712
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(3)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\left|R_{X}(\\tau)\\right| \\leq R_{X}(0);"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                755,
+                198,
+                805
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(4)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\infty) = E^{2}\\{X(t)\\} = a^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 表示  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的直流功率;"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                848,
+                464,
+                894
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(5)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(0) - R_{X}(\\infty) = \\sigma^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 方差，表示  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的交流功率；"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                940,
+                475,
+                985
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字特征好求一些，它的计算要远远小于概率密度的计算，能不能用数字特征回过头来描述平稳呢？于是引进广义平稳"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                7,
+                698,
+                96
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KINGSHI\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                27,
+                986,
+                148
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = \\{x(t) | x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是样本函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的任一样本  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个确定的功率信号，它的功率谱密度为"
+                    }
+                ]
+            },
+            "bbox": [
+                2,
+                103,
+                591,
+                205
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {x} (f) \\stackrel {\\text {def}} {=} \\lim _ {T \\to + \\infty} \\frac {\\left| X _ {T} (f) \\right| ^ {2}}{T} (\\text {其中} X _ {T} (f) \\xleftarrow {F T} x (t) G _ {T} (t))",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/026cec3ed628f8365b45761d16e951b4e6ca3e679cdc832f98a0c19050b4c4c0.jpg"
+                }
+            },
+            "bbox": [
+                102,
+                222,
+                485,
+                305
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】将所有样本的功率谱的统计平均，即"
+                    }
+                ]
+            },
+            "bbox": [
+                36,
+                322,
+                375,
+                359
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {X} (f) \\stackrel {\\text { def }} {=} E \\left\\{P _ {x} (f) \\right\\} = \\lim _ {T \\rightarrow + \\infty} \\frac {E \\left\\{\\left| X _ {T} (f) \\right| ^ {2} \\right\\}}{T}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/c3c5fffd24dd45a8eb11f416bb69968fda3de075a8d45a61cad03b295ee10d36.jpg"
+                }
+            },
+            "bbox": [
+                176,
+                372,
+                446,
+                466
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "称为随机过程   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率谱密度。"
+                    }
+                ]
+            },
+            "bbox": [
+                1,
+                496,
+                254,
+                533
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "该定义相当直观，但用它来计算功率谱却很难。那如何方便地求一个随机过程的功率谱  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 呢？对于确定性功率信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{x}(f) \\xleftarrow{FT} R_{xx}(\\tau)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。其实这种关系对平稳随机过程同样成立。"
+                    }
+                ]
+            },
+            "bbox": [
+                2,
+                557,
+                591,
+                712
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定理】（维纳辛钦定理）平稳过程有：  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\tau)\\xleftarrow{FT}P_{X}(f)"
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                729,
+                470,
+                770
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由维纳辛钦定理，可有以下结论："
+                    }
+                ]
+            },
+            "bbox": [
+                32,
+                790,
+                281,
+                827
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(1) 平稳过程的平均功率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(0)=\\int_{-\\infty}^{+\\infty}P_{X}(f)df"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ;"
+                    }
+                ]
+            },
+            "bbox": [
+                10,
+                844,
+                362,
+                894
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(2) 各态历经过程的任一样本函数的功率谱等于过程的功率谱;"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                907,
+                487,
+                944
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(3)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)\\geq 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，且  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 偶对称；"
+                    }
+                ]
+            },
+            "bbox": [
+                11,
+                962,
+                269,
+                1000
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "二、平稳过程的功率谱密度"
+                    }
+                ]
+            },
+            "bbox": [
+                2,
+                0,
+                246,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = \\{x(t)\\mid x(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                107,
+                105,
+                219,
+                148
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                838,
+                27,
+                986,
+                148
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】设一个随机相位的余弦波为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 其中  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "A"
+                    },
+                    {
+                        "type": "text",
+                        "content": "、 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega_0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 均为常数,  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\theta"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是在  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "(0, 2\\pi)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 内均匀分布的随机变量。求  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的均值、方差、自相关函数、功率谱、平均功率。"
+                    }
+                ]
+            },
+            "bbox": [
+                14,
+                25,
+                664,
+                222
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = A\\cos (\\omega_0t + \\theta)"
+                    }
+                ]
+            },
+            "bbox": [
+                332,
+                27,
+                497,
+                68
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega_{0}"
+                    }
+                ]
+            },
+            "bbox": [
+                585,
+                35,
+                606,
+                68
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KINESE\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                27,
+                986,
+                148
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "背景：随机过程的数字特征（均值、相关函数）是对随机过程的所有样本函数的统计平均，但实际中很难测得大量样本。那如何得到一个随机过程的数字特征？"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                138,
+                680,
+                268
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】设  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的任意一次实现（样本函数）。它是确定的时间函数，进而可以对它求时间平均值，其时间均值和时间相关函数分别定义为："
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                290,
+                679,
+                401
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {\\overline {{{x (t)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t \\qquad (\\text {或记为} \\overline {{{a}}})} \\\\ & {\\overline {{{x (t) x (t + \\tau)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t (\\text {或记为} \\overline {{{R (\\tau)}}})} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/29e34c2fd1eb6cd159811b1cd38feb2d6fbfa46dfa690ffc2969f659e4b3bb16.jpg"
+                }
+            },
+            "bbox": [
+                145,
+                424,
+                550,
+                596
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "三、各态历经性（时间平均代替统计平均）"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                31,
+                434,
+                79
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                27,
+                986,
+                148
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】如果平稳随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的统计平均值等于它的任一次实现的时间平均值。也就是说：对  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的任意一个实现  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 均有"
+                    }
+                ]
+            },
+            "bbox": [
+                7,
+                118,
+                642,
+                246
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(1)"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                309,
+                50,
+                348
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\underbrace {\\left(a \\triangleq E \\{X (t) \\}\\right)} _ {\\text {统计平均}} = \\underbrace {\\left(\\overline {{a}} \\triangleq \\lim _ {T \\rightarrow + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t (\\text {时常又记为} \\overline {{x (t)}})\\right)} _ {\\text {时间平均}}\\tag{2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/57561cb3b86544caad19063f9f7eacb7801d6a2f45418e611cacde869ec3fc04.jpg"
+                }
+            },
+            "bbox": [
+                54,
+                288,
+                488,
+                412
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "R _ {X} (\\tau) = \\underbrace {\\overline {{{x (t) x (t + \\tau)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t} _ {\\text {样本} x (t) \\text {的自相关}}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/0dd301e6058fbe23c8e1a9aed93d98253061255eed58c0b77b129f202be02aad.jpg"
+                }
+            },
+            "bbox": [
+                50,
+                444,
+                403,
+                555
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "。则称该平稳随机过程具有各态历经性。"
+                    }
+                ]
+            },
+            "bbox": [
+                8,
+                564,
+                331,
+                601
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "各态历经的含义: 随机过程的任一次实现都经历了随机过程的所有可能状态。因此, 在求解各种统计平均 (均值、自相关函数等) 时, 无需作无限多次的试验,用一次实现的 “时间平均” 值即可代替过程的 “统计平均” 值, 从而测量和计算可以大大简化。"
+                    }
+                ]
+            },
+            "bbox": [
+                6,
+                605,
+                648,
+                770
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "注意：具有各态历经的随机过程一定平稳，反之不对。在通信中的随机信号和噪声，一般均能满足各态历经条件。"
+                    }
+                ]
+            },
+            "bbox": [
+                6,
+                774,
+                643,
+                861
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】设一个随机相位的余弦波为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，其中  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "A"
+                    },
+                    {
+                        "type": "text",
+                        "content": "、 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega_0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 均为常数， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\theta"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是在  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "(0, 2\\pi)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 内均匀分布的随机变量。请考察  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是否具有各态历经性。"
+                    }
+                ]
+            },
+            "bbox": [
+                6,
+                875,
+                641,
+                1000
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "我们发现, 实际中的很多平稳过程可以用一次试验得到的样本函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的时间平均来代替随机过程的统计平均, 确切地说:"
+                    }
+                ]
+            },
+            "bbox": [
+                7,
+                0,
+                642,
+                101
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KISAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                27,
+                986,
+                148
+            ]
+        }
+    ]
+]

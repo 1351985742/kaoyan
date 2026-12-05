@@ -1,0 +1,528 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = \\{x(t) | x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是样本函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的任一样本  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个确定的功率信号，它的功率谱密度为"
+                    }
+                ]
+            },
+            "bbox": [
+                1,
+                103,
+                591,
+                205
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {x} (f) \\stackrel {\\text {def}} {=} \\lim _ {T \\to + \\infty} \\frac {\\left| X _ {T} (f) \\right| ^ {2}}{T} (\\text {其中} X _ {T} (f) \\xleftarrow {F T} x (t) G _ {T} (t))",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/06fec13901486301eb41ee3dbf0883b90fb90f275a304ff92c6cd5579f24a268.jpg"
+                }
+            },
+            "bbox": [
+                102,
+                222,
+                485,
+                304
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定义】将所有样本的功率谱的统计平均，即"
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                322,
+                375,
+                359
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {X} (f) \\stackrel {\\text { def }} {=} E \\left\\{P _ {x} (f) \\right\\} = \\lim _ {T \\rightarrow + \\infty} \\frac {E \\left\\{\\left| X _ {T} (f) \\right| ^ {2} \\right\\}}{T}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/28e6bf60ce945427f69c76768a2dd879973ff6291430c2d1ed6e4fc25713231c.jpg"
+                }
+            },
+            "bbox": [
+                176,
+                372,
+                446,
+                467
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "称为随机过程   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率谱密度。"
+                    }
+                ]
+            },
+            "bbox": [
+                1,
+                497,
+                254,
+                534
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "该定义相当直观，但用它来计算功率谱却很难。那如何方便地求一个随机过程的功率谱  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 呢？对于确定性功率信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{x}(f) \\xleftarrow{FT} R_{xx}(\\tau)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。其实这种关系对平稳随机过程同样成立。"
+                    }
+                ]
+            },
+            "bbox": [
+                2,
+                556,
+                592,
+                712
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【定理】（维纳辛钦定理）平稳过程有：  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\tau)\\xleftarrow{FT}P_{X}(f)"
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                730,
+                470,
+                771
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由维纳辛钦定理，可有以下结论："
+                    }
+                ]
+            },
+            "bbox": [
+                32,
+                790,
+                281,
+                827
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(1) 平稳过程的平均功率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(0)=\\int_{-\\infty}^{+\\infty}P_{X}(f)df"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ;"
+                    }
+                ]
+            },
+            "bbox": [
+                10,
+                844,
+                362,
+                896
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(2) 各态历经过程的任一样本函数的功率谱等于过程的功率谱;"
+                    }
+                ]
+            },
+            "bbox": [
+                9,
+                909,
+                487,
+                946
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(3)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)\\geq 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，且  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 偶对称；"
+                    }
+                ]
+            },
+            "bbox": [
+                11,
+                964,
+                269,
+                1000
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "二、平稳过程的功率谱密度"
+                    }
+                ]
+            },
+            "bbox": [
+                2,
+                0,
+                246,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = \\{x(t)\\mid x(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                107,
+                103,
+                219,
+                146
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "ESAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                838,
+                27,
+                987,
+                148
+            ]
+        }
+    ],
+    [
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x (t) \\longrightarrow \\boxed { \\begin{array}{c} L T I \\\\ h (t) \\\\ H (f) \\end{array} } \\longrightarrow y (t) = x (t) * h (t)   Y (f) = F (f) X (f)",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e4c0e2600c995c6850ee057c578979d6379468201445766afdb23a6166ef3213.jpg"
+                }
+            },
+            "bbox": [
+                159,
+                176,
+                544,
+                313
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则输出随机过程为"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                333,
+                177,
+                374
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "Y (t) = \\left\\{y (t) = x (t) * h (t) = \\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) x (t - \\upsilon) d \\upsilon \\mid x (t) \\text {是所有可能的输入} \\right\\}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d44353f687243ea28b6713b9ef8ee8364a25e91fd3abd0d7f5602c756fea4030.jpg"
+                }
+            },
+            "bbox": [
+                81,
+                400,
+                618,
+                480
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                510,
+                44,
+                549
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\boxed {Y (t) = X (t) * h (t) = \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) X (t - \\tau) \\mathrm{d} \\tau}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/feca3c50e4c37eb3984b81866633ad8de4c56402d5d7aaffa7238c9385c26f8f.jpg"
+                }
+            },
+            "bbox": [
+                201,
+                554,
+                502,
+                636
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "下面我们讨论, 当输入随机过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是平稳的 (均值为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 自相关函数为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{X}(\\tau)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 功率谱密度  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{X}(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ") 时, 求输出过程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "Y(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的统计特性 (均值、自相关函数、功率谱、概率分布)。"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                662,
+                686,
+                862
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "设输入随机过程为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t)=\\left\\{x(t)\\mid x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是所有可能的输入   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\}"
+                    }
+                ]
+            },
+            "bbox": [
+                52,
+                83,
+                501,
+                135
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "X(t) = \\{x(t)\\mid x(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                210,
+                85,
+                336,
+                133
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                    }
+                ]
+            },
+            "bbox": [
+                837,
+                27,
+                986,
+                148
+            ]
+        }
+    ]
+]

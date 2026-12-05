@@ -1,0 +1,3748 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        239,
+                        48,
+                        806,
+                        504
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                239,
+                                48,
+                                806,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        239,
+                                        48,
+                                        806,
+                                        504
+                                    ],
+                                    "type": "text",
+                                    "content": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        805,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                805,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        805,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "ESAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        239,
+                        48,
+                        806,
+                        504
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                239,
+                                48,
+                                806,
+                                504
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        239,
+                                        48,
+                                        806,
+                                        504
+                                    ],
+                                    "type": "text",
+                                    "content": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        154,
+                        771,
+                        219
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                154,
+                                771,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "通信系统中的主要噪声 "
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": " 来源于大量自由电子热运动产生的噪声, 我们称之为热噪声。它具有三个典型的特征:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        144,
+                        232,
+                        732,
+                        256
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                144,
+                                232,
+                                732,
+                                256
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": "① 频率范围很广，它均匀分布在大约从接近零频率开始，直到 "
+                                },
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "10^{12}"
+                                },
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": " Hz;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        144,
+                        268,
+                        652,
+                        291
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                144,
+                                268,
+                                652,
+                                291
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        144,
+                                        268,
+                                        652,
+                                        291
+                                    ],
+                                    "type": "text",
+                                    "content": "② 是平稳的；（后面谈及噪声，我们都默认是平稳过程）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        113,
+                        292,
+                        771,
+                        365
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                292,
+                                771,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        292,
+                                        771,
+                                        365
+                                    ],
+                                    "type": "text",
+                                    "content": "③ 热噪声的取值恰好服从高斯分布；（实际中大多数噪声都有这样的特点）基于上述特点，我们建立起白噪声和高斯随机过程的数学模型，来对通信系统中的噪声进行数学描述。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        803,
+                        15,
+                        948,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                803,
+                                15,
+                                948,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        803,
+                                        15,
+                                        948,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 1,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        154,
+                        771,
+                        219
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                154,
+                                771,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "通信系统中的主要噪声 "
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        154,
+                                        771,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": " 来源于大量自由电子热运动产生的噪声, 我们称之为热噪声。它具有三个典型的特征:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        144,
+                        232,
+                        732,
+                        256
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                144,
+                                232,
+                                732,
+                                256
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": "① 频率范围很广，它均匀分布在大约从接近零频率开始，直到 "
+                                },
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "10^{12}"
+                                },
+                                {
+                                    "bbox": [
+                                        144,
+                                        232,
+                                        732,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": " Hz;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        144,
+                        268,
+                        652,
+                        291
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                144,
+                                268,
+                                652,
+                                291
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        144,
+                                        268,
+                                        652,
+                                        291
+                                    ],
+                                    "type": "text",
+                                    "content": "② 是平稳的；（后面谈及噪声，我们都默认是平稳过程）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        113,
+                        292,
+                        771,
+                        365
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                292,
+                                771,
+                                365
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        292,
+                                        771,
+                                        365
+                                    ],
+                                    "type": "text",
+                                    "content": "③ 热噪声的取值恰好服从高斯分布；（实际中大多数噪声都有这样的特点）基于上述特点，我们建立起白噪声和高斯随机过程的数学模型，来对通信系统中的噪声进行数学描述。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        37,
+                        57,
+                        657,
+                        125
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                57,
+                                657,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】若随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 维（"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n=1,2,\\cdots"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "）分布均服从正态分布，则称它是正态过程或高斯过程。这时 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\left(X(t_{1}), X(t_{2}), \\cdots, X(t_{n})\\right)^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 的概率密度函数为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        93,
+                        140,
+                        601,
+                        189
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                93,
+                                140,
+                                601,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        93,
+                                        140,
+                                        601,
+                                        189
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "f _ {X} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}; t _ {1}, t _ {2}, \\dots , t _ {n}\\right) = \\frac {1}{(2 \\pi) ^ {n / 2} | \\mathbf {B} | ^ {1 / 2}} \\exp \\left\\{- \\frac {1}{2} (\\vec {x} - \\vec {a}) ^ {T} \\mathbf {B} ^ {- 1} (\\vec {x} - \\vec {a}) \\right\\}",
+                                    "image_path": "d0c1c6e18b8d378c34d026d702b3ae3ec6b9d38eb2e45c71c4cdb4ca43a32bb4.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        37,
+                        207,
+                        573,
+                        232
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                207,
+                                573,
+                                232
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": "其中  "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\vec{x}=(x_{1},x_{2},\\cdots,x_{n})^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": " ， "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\vec{a}\\triangleq(EX(t_{1}),EX(t_{2}),\\cdots,EX(t_{n}))^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": " ，协方差矩阵"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        90,
+                        244,
+                        595,
+                        344
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                90,
+                                244,
+                                595,
+                                344
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        90,
+                                        244,
+                                        595,
+                                        344
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\mathbf {B} = \\left[ \\begin{array}{c c c c} \\operatorname{cov} \\big (X (t _ {1}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {n}) \\big) \\\\ \\operatorname{cov} \\big (X (t _ {2}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {n}) \\big) \\\\ \\vdots & \\vdots & & \\vdots \\\\ \\operatorname{cov} \\big (X (t _ {n}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {n}) \\big) \\end{array} \\right] 。",
+                                    "image_path": "13c0be8c934d91059d26ff28fde62b84ba42dba845db1aa9902fdd21ebcac2b1.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "bbox": [
+                        77,
+                        349,
+                        141,
+                        368
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                77,
+                                349,
+                                141,
+                                368
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        349,
+                                        141,
+                                        368
+                                    ],
+                                    "type": "text",
+                                    "content": "【性质】"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        370,
+                        657,
+                        412
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                370,
+                                657,
+                                412
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 高斯过程的 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "text",
+                                    "content": " 维分布只依赖于各随机变量的均值、方差、协方差。故只需要研究它的数字特征即可；"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        413,
+                        371,
+                        434
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                413,
+                                371,
+                                434
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        413,
+                                        371,
+                                        434
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 广义平稳的高斯过程也是严平稳的;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        444,
+                        657,
+                        509
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                444,
+                                657,
+                                509
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": "(3) 若高斯过程在不同时刻的取值 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t_{1}), X(t_{2}), \\cdots, X(t_{n})"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": " 是不相关的，则 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t_{1}), X(t_{2}), \\cdots, X(t_{n})"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": " 一定是相互独立的；"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        521,
+                        648,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                521,
+                                648,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        521,
+                                        648,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "(4) 高斯过程经过线性变换（如线性系统）后，得到的也是高斯过程；（不证）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        39,
+                        0,
+                        222,
+                        19
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                0,
+                                222,
+                                19
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        0,
+                                        222,
+                                        19
+                                    ],
+                                    "type": "text",
+                                    "content": "1.5.1 高斯随机过程"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        360,
+                        59,
+                        454,
+                        78
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                360,
+                                59,
+                                454,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        360,
+                                        59,
+                                        454,
+                                        78
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "(n=1,2,\\cdots)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        79
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                79
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        79
+                                    ],
+                                    "type": "text",
+                                    "content": "KISAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 2,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        37,
+                        57,
+                        657,
+                        125
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                57,
+                                657,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】若随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 维（"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n=1,2,\\cdots"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "）分布均服从正态分布，则称它是正态过程或高斯过程。这时 "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\left(X(t_{1}), X(t_{2}), \\cdots, X(t_{n})\\right)^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        57,
+                                        657,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": " 的概率密度函数为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        93,
+                        140,
+                        601,
+                        189
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                93,
+                                140,
+                                601,
+                                189
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        93,
+                                        140,
+                                        601,
+                                        189
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "f _ {X} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}; t _ {1}, t _ {2}, \\dots , t _ {n}\\right) = \\frac {1}{(2 \\pi) ^ {n / 2} | \\mathbf {B} | ^ {1 / 2}} \\exp \\left\\{- \\frac {1}{2} (\\vec {x} - \\vec {a}) ^ {T} \\mathbf {B} ^ {- 1} (\\vec {x} - \\vec {a}) \\right\\}",
+                                    "image_path": "d0c1c6e18b8d378c34d026d702b3ae3ec6b9d38eb2e45c71c4cdb4ca43a32bb4.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        37,
+                        207,
+                        573,
+                        232
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                207,
+                                573,
+                                232
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": "其中  "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\vec{x}=(x_{1},x_{2},\\cdots,x_{n})^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": " ， "
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\vec{a}\\triangleq(EX(t_{1}),EX(t_{2}),\\cdots,EX(t_{n}))^{T}"
+                                },
+                                {
+                                    "bbox": [
+                                        37,
+                                        207,
+                                        573,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": " ，协方差矩阵"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        90,
+                        244,
+                        595,
+                        344
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                90,
+                                244,
+                                595,
+                                344
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        90,
+                                        244,
+                                        595,
+                                        344
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\mathbf {B} = \\left[ \\begin{array}{c c c c} \\operatorname{cov} \\big (X (t _ {1}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {n}) \\big) \\\\ \\operatorname{cov} \\big (X (t _ {2}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {n}) \\big) \\\\ \\vdots & \\vdots & & \\vdots \\\\ \\operatorname{cov} \\big (X (t _ {n}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {n}) \\big) \\end{array} \\right] 。",
+                                    "image_path": "13c0be8c934d91059d26ff28fde62b84ba42dba845db1aa9902fdd21ebcac2b1.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "bbox": [
+                        77,
+                        349,
+                        141,
+                        368
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                77,
+                                349,
+                                141,
+                                368
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        349,
+                                        141,
+                                        368
+                                    ],
+                                    "type": "text",
+                                    "content": "【性质】"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        370,
+                        657,
+                        412
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                370,
+                                657,
+                                412
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 高斯过程的 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        370,
+                                        657,
+                                        412
+                                    ],
+                                    "type": "text",
+                                    "content": " 维分布只依赖于各随机变量的均值、方差、协方差。故只需要研究它的数字特征即可；"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        413,
+                        371,
+                        434
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                413,
+                                371,
+                                434
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        413,
+                                        371,
+                                        434
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 广义平稳的高斯过程也是严平稳的;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        444,
+                        657,
+                        509
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                444,
+                                657,
+                                509
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": "(3) 若高斯过程在不同时刻的取值 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t_{1}), X(t_{2}), \\cdots, X(t_{n})"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": " 是不相关的，则 "
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t_{1}), X(t_{2}), \\cdots, X(t_{n})"
+                                },
+                                {
+                                    "bbox": [
+                                        47,
+                                        444,
+                                        657,
+                                        509
+                                    ],
+                                    "type": "text",
+                                    "content": " 一定是相互独立的；"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        47,
+                        521,
+                        648,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                521,
+                                648,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        521,
+                                        648,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "(4) 高斯过程经过线性变换（如线性系统）后，得到的也是高斯过程；（不证）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        113,
+                        63,
+                        553,
+                        102
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                63,
+                                553,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "双边功率谱密度 "
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = \\frac{n_{0}}{2} (-\\infty < f < +\\infty)"
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": " 单位： "
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathrm{W / Hz}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        114,
+                        113,
+                        552,
+                        137
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                113,
+                                552,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": "或单边功率谱密度 "
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = n_{0}"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": " （"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "0 < f < +\\infty"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": "）单位：W/Hz"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        19,
+                        160,
+                        646,
+                        218
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                19,
+                                160,
+                                646,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n_0"
+                                },
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": " 为正常数，则称该噪声为白噪声。（名词源于：白光在可见光的频谱范围内所有频率分量的数值都相等）。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        58,
+                        221,
+                        243,
+                        242
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                221,
+                                243,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        221,
+                                        243,
+                                        242
+                                    ],
+                                    "type": "text",
+                                    "content": "“白噪声”模型的特点:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        251,
+                        648,
+                        314
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                251,
+                                648,
+                                314
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": "① 自相关 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau) = \\frac{n_0}{2} \\delta(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": " （假设了它是平稳的）。这表明白噪声仅在 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau = 0"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": " 时才相关，而在任意两个不同时刻（"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau \\neq 0"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": "）的随机变量都是不相关的。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        321,
+                        648,
+                        444
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                321,
+                                648,
+                                444
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": "② 由于其带宽无限, 故其平均功率无穷大 ("
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(0) = \\int_{-\\infty}^{+\\infty} \\frac{n_0}{2} \\mathrm{d}f = \\infty"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": ")。因此, 真正的白噪声是不存在的, 它只是构造的一种理想化噪声模型。实际中, 只要噪声的功率谱均匀分布的频率范围远远大于系统的工作频带, 我们就可以把它视为白噪声, 如热噪声 (均匀分布在大约从接近零频率开始, 直到 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "10^{12} \\mathrm{~Hz}"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": ")。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        21,
+                        454,
+                        650,
+                        528
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                21,
+                                454,
+                                650,
+                                528
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        21,
+                                        454,
+                                        650,
+                                        528
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】如果白噪声取值的概率分布服从高斯分布，则称高斯白噪声，我们常将它作为通信信道中的噪声模型。高斯白噪声在任意两个不同时刻上的随机变量之间，不仅互不相关，甚至统计独立。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        5,
+                        0,
+                        251,
+                        18
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                5,
+                                0,
+                                251,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        5,
+                                        0,
+                                        251,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "1.5.2 白噪声、高斯白噪声"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        57,
+                        21,
+                        593,
+                        44
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                21,
+                                593,
+                                44
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        21,
+                                        593,
+                                        44
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】如果噪声  "
+                                },
+                                {
+                                    "bbox": [
+                                        57,
+                                        21,
+                                        593,
+                                        44
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        57,
+                                        21,
+                                        593,
+                                        44
+                                    ],
+                                    "type": "text",
+                                    "content": "  的功率谱密度在所有频率上均为一个常数，即"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KISAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 3,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        113,
+                        63,
+                        553,
+                        102
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                63,
+                                553,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "双边功率谱密度 "
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = \\frac{n_{0}}{2} (-\\infty < f < +\\infty)"
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": " 单位： "
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        63,
+                                        553,
+                                        102
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathrm{W / Hz}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        114,
+                        113,
+                        552,
+                        137
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                113,
+                                552,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": "或单边功率谱密度 "
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = n_{0}"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": " （"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "0 < f < +\\infty"
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        113,
+                                        552,
+                                        137
+                                    ],
+                                    "type": "text",
+                                    "content": "）单位：W/Hz"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        19,
+                        160,
+                        646,
+                        218
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                19,
+                                160,
+                                646,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n_0"
+                                },
+                                {
+                                    "bbox": [
+                                        19,
+                                        160,
+                                        646,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": " 为正常数，则称该噪声为白噪声。（名词源于：白光在可见光的频谱范围内所有频率分量的数值都相等）。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        58,
+                        221,
+                        243,
+                        242
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                221,
+                                243,
+                                242
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        221,
+                                        243,
+                                        242
+                                    ],
+                                    "type": "text",
+                                    "content": "“白噪声”模型的特点:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        251,
+                        648,
+                        314
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                251,
+                                648,
+                                314
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": "① 自相关 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau) = \\frac{n_0}{2} \\delta(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": " （假设了它是平稳的）。这表明白噪声仅在 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau = 0"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": " 时才相关，而在任意两个不同时刻（"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau \\neq 0"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        251,
+                                        648,
+                                        314
+                                    ],
+                                    "type": "text",
+                                    "content": "）的随机变量都是不相关的。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        321,
+                        648,
+                        444
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                321,
+                                648,
+                                444
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": "② 由于其带宽无限, 故其平均功率无穷大 ("
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(0) = \\int_{-\\infty}^{+\\infty} \\frac{n_0}{2} \\mathrm{d}f = \\infty"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": ")。因此, 真正的白噪声是不存在的, 它只是构造的一种理想化噪声模型。实际中, 只要噪声的功率谱均匀分布的频率范围远远大于系统的工作频带, 我们就可以把它视为白噪声, 如热噪声 (均匀分布在大约从接近零频率开始, 直到 "
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "10^{12} \\mathrm{~Hz}"
+                                },
+                                {
+                                    "bbox": [
+                                        18,
+                                        321,
+                                        648,
+                                        444
+                                    ],
+                                    "type": "text",
+                                    "content": ")。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        21,
+                        454,
+                        650,
+                        528
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                21,
+                                454,
+                                650,
+                                528
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        21,
+                                        454,
+                                        650,
+                                        528
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】如果白噪声取值的概率分布服从高斯分布，则称高斯白噪声，我们常将它作为通信信道中的噪声模型。高斯白噪声在任意两个不同时刻上的随机变量之间，不仅互不相关，甚至统计独立。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        12,
+                        35,
+                        557,
+                        251
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                35,
+                                557,
+                                251
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】白噪声通过理想矩形的低通滤波器后, 输出的噪声称为低通白噪声。假设低通滤波器的传输特性为 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "|H(f)| = \\begin{cases} 1, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": ", 则低通白噪声的功率谱为 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = \\begin{cases} \\frac{n_{0}}{2}, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": " (功率谱限制在 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "|f| \\leq f_{H}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": " 内, 在此之外为零, 通常把这样的噪声称为带限白噪声), 自相关 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau) = n_{0} f_{H} \\frac{\\sin(2\\pi f_{H} \\tau)}{(2\\pi f_{H} \\tau)}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": ", 如下所示"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        72,
+                        287,
+                        216,
+                        393
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                72,
+                                287,
+                                216,
+                                393
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        287,
+                                        216,
+                                        393
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                72,
+                                                287,
+                                                216,
+                                                393
+                                            ],
+                                            "type": "image",
+                                            "image_path": "87c29973f9f2d4bfdde3324e49e0ac20925509436a6c8bf2828137e5282bd2f9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        260,
+                        265,
+                        501,
+                        393
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                260,
+                                265,
+                                501,
+                                393
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        260,
+                                        265,
+                                        501,
+                                        393
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                260,
+                                                265,
+                                                501,
+                                                393
+                                            ],
+                                            "type": "image",
+                                            "image_path": "b64c00904ec3dbeebe562785a475a747bd72f0a914b9ff49f12b241406b6d72b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        12,
+                        408,
+                        557,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                408,
+                                557,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "可见, 这种带限白噪声只有在 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau = \\frac{k}{2f_{H}} (k = 1,2,\\dots)"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 上得到的随机变量才不相关。也就是根据采样定理, 按照最大采样间隔 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "T = \\frac{1}{2f_{H}}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 进行抽样, 得到的各抽样值是互不相关的随机变量。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        12,
+                        0,
+                        153,
+                        16
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                0,
+                                153,
+                                16
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        0,
+                                        153,
+                                        16
+                                    ],
+                                    "type": "text",
+                                    "content": "1.5.3 低通白噪声"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        79
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                79
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        79
+                                    ],
+                                    "type": "text",
+                                    "content": "KISAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 4,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        12,
+                        35,
+                        557,
+                        251
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                35,
+                                557,
+                                251
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】白噪声通过理想矩形的低通滤波器后, 输出的噪声称为低通白噪声。假设低通滤波器的传输特性为 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "|H(f)| = \\begin{cases} 1, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": ", 则低通白噪声的功率谱为 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f) = \\begin{cases} \\frac{n_{0}}{2}, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": " (功率谱限制在 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "|f| \\leq f_{H}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": " 内, 在此之外为零, 通常把这样的噪声称为带限白噪声), 自相关 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau) = n_{0} f_{H} \\frac{\\sin(2\\pi f_{H} \\tau)}{(2\\pi f_{H} \\tau)}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        35,
+                                        557,
+                                        251
+                                    ],
+                                    "type": "text",
+                                    "content": ", 如下所示"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        72,
+                        287,
+                        216,
+                        393
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                72,
+                                287,
+                                216,
+                                393
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        287,
+                                        216,
+                                        393
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                72,
+                                                287,
+                                                216,
+                                                393
+                                            ],
+                                            "type": "image",
+                                            "image_path": "87c29973f9f2d4bfdde3324e49e0ac20925509436a6c8bf2828137e5282bd2f9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        260,
+                        265,
+                        501,
+                        393
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                260,
+                                265,
+                                501,
+                                393
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        260,
+                                        265,
+                                        501,
+                                        393
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                260,
+                                                265,
+                                                501,
+                                                393
+                                            ],
+                                            "type": "image",
+                                            "image_path": "b64c00904ec3dbeebe562785a475a747bd72f0a914b9ff49f12b241406b6d72b.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        12,
+                        408,
+                        557,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                408,
+                                557,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "可见, 这种带限白噪声只有在 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tau = \\frac{k}{2f_{H}} (k = 1,2,\\dots)"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 上得到的随机变量才不相关。也就是根据采样定理, 按照最大采样间隔 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "T = \\frac{1}{2f_{H}}"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        408,
+                                        557,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 进行抽样, 得到的各抽样值是互不相关的随机变量。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        28,
+                        68,
+                        644,
+                        91
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                68,
+                                644,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        68,
+                                        644,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】白噪声通过理想矩形的带通滤波器后，输出的噪声称为带通白噪声。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        23,
+                        102,
+                        666,
+                        344
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                102,
+                                666,
+                                344
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": "假设带通滤波器的传输特性为 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\left|H(f)\\right|=\\begin{cases}1,f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，则带通白噪声的功率谱为 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f)=\\begin{cases}\\frac{n_{0}}{2},f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，自相关\n"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau)=n_{0}B\\frac{\\sin(\\pi B\\tau)}{(\\pi B\\tau)}\\cos(2\\pi f_{c}t)"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，平均功率 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "N=n_{0}B"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        25,
+                        354,
+                        732,
+                        431
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                354,
+                                732,
+                                431
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": "Remark: 实际通信系统中的带通滤波器, 通常都满足 "
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "0 \\ll f_{c}"
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": " 且 "
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "B \\ll f_{c}"
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": ", 此时称为窄带滤波器, 此时得到的带通白噪声又特别地称为窄带高斯白噪声。后面我们会专门研究它的时域表达式和统计特性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        24,
+                        21,
+                        191,
+                        45
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                24,
+                                21,
+                                191,
+                                45
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        21,
+                                        191,
+                                        45
+                                    ],
+                                    "type": "text",
+                                    "content": "1.5.4 带通白噪声"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 5,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        28,
+                        68,
+                        644,
+                        91
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                28,
+                                68,
+                                644,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        28,
+                                        68,
+                                        644,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】白噪声通过理想矩形的带通滤波器后，输出的噪声称为带通白噪声。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        23,
+                        102,
+                        666,
+                        344
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                102,
+                                666,
+                                344
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": "假设带通滤波器的传输特性为 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\left|H(f)\\right|=\\begin{cases}1,f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，则带通白噪声的功率谱为 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{n}(f)=\\begin{cases}\\frac{n_{0}}{2},f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，自相关\n"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R(\\tau)=n_{0}B\\frac{\\sin(\\pi B\\tau)}{(\\pi B\\tau)}\\cos(2\\pi f_{c}t)"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " ，平均功率 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "N=n_{0}B"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        102,
+                                        666,
+                                        344
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        25,
+                        354,
+                        732,
+                        431
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                354,
+                                732,
+                                431
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": "Remark: 实际通信系统中的带通滤波器, 通常都满足 "
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "0 \\ll f_{c}"
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": " 且 "
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "B \\ll f_{c}"
+                                },
+                                {
+                                    "bbox": [
+                                        25,
+                                        354,
+                                        732,
+                                        431
+                                    ],
+                                    "type": "text",
+                                    "content": ", 此时称为窄带滤波器, 此时得到的带通白噪声又特别地称为窄带高斯白噪声。后面我们会专门研究它的时域表达式和统计特性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "medium",
+    "_ocr_enable": true,
+    "_version_name": "3.4.4"
+}

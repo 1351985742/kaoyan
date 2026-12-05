@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幅频特性｜第 155 卡</title>
+<style>
+:root{color-scheme:light;--paper:#EEF2F0;--grid:#DCE4E1;--ink:#1D2B3A;--muted:#5E6E7A;--int:#2C5FA0;--fb:#B8322A;--fw:#2F7A4F;--mark:#F0B429;--line:#C6D0D4;
+--serif:"Songti SC","Noto Serif CJK SC","STSong",serif;--sans:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--math:"Times New Roman","STIX Two Text",Times,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.75 var(--sans)}
+main{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+h1{font:600 2.4rem/1.15 var(--serif);margin:0 0 .4rem}
+h2{font:600 1.45rem/1.3 var(--serif);margin:2.6rem 0 .5rem}
+p,ol{max-width:42em;margin:.5rem 0}
+ol{padding-left:1.4em}li{margin:.35rem 0}
+.m{font-family:var(--math);font-size:1.12em}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:3px;padding:18px;margin:1rem 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+svg{display:block;width:100%;height:auto;font-family:var(--math)}
+.ctl{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:200px;accent-color:var(--mark)}
+.read{font-family:var(--math);font-size:1.15rem;background:#F6F8F7;border-left:3px solid var(--mark);padding:.5rem .8rem;margin-top:10px}
+.cap{font-size:.95rem;color:var(--muted);margin:.4rem 0 0}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left}
+th{font-family:var(--serif);background:#F6F8F7;font-weight:600}
+:focus-visible{outline:2px solid var(--int)}
+@media (max-width:640px){.pair{grid-template-columns:1fr}h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+<main>
+<h1>幅频特性</h1>
+<p>第 155 卡。目标是画出 <span class="m">|H(jω)|</span> 随 <span class="m">ω</span> 变化的大致形状。例子用卡片上那道题：</p>
+<p class="m" style="font-size:1.4rem">H(s) = (s + c) / [(s + a)(s + b)]，取 c = 0.5，a = 1，b = 3</p>
+
+<h2>流程</h2>
+<ol>
+<li>把 <span class="m">H(s)</span> 写成 <span class="m">K·(s − z₁)(s − z₂)… / [(s − p₁)(s − p₂)…]</span>，每个 s 前面的系数化成 1，常数 K 单独提出来。</li>
+<li>在 s 平面上标出零点 ○ 和极点 ×。</li>
+<li>在虚轴上取点 jω。从每个零点、每个极点各连一条线到 jω，量出长度。</li>
+<li>代公式：<span class="m">|H(jω)| = K × (零点连线长度之积) ÷ (极点连线长度之积)</span>。</li>
+<li>至少算三个点：<span class="m">ω = 0</span>、<span class="m">ω → ∞</span>，以及零点或极点附近的频率。连成光滑曲线。<span class="m">|H(jω)|</span> 关于 ω 对称，负频率那边照着翻过去画。</li>
+</ol>
+
+<h2>拖动 jω，看连线长度怎么变</h2>
+<p>左图是 s 平面，右图是画出来的幅频曲线。拖动滑块，黄色的点 jω 沿虚轴往上走，右图同步描出对应的 <span class="m">|H|</span>。</p>
+<div class="sheet">
+<div class="pair">
+<svg id="sp" viewBox="0 0 380 340" role="img" aria-label="s 平面：零点 −0.5，极点 −1 和 −3，以及到 jω 的三条连线"></svg>
+<svg id="cv" viewBox="0 0 380 340" role="img" aria-label="幅频曲线 |H(jω)|"></svg>
+</div>
+<div class="ctl"><label for="w">ω</label><input id="w" type="range" min="0" max="8" step="0.05" value="0"></div>
+<div class="read" id="rd" aria-live="polite"></div>
+</div>
+<p>三个关键点可以直接看图算出来。</p>
+<table>
+<thead><tr><th>位置</th><th>连线长度</th><th>|H(jω)|</th></tr></thead>
+<tbody>
+<tr><td>ω = 0（原点）</td><td>N = c，M₁ = a，M₂ = b</td><td class="m">c/(ab) = 0.5/3 ≈ 0.167，卡片上写的就是这个值</td></tr>
+<tr><td>ω 从 0 刚往上走</td><td>零点离虚轴最近，N 变长得最快</td><td>分子涨得比分母快，曲线先上升</td></tr>
+<tr><td>ω → ∞</td><td>三条线都约等于 ω</td><td class="m">ω/(ω·ω) = 1/ω → 0，曲线最后下降到 0</td></tr>
+</tbody>
+</table>
+<p>所以曲线先升后降，和卡片上的手绘图一样。</p>
+<h2>零点抑制，极点增强</h2>
+<p>从公式能直接看出来：jω 走到某个零点附近时，分子上那条线很短，<span class="m">|H|</span> 被压小；走到某个极点附近时，分母上那条线很短，<span class="m">|H|</span> 被抬高。零点或极点离虚轴越近，这个效果越明显。</p>
+<p>下面这个系统的极点在 <span class="m">−0.2 ± j2</span>，离虚轴很近。拖动滑块，jω 经过 <span class="m">j2</span> 附近时，极点连线突然变得很短，曲线出现一个尖峰。</p>
+<div class="sheet">
+<div class="pair">
+<svg id="sp2" viewBox="0 0 380 340" role="img" aria-label="s 平面：极点 −0.2±j2"></svg>
+<svg id="cv2" viewBox="0 0 380 340" role="img" aria-label="幅频曲线，在 ω=2 附近有尖峰"></svg>
+</div>
+<div class="ctl"><label for="w2">ω</label><input id="w2" type="range" min="0" max="5" step="0.02" value="0"></div>
+<div class="read" id="rd2" aria-live="polite"></div>
+</div>
+<p class="m">H(s) = 4 / (s² + 0.4s + 4.04)</p>
+<p>反过来，如果零点正好在虚轴上，比如 <span class="m">±j2</span>，那么 jω 走到 j2 时零点连线长度为 0，<span class="m">|H| = 0</span>，这个频率被完全滤掉。</p>
+
+<h2>两个边界情况</h2>
+<p>极点正好在虚轴上时，jω 走到那里连线长度为 0，<span class="m">|H|</span> 变成无穷大。这时系统不稳定，<span class="m">H(jω)</span> 不能直接由 <span class="m">H(s)</span> 代入得到，要用傅里叶变换去求，结果在那个频率处有一个冲激。</p>
+<p>没有零点也没有极点的那部分，相当于 K 本身，模长就是 K。</p>
+
+<h2>三点法</h2>
+<p>不画 s 平面也可以，直接代 <span class="m">s = jω</span>，算 <span class="m">ω = 0</span>、一个中间值（比如 1）、<span class="m">ω → ∞</span> 三个点的 <span class="m">|H|</span>，再连起来。缺点是看不出中间有没有峰。所以有零点或极点离虚轴很近时，用几何法更稳。</p>
+
+<h2>骨架</h2>
+<ol>
+<li><span class="m">|H(jω)| = K × 零点连线之积 ÷ 极点连线之积</span>，连线都是从零点或极点连到虚轴上的 jω。</li>
+<li>先算 <span class="m">ω = 0</span> 和 <span class="m">ω → ∞</span> 两头，再看中间经过哪些零点、极点附近。</li>
+<li>靠近零点，曲线下凹；靠近极点，曲线上凸；离虚轴越近，凹凸越明显。</li>
+</ol>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x,y,'font-size':16,fill:'#1D2B3A'},a||{}),p);t.textContent=s;return t}
+const f2=x=>x.toFixed(2);
+function setup(o){
+  const sp=document.getElementById(o.sp),cv=document.getElementById(o.cv),sl=document.getElementById(o.sl),rd=document.getElementById(o.rd);
+  const O={x:o.ox,y:o.oy||300},S=o.sc;const P=(re,im)=>[O.x+re*S,O.y-im*S];
+  el('line',{x1:10,y1:O.y,x2:370,y2:O.y,stroke:'#5E6E7A'},sp);el('line',{x1:O.x,y1:330,x2:O.x,y2:15,stroke:'#5E6E7A'},sp);
+  txt(sp,372,O.y-8,'σ',{'text-anchor':'end'});txt(sp,O.x+8,26,'jω');
+  const lines=[];
+  o.z.forEach(z=>lines.push({re:z[0],im:z[1],c:'#2F7A4F',n:'N'}));
+  o.p.forEach(p=>lines.push({re:p[0],im:p[1],c:'#B8322A',n:'M'}));
+  lines.forEach((L,i)=>{L.el=el('line',{stroke:L.c,'stroke-width':2.2},sp);L.lab=txt(sp,0,0,'',{fill:L.c,'font-size':15})});
+  o.z.forEach(z=>{const [x,y]=P(z[0],z[1]);el('circle',{cx:x,cy:y,r:7,fill:'#fff',stroke:'#2F7A4F','stroke-width':2.5},sp);if(z[1]===0)txt(sp,x,y+24,String(z[0]).replace('-','−'),{'text-anchor':'middle','font-size':14})});
+  o.p.forEach(p=>{const [x,y]=P(p[0],p[1]);el('path',{d:`M${x-7},${y-7}L${x+7},${y+7}M${x-7},${y+7}L${x+7},${y-7}`,stroke:'#B8322A','stroke-width':2.8},sp);if(p[1]===0)txt(sp,x,y+24,String(p[0]).replace('-','−'),{'text-anchor':'middle','font-size':14})});
+  (o.ticks||[]).forEach(t=>{const [x,y]=P(0,t);el('line',{x1:x-4,y1:y,x2:x+4,y2:y,stroke:'#5E6E7A'},sp);txt(sp,x+8,y+5,'j'+t,{'font-size':13,fill:'#5E6E7A'})});
+  const dot=el('circle',{r:7,fill:'#F0B429',stroke:'#1D2B3A','stroke-width':1.5},sp);
+  /* curve */
+  const cx0=40,cy0=300,W=320,Hh=260,wmax=+sl.max;
+  const X=w=>cx0+w/wmax*W,Y=h=>cy0-h/o.hmax*Hh;
+  el('line',{x1:cx0,y1:cy0,x2:370,y2:cy0,stroke:'#5E6E7A'},cv);el('line',{x1:cx0,y1:cy0,x2:cx0,y2:20,stroke:'#5E6E7A'},cv);
+  txt(cv,372,cy0-8,'ω',{'text-anchor':'end'});txt(cv,cx0+8,30,'|H(jω)|');
+  for(let w=1;w<=wmax;w++){el('line',{x1:X(w),y1:cy0,x2:X(w),y2:cy0+5,stroke:'#5E6E7A'},cv);txt(cv,X(w),cy0+22,w,{'text-anchor':'middle','font-size':13,fill:'#5E6E7A'})}
+  const mag=w=>{let num=o.K,den=1;o.z.forEach(z=>num*=Math.hypot(z[0],w-z[1]));o.p.forEach(p=>den*=Math.hypot(p[0],w-p[1]));return num/den};
+  let d='';for(let i=0;i<=400;i++){const w=i/400*wmax;d+=(i?'L':'M')+X(w)+','+Y(mag(w))}
+  el('path',{d,fill:'none',stroke:'#C6D0D4','stroke-width':2,'stroke-dasharray':'5 4'},cv);
+  const trace=el('path',{fill:'none',stroke:'#2C5FA0','stroke-width':3},cv);
+  (o.mark||[]).forEach(m=>{el('line',{x1:cx0-4,y1:Y(m.v),x2:cx0,y2:Y(m.v),stroke:'#5E6E7A'},cv);txt(cv,cx0-6,Y(m.v)+5,m.t,{'text-anchor':'end','font-size':13})});
+  const cdot=el('circle',{r:6,fill:'#F0B429',stroke:'#1D2B3A','stroke-width':1.5},cv);
+  function upd(){
+    const w=+sl.value,[jx,jy]=P(0,w);dot.setAttribute('cx',jx);dot.setAttribute('cy',jy);
+    const parts={N:[],M:[]};
+    lines.forEach(L=>{const [x,y]=P(L.re,L.im);L.el.setAttribute('x1',x);L.el.setAttribute('y1',y);L.el.setAttribute('x2',jx);L.el.setAttribute('y2',jy);
+      const len=Math.hypot(L.re,w-L.im);parts[L.n].push(len);
+      L.lab.setAttribute('x',(x+jx)/2-6);L.lab.setAttribute('y',(y+jy)/2-6);L.lab.textContent=f2(len)});
+    let dd='';const n=Math.max(1,Math.round(w/wmax*400));for(let i=0;i<=n;i++){const ww=i/400*wmax;dd+=(i?'L':'M')+X(ww)+','+Y(mag(ww))}
+    trace.setAttribute('d',dd);cdot.setAttribute('cx',X(w));cdot.setAttribute('cy',Y(mag(w)));
+    const num=parts.N.length?parts.N.map(f2).join(' × '):'1';
+    rd.textContent=`ω = ${f2(w)}：|H| = ${o.K!==1?o.K+' × ':''}${num} ÷ (${parts.M.map(f2).join(' × ')}) = ${mag(w).toFixed(3)}`;
+  }
+  sl.addEventListener('input',upd);upd();
+}
+setup({sp:'sp',cv:'cv',sl:'w',rd:'rd',ox:300,sc:80,K:1,z:[[-0.5,0]],p:[[-1,0],[-3,0]],hmax:0.3,ticks:[1,2,3],mark:[{v:1/6,t:'c/ab'}]});
+setup({sp:'sp2',cv:'cv2',sl:'w2',rd:'rd2',ox:190,oy:220,sc:40,K:4,z:[],p:[[-0.2,2],[-0.2,-2]],hmax:5.5,ticks:[1,2,3,4],mark:[{v:4/4.04,t:'≈1'}]});
+</script>
+</body>
+</html>
+

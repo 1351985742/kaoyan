@@ -1,0 +1,450 @@
+[
+    {
+        "type": "text",
+        "text": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）",
+        "bbox": [
+            248,
+            89,
+            839,
+            935
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "ESAME\n— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            838,
+            27,
+            986,
+            148
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "通信系统中的主要噪声 $n(t)$ 来源于大量自由电子热运动产生的噪声, 我们称之为热噪声。它具有三个典型的特征:",
+        "bbox": [
+            118,
+            285,
+            803,
+            406
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "① 频率范围很广，它均匀分布在大约从接近零频率开始，直到 $10^{12}$ Hz;",
+        "bbox": [
+            150,
+            430,
+            762,
+            474
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "② 是平稳的；（后面谈及噪声，我们都默认是平稳过程）",
+        "bbox": [
+            150,
+            497,
+            679,
+            539
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "③ 热噪声的取值恰好服从高斯分布；（实际中大多数噪声都有这样的特点）基于上述特点，我们建立起白噪声和高斯随机过程的数学模型，来对通信系统中的噪声进行数学描述。",
+        "bbox": [
+            117,
+            541,
+            803,
+            677
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            836,
+            27,
+            987,
+            148
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【定义】若随机过程 $X(t)$ 的任意 $n$ 维（ $n=1,2,\\cdots$ ）分布均服从正态分布，则称它是正态过程或高斯过程。这时 $\\left(X(t_{1}), X(t_{2}), \\cdots, X(t_{n})\\right)^{T}$ 的概率密度函数为",
+        "bbox": [
+            38,
+            105,
+            684,
+            231
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\nf _ {X} \\left(x _ {1}, x _ {2}, \\dots , x _ {n}; t _ {1}, t _ {2}, \\dots , t _ {n}\\right) = \\frac {1}{(2 \\pi) ^ {n / 2} | \\mathbf {B} | ^ {1 / 2}} \\exp \\left\\{- \\frac {1}{2} (\\vec {x} - \\vec {a}) ^ {T} \\mathbf {B} ^ {- 1} (\\vec {x} - \\vec {a}) \\right\\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            96,
+            259,
+            626,
+            350
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "其中 $\\vec{x}=(x_{1},x_{2},\\cdots,x_{n})^{T}$ ， $\\vec{a}\\triangleq(EX(t_{1}),EX(t_{2}),\\cdots,EX(t_{n}))^{T}$ ，协方差矩阵",
+        "bbox": [
+            38,
+            384,
+            596,
+            430
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathbf {B} = \\left[ \\begin{array}{c c c c} \\operatorname{cov} \\big (X (t _ {1}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {1}), X (t _ {n}) \\big) \\\\ \\operatorname{cov} \\big (X (t _ {2}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {2}), X (t _ {n}) \\big) \\\\ \\vdots & \\vdots & & \\vdots \\\\ \\operatorname{cov} \\big (X (t _ {n}), X (t _ {1}) \\big) & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {2}) \\big) & \\dots & \\operatorname{cov} \\big (X (t _ {n}), X (t _ {n}) \\big) \\end{array} \\right] 。\n$$",
+        "text_format": "latex",
+        "bbox": [
+            93,
+            452,
+            619,
+            638
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【性质】",
+        "bbox": [
+            80,
+            647,
+            146,
+            682
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(1) 高斯过程的 $n$ 维分布只依赖于各随机变量的均值、方差、协方差。故只需要研究它的数字特征即可；",
+        "bbox": [
+            48,
+            686,
+            684,
+            764
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(2) 广义平稳的高斯过程也是严平稳的;",
+        "bbox": [
+            48,
+            766,
+            386,
+            805
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(3) 若高斯过程在不同时刻的取值 $X(t_{1}), X(t_{2}), \\cdots, X(t_{n})$ 是不相关的，则 $X(t_{1}), X(t_{2}), \\cdots, X(t_{n})$ 一定是相互独立的；",
+        "bbox": [
+            48,
+            823,
+            684,
+            944
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(4) 高斯过程经过线性变换（如线性系统）后，得到的也是高斯过程；（不证）",
+        "bbox": [
+            48,
+            966,
+            675,
+            1000
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "1.5.1 高斯随机过程",
+        "bbox": [
+            40,
+            0,
+            231,
+            35
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "$(n=1,2,\\cdots)$",
+        "bbox": [
+            375,
+            109,
+            472,
+            144
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "KISAME\n— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            837,
+            27,
+            986,
+            146
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "双边功率谱密度 $P_{n}(f) = \\frac{n_{0}}{2} (-\\infty < f < +\\infty)$ 单位： $\\mathrm{W / Hz}$",
+        "bbox": [
+            117,
+            116,
+            576,
+            189
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "或单边功率谱密度 $P_{n}(f) = n_{0}$ （ $0 < f < +\\infty$ ）单位：W/Hz",
+        "bbox": [
+            118,
+            209,
+            575,
+            254
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "其中 $n_0$ 为正常数，则称该噪声为白噪声。（名词源于：白光在可见光的频谱范围内所有频率分量的数值都相等）。",
+        "bbox": [
+            19,
+            296,
+            672,
+            404
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "“白噪声”模型的特点:",
+        "bbox": [
+            60,
+            410,
+            253,
+            448
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "① 自相关 $R(\\tau) = \\frac{n_0}{2} \\delta(\\tau)$ （假设了它是平稳的）。这表明白噪声仅在 $\\tau = 0$ 时才相关，而在任意两个不同时刻（ $\\tau \\neq 0$ ）的随机变量都是不相关的。",
+        "bbox": [
+            18,
+            465,
+            675,
+            582
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "② 由于其带宽无限, 故其平均功率无穷大 ( $R(0) = \\int_{-\\infty}^{+\\infty} \\frac{n_0}{2} \\mathrm{d}f = \\infty$ )。因此, 真正的白噪声是不存在的, 它只是构造的一种理想化噪声模型。实际中, 只要噪声的功率谱均匀分布的频率范围远远大于系统的工作频带, 我们就可以把它视为白噪声, 如热噪声 (均匀分布在大约从接近零频率开始, 直到 $10^{12} \\mathrm{~Hz}$ )。",
+        "bbox": [
+            18,
+            595,
+            675,
+            823
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【定义】如果白噪声取值的概率分布服从高斯分布，则称高斯白噪声，我们常将它作为通信信道中的噪声模型。高斯白噪声在任意两个不同时刻上的随机变量之间，不仅互不相关，甚至统计独立。",
+        "bbox": [
+            21,
+            842,
+            677,
+            979
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "1.5.2 白噪声、高斯白噪声",
+        "bbox": [
+            5,
+            0,
+            261,
+            33
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "【定义】如果噪声 $n(t)$ 的功率谱密度在所有频率上均为一个常数，即",
+        "bbox": [
+            59,
+            38,
+            617,
+            81
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "KISAME\n— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            837,
+            27,
+            986,
+            148
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【定义】白噪声通过理想矩形的低通滤波器后, 输出的噪声称为低通白噪声。假设低通滤波器的传输特性为 $|H(f)| = \\begin{cases} 1, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}$ , 则低通白噪声的功率谱为 $P_{n}(f) = \\begin{cases} \\frac{n_{0}}{2}, & |f| \\leq f_{H} \\\\ 0, & \\text{其它} \\end{cases}$ (功率谱限制在 $|f| \\leq f_{H}$ 内, 在此之外为零, 通常把这样的噪声称为带限白噪声), 自相关 $R(\\tau) = n_{0} f_{H} \\frac{\\sin(2\\pi f_{H} \\tau)}{(2\\pi f_{H} \\tau)}$ , 如下所示",
+        "bbox": [
+            12,
+            64,
+            580,
+            465
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/87c29973f9f2d4bfdde3324e49e0ac20925509436a6c8bf2828137e5282bd2f9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            75,
+            532,
+            225,
+            729
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b64c00904ec3dbeebe562785a475a747bd72f0a914b9ff49f12b241406b6d72b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            270,
+            491,
+            521,
+            729
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "可见, 这种带限白噪声只有在 $\\tau = \\frac{k}{2f_{H}} (k = 1,2,\\dots)$ 上得到的随机变量才不相关。也就是根据采样定理, 按照最大采样间隔 $T = \\frac{1}{2f_{H}}$ 进行抽样, 得到的各抽样值是互不相关的随机变量。",
+        "bbox": [
+            12,
+            756,
+            580,
+            1000
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "1.5.3 低通白噪声",
+        "bbox": [
+            12,
+            0,
+            159,
+            29
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "KISAME\n— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            837,
+            27,
+            986,
+            146
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【定义】白噪声通过理想矩形的带通滤波器后，输出的噪声称为带通白噪声。",
+        "bbox": [
+            29,
+            126,
+            670,
+            168
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "假设带通滤波器的传输特性为 $\\left|H(f)\\right|=\\begin{cases}1,f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}$ ，则带通白噪声的功率谱为 $P_{n}(f)=\\begin{cases}\\frac{n_{0}}{2},f_{c}-\\frac{B}{2}\\leq\\left|f\\right|\\leq f_{c}+\\frac{B}{2}\\\\0\\text{,其它}\\end{cases}$ ，自相关 $R(\\tau)=n_{0}B\\frac{\\sin(\\pi B\\tau)}{(\\pi B\\tau)}\\cos(2\\pi f_{c}t)$ ，平均功率 $N=n_{0}B$ 。",
+        "bbox": [
+            23,
+            189,
+            693,
+            638
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Remark: 实际通信系统中的带通滤波器, 通常都满足 $0 \\ll f_{c}$ 且 $B \\ll f_{c}$ , 此时称为窄带滤波器, 此时得到的带通白噪声又特别地称为窄带高斯白噪声。后面我们会专门研究它的时域表达式和统计特性。",
+        "bbox": [
+            26,
+            656,
+            762,
+            799
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "1.5.4 带通白噪声",
+        "bbox": [
+            25,
+            38,
+            198,
+            83
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "KESAME\n— 芝 | 麻 | 研 | 途 —",
+        "bbox": [
+            837,
+            27,
+            986,
+            148
+        ],
+        "page_idx": 5
+    }
+]

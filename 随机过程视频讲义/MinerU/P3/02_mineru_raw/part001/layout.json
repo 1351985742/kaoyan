@@ -1,0 +1,3152 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        240,
+                        47,
+                        806,
+                        503
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                47,
+                                806,
+                                503
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        47,
+                                        806,
+                                        503
+                                    ],
+                                    "type": "text",
+                                    "content": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KISAME\n— 艺 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        240,
+                        47,
+                        806,
+                        503
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                240,
+                                47,
+                                806,
+                                503
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        47,
+                                        806,
+                                        503
+                                    ],
+                                    "type": "text",
+                                    "content": "1.1 概率复习\n1.2 随机过程的概念及其统计特性\n1.3 平稳随机过程\n一、平稳性定义、数字特征（均值与相关函数）\n二、平稳过程的功率谱密度\n三、各态历经性（时间平均代替统计平均）\n1.4 平稳随机过程通过线性时不变系统\n1.5 通信系统中噪声的数学模型：高斯白噪声\n1.5.1 高斯随机过程\n1.5.2 白噪声、高斯白噪声\n1.5.3 低通噪声\n1.5.4 带通噪声\n1.6 接收机前端的窄带系统的输出信号\n1.6.1 窄带过程\n1.6.2 窄带平稳高斯过程（“噪声”的分析）\n1.6.3 正弦波加窄带高斯噪声（“信号+噪声”的分析）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        64,
+                        618,
+                        133
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                64,
+                                618,
+                                133
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】如果平稳随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 的统计平均值等于它的任一次实现的时间平均值。也就是说：对 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意一个实现 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 均有"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        17,
+                        155,
+                        470,
+                        223
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                17,
+                                155,
+                                470,
+                                223
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        17,
+                                        155,
+                                        470,
+                                        223
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "(1) \\underbrace {\\left(a \\triangleq E \\left\\{X (t) \\right\\}\\right)} _ {\\text {统计平均}} = \\underbrace {\\left(\\overline {{{a}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t (\\text {时常又记为} \\overline {{{x (t)}}})\\right)} _ {\\text {时间平均}}",
+                                    "image_path": "b245a324ea3200f2802de69c6866661c2e794ec80ff6a97dc69887e83cd79999.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        19,
+                        239,
+                        387,
+                        300
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                19,
+                                239,
+                                387,
+                                300
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        19,
+                                        239,
+                                        387,
+                                        300
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "R _ {X} (\\tau) = \\underbrace {\\overline {{x (t) x (t + \\tau)}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t} _ {\\text {样本} x (t) \\text {的自相关}} \\tag {2}",
+                                    "image_path": "7003357d7ee879b599aa07af08da7a5657c2ff045be46434725b8f6958cf496a.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        8,
+                        303,
+                        319,
+                        325
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                8,
+                                303,
+                                319,
+                                325
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        8,
+                                        303,
+                                        319,
+                                        325
+                                    ],
+                                    "type": "text",
+                                    "content": "。则称该平稳随机过程具有各态历经性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        327,
+                        623,
+                        416
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                327,
+                                623,
+                                416
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        327,
+                                        623,
+                                        416
+                                    ],
+                                    "type": "text",
+                                    "content": "各态历经的含义: 随机过程的任一次实现都经历了随机过程的所有可能状态。因此, 在求解各种统计平均 (均值、自相关函数等) 时, 无需作无限多次的试验,用一次实现的 “时间平均” 值即可代替过程的 “统计平均” 值, 从而测量和计算可以大大简化。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        418,
+                        618,
+                        465
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                418,
+                                618,
+                                465
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        418,
+                                        618,
+                                        465
+                                    ],
+                                    "type": "text",
+                                    "content": "注意：具有各态历经的随机过程一定平稳，反之不对。在通信中的随机信号和噪声，一般均能满足各态历经条件。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        472,
+                        616,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                472,
+                                616,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】设一个随机相位的余弦波为 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": ", 其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "A"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "、"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\omega_0"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 均为常数, "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\theta"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 是在 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "(0, 2\\pi)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 内均匀分布的随机变量。请考察 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 是否具有各态历经性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        6,
+                        0,
+                        617,
+                        55
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                0,
+                                617,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        0,
+                                        617,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": "我们发现, 实际中的很多平稳过程可以用一次试验得到的样本函数 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        0,
+                                        617,
+                                        55
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        0,
+                                        617,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": " 的时间平均来代替随机过程的统计平均, 确切地说:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KISAME\n— 艺 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 1,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        64,
+                        618,
+                        133
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                64,
+                                618,
+                                133
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】如果平稳随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 的统计平均值等于它的任一次实现的时间平均值。也就是说：对 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意一个实现 "
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        7,
+                                        64,
+                                        618,
+                                        133
+                                    ],
+                                    "type": "text",
+                                    "content": " 均有"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        17,
+                        155,
+                        470,
+                        223
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                17,
+                                155,
+                                470,
+                                223
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        17,
+                                        155,
+                                        470,
+                                        223
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "(1) \\underbrace {\\left(a \\triangleq E \\left\\{X (t) \\right\\}\\right)} _ {\\text {统计平均}} = \\underbrace {\\left(\\overline {{{a}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t (\\text {时常又记为} \\overline {{{x (t)}}})\\right)} _ {\\text {时间平均}}",
+                                    "image_path": "b245a324ea3200f2802de69c6866661c2e794ec80ff6a97dc69887e83cd79999.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        19,
+                        239,
+                        387,
+                        300
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                19,
+                                239,
+                                387,
+                                300
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        19,
+                                        239,
+                                        387,
+                                        300
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "R _ {X} (\\tau) = \\underbrace {\\overline {{x (t) x (t + \\tau)}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t} _ {\\text {样本} x (t) \\text {的自相关}} \\tag {2}",
+                                    "image_path": "7003357d7ee879b599aa07af08da7a5657c2ff045be46434725b8f6958cf496a.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        8,
+                        303,
+                        319,
+                        325
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                8,
+                                303,
+                                319,
+                                325
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        8,
+                                        303,
+                                        319,
+                                        325
+                                    ],
+                                    "type": "text",
+                                    "content": "。则称该平稳随机过程具有各态历经性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        327,
+                        623,
+                        416
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                327,
+                                623,
+                                416
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        327,
+                                        623,
+                                        416
+                                    ],
+                                    "type": "text",
+                                    "content": "各态历经的含义: 随机过程的任一次实现都经历了随机过程的所有可能状态。因此, 在求解各种统计平均 (均值、自相关函数等) 时, 无需作无限多次的试验,用一次实现的 “时间平均” 值即可代替过程的 “统计平均” 值, 从而测量和计算可以大大简化。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        418,
+                        618,
+                        465
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                418,
+                                618,
+                                465
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        418,
+                                        618,
+                                        465
+                                    ],
+                                    "type": "text",
+                                    "content": "注意：具有各态历经的随机过程一定平稳，反之不对。在通信中的随机信号和噪声，一般均能满足各态历经条件。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        6,
+                        472,
+                        616,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                6,
+                                472,
+                                616,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】设一个随机相位的余弦波为 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": ", 其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "A"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "、"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\omega_0"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 均为常数, "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\theta"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 是在 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "(0, 2\\pi)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 内均匀分布的随机变量。请考察 "
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        6,
+                                        472,
+                                        616,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": " 是否具有各态历经性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        16,
+                        75,
+                        653,
+                        144
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                75,
+                                653,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        75,
+                                        653,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "背景：随机过程的数字特征（均值、相关函数）是对随机过程的所有样本函数的统计平均，但实际中很难测得大量样本。那如何得到一个随机过程的数字特征？"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        16,
+                        156,
+                        652,
+                        217
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                156,
+                                652,
+                                217
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】设 "
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": " 是随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意一次实现（样本函数）。它是确定的时间函数，进而可以对它求时间平均值，其时间均值和时间相关函数分别定义为："
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        141,
+                        229,
+                        528,
+                        322
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                141,
+                                229,
+                                528,
+                                322
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        141,
+                                        229,
+                                        528,
+                                        322
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {\\overline {{{x (t)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t \\qquad (\\text {或记为} \\overline {{{a}}})} \\\\ & {\\overline {{{x (t) x (t + \\tau)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t (\\text {或记为} \\overline {{{R (\\tau)}}})} \\end{array}",
+                                    "image_path": "5d1fa930bc9795f5607e7f2e2048133bb59e254dd7fd4109ef453b869d1d7c7d.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        17,
+                        18,
+                        417,
+                        43
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                17,
+                                18,
+                                417,
+                                43
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        17,
+                                        18,
+                                        417,
+                                        43
+                                    ],
+                                    "type": "text",
+                                    "content": "三、各态历经性（时间平均代替统计平均）"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        803,
+                        15,
+                        948,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                803,
+                                15,
+                                948,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        803,
+                                        15,
+                                        948,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 2,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        16,
+                        75,
+                        653,
+                        144
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                75,
+                                653,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        75,
+                                        653,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "背景：随机过程的数字特征（均值、相关函数）是对随机过程的所有样本函数的统计平均，但实际中很难测得大量样本。那如何得到一个随机过程的数字特征？"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        16,
+                        156,
+                        652,
+                        217
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                16,
+                                156,
+                                652,
+                                217
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": "【定义】设 "
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": " 是随机过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        16,
+                                        156,
+                                        652,
+                                        217
+                                    ],
+                                    "type": "text",
+                                    "content": " 的任意一次实现（样本函数）。它是确定的时间函数，进而可以对它求时间平均值，其时间均值和时间相关函数分别定义为："
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        141,
+                        229,
+                        528,
+                        322
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                141,
+                                229,
+                                528,
+                                322
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        141,
+                                        229,
+                                        528,
+                                        322
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {\\overline {{{x (t)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) \\mathrm{d} t \\qquad (\\text {或记为} \\overline {{{a}}})} \\\\ & {\\overline {{{x (t) x (t + \\tau)}}} \\triangleq \\lim _ {T \\to + \\infty} \\frac {1}{2 T} \\int_ {- T} ^ {T} x (t) x (t + \\tau) \\mathrm{d} t (\\text {或记为} \\overline {{{R (\\tau)}}})} \\end{array}",
+                                    "image_path": "5d1fa930bc9795f5607e7f2e2048133bb59e254dd7fd4109ef453b869d1d7c7d.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        14,
+                        14,
+                        637,
+                        120
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                14,
+                                14,
+                                637,
+                                120
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】设一个随机相位的余弦波为 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": ", 其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "A"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": "、"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\omega_0"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 均为常数, "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\theta"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 是在 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "(0, 2\\pi)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 内均匀分布的随机变量。求 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 的均值、方差、自相关函数、功率谱、平均功率。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        319,
+                        14,
+                        478,
+                        37
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                319,
+                                14,
+                                478,
+                                37
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        319,
+                                        14,
+                                        478,
+                                        37
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t) = A\\cos (\\omega_0t + \\theta)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        562,
+                        18,
+                        582,
+                        36
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                562,
+                                18,
+                                582,
+                                36
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        562,
+                                        18,
+                                        582,
+                                        36
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\omega_{0}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        797,
+                        15,
+                        948,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                797,
+                                15,
+                                948,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        797,
+                                        15,
+                                        948,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "KESAME\n— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 3,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        14,
+                        14,
+                        637,
+                        120
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                14,
+                                14,
+                                637,
+                                120
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】设一个随机相位的余弦波为 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t) = A \\cos (\\omega_0 t + \\theta)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": ", 其中 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "A"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": "、"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\omega_0"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 均为常数, "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\theta"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 是在 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "(0, 2\\pi)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 内均匀分布的随机变量。求 "
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "X(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        14,
+                                        14,
+                                        637,
+                                        120
+                                    ],
+                                    "type": "text",
+                                    "content": " 的均值、方差、自相关函数、功率谱、平均功率。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        62,
+                        654,
+                        108
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                62,
+                                654,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        62,
+                                        654,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "E \\big [ Y (t) \\big ] = \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) E \\big [ X (t - \\tau) \\big ] \\mathrm{d} \\tau {\\overset {X (t) \\text {平稳}} {=}} \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) E \\big [ X (t) \\big ] d \\tau = a \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) d \\tau = a H (0)",
+                                    "image_path": "15b37ae40c5d81ca7ff38cc4aa3d1437c41f2c717225f5e073805050c5f43c41.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        21,
+                        137,
+                        283,
+                        161
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                21,
+                                137,
+                                283,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "二、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": " 的自相关函数"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        58,
+                        177,
+                        618,
+                        394
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                177,
+                                618,
+                                394
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        177,
+                                        618,
+                                        394
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {R _ {Y} (t _ {1}, t _ {1} + \\tau) = E \\left\\{Y (t _ {1}) Y (t _ {1} + \\tau) \\right\\}} \\\\ & {\\qquad = E \\left\\{\\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) X (t _ {1} - \\upsilon) \\mathrm{d} \\upsilon\\right) \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\mu) X (t _ {1} + \\tau - \\mu) \\mathrm{d} \\mu\\right) \\right\\}} \\\\ & {\\qquad = E \\left\\{\\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) X (t _ {1} + \\tau - \\mu) X (t _ {1} - \\upsilon) \\mathrm{d} \\upsilon \\mathrm{d} \\mu\\right) \\right\\}} \\\\ & {\\qquad = \\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) E \\left\\{X (t _ {1} + \\tau - \\mu) X (t _ {1} - \\upsilon) \\right\\} \\mathrm{d} \\upsilon \\mathrm{d} \\mu} \\\\ & {\\qquad \\frac {X (t) \\text {平稳}}{\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) R _ {X} (\\tau - \\mu + \\upsilon) \\mathrm{d} \\upsilon \\mathrm{d} \\mu} {\\xlongequal {\\text {只与}   \\tau   \\text {有关}}} R _ {Y} (\\tau)} \\end{array}",
+                                    "image_path": "2568ab08cd103eac32c3105b43fa9a22ede9038f14af80719e3713dd5f393828.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        52,
+                        411,
+                        507,
+                        434
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                411,
+                                507,
+                                434
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        411,
+                                        507,
+                                        434
+                                    ],
+                                    "type": "text",
+                                    "content": "可见：若线性系统的输入过程平稳，则输出过程也平稳！"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        18,
+                        227,
+                        42
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                18,
+                                227,
+                                42
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        18,
+                                        227,
+                                        42
+                                    ],
+                                    "type": "text",
+                                    "content": "一、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        18,
+                                        227,
+                                        42
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        23,
+                                        18,
+                                        227,
+                                        42
+                                    ],
+                                    "type": "text",
+                                    "content": " 的均值"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 4,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        62,
+                        654,
+                        108
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                62,
+                                654,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        62,
+                                        654,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "E \\big [ Y (t) \\big ] = \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) E \\big [ X (t - \\tau) \\big ] \\mathrm{d} \\tau {\\overset {X (t) \\text {平稳}} {=}} \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) E \\big [ X (t) \\big ] d \\tau = a \\int_ {- \\infty} ^ {+ \\infty} h (\\tau) d \\tau = a H (0)",
+                                    "image_path": "15b37ae40c5d81ca7ff38cc4aa3d1437c41f2c717225f5e073805050c5f43c41.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        21,
+                        137,
+                        283,
+                        161
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                21,
+                                137,
+                                283,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "二、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        21,
+                                        137,
+                                        283,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": " 的自相关函数"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        58,
+                        177,
+                        618,
+                        394
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                177,
+                                618,
+                                394
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        177,
+                                        618,
+                                        394
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {R _ {Y} (t _ {1}, t _ {1} + \\tau) = E \\left\\{Y (t _ {1}) Y (t _ {1} + \\tau) \\right\\}} \\\\ & {\\qquad = E \\left\\{\\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) X (t _ {1} - \\upsilon) \\mathrm{d} \\upsilon\\right) \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\mu) X (t _ {1} + \\tau - \\mu) \\mathrm{d} \\mu\\right) \\right\\}} \\\\ & {\\qquad = E \\left\\{\\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) X (t _ {1} + \\tau - \\mu) X (t _ {1} - \\upsilon) \\mathrm{d} \\upsilon \\mathrm{d} \\mu\\right) \\right\\}} \\\\ & {\\qquad = \\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) E \\left\\{X (t _ {1} + \\tau - \\mu) X (t _ {1} - \\upsilon) \\right\\} \\mathrm{d} \\upsilon \\mathrm{d} \\mu} \\\\ & {\\qquad \\frac {X (t) \\text {平稳}}{\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\upsilon) R _ {X} (\\tau - \\mu + \\upsilon) \\mathrm{d} \\upsilon \\mathrm{d} \\mu} {\\xlongequal {\\text {只与}   \\tau   \\text {有关}}} R _ {Y} (\\tau)} \\end{array}",
+                                    "image_path": "2568ab08cd103eac32c3105b43fa9a22ede9038f14af80719e3713dd5f393828.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        52,
+                        411,
+                        507,
+                        434
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                411,
+                                507,
+                                434
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        411,
+                                        507,
+                                        434
+                                    ],
+                                    "type": "text",
+                                    "content": "可见：若线性系统的输入过程平稳，则输出过程也平稳！"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        43,
+                        42,
+                        601,
+                        244
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                42,
+                                601,
+                                244
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        42,
+                                        601,
+                                        244
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {P _ {Y} (\\omega) = \\int_ {- \\infty} ^ {+ \\infty} R _ {Y} (\\tau) e ^ {- j \\omega \\tau} \\mathrm{d} \\tau = \\int_ {- \\infty} ^ {+ \\infty} \\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\nu) R _ {X} (\\tau - \\mu + \\nu) \\mathrm{d} \\nu \\mathrm{d} \\mu\\right) e ^ {- j \\omega \\tau} \\mathrm{d} \\tau} \\\\ & {\\quad \\frac {\\text {换元} \\tau^ {\\prime} = \\tau - \\mu + \\upsilon}{\\int_ {- \\infty} ^ {+ \\infty} \\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\nu) R _ {X} (\\tau^ {\\prime}) \\mathrm{d} \\nu \\mathrm{d} \\mu\\right) e ^ {- j \\omega (\\tau^ {\\prime} + \\mu - \\nu)} \\mathrm{d} \\tau^ {\\prime}}} \\\\ & {\\quad = \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\mu) e ^ {- j \\omega \\mu} \\mathrm{d} \\mu\\right) \\bullet \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) e ^ {j \\omega \\upsilon} \\mathrm{d} \\upsilon\\right) \\bullet \\left(\\int_ {- \\infty} ^ {+ \\infty} R _ {X} (\\tau^ {\\prime}) e ^ {- j \\omega \\tau^ {\\prime}} \\mathrm{d} \\tau^ {\\prime}\\right)} \\\\ & {\\quad = H (\\omega) H ^ {*} (\\omega) P _ {X} (\\omega)} \\\\ & {\\quad = | H (\\omega) | ^ {2} \\cdot P _ {X} (\\omega)} \\end{array}",
+                                    "image_path": "af5f49058c9f395c5dd904fd2abf16867ff39846b51429ffdc1924a3b1b37793.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        12,
+                        260,
+                        207,
+                        287
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                260,
+                                207,
+                                287
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        260,
+                                        207,
+                                        287
+                                    ],
+                                    "type": "text",
+                                    "content": "即 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        260,
+                                        207,
+                                        287
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{Y}(f) = \\left|H(f)\\right|^{2}\\cdot P_{X}(f)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        41,
+                        298,
+                        624,
+                        318
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                298,
+                                624,
+                                318
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "Remark: ① 计算 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R_{Y}(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": " 很难。我们通常先求功率谱 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{Y}(\\omega)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "，对其反变换来计算 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R_{Y}(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        13,
+                        321,
+                        636,
+                        377
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                13,
+                                321,
+                                636,
+                                377
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "text",
+                                    "content": "② 上式结果其实不要求输入过程平稳。前面确定性信号我们已经推到过满足 "
+                                },
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{y}(\\omega) = \\left|H(\\omega)\\right|^{2}\\cdot P_{x}(\\omega)"
+                                },
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "text",
+                                    "content": " ，我们只需对该式两边求数学期望，便可直接得到上式结果！"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        11,
+                        398,
+                        249,
+                        419
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                11,
+                                398,
+                                249,
+                                419
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "text",
+                                    "content": "四、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "text",
+                                    "content": " 的概率分布"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        10,
+                        440,
+                        638,
+                        498
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                10,
+                                440,
+                                638,
+                                498
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "text",
+                                    "content": "在已知输入过程概率分布的情况下, 总可以由 "
+                                },
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t) = \\int_{-\\infty}^{+\\infty} h(\\tau) X(t - \\tau) \\mathrm{d}\\tau"
+                                },
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "text",
+                                    "content": " 来确定输出过程的概率分布。这里我们只考虑经常会遇到的一类情形:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        48,
+                        499,
+                        507,
+                        520
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                48,
+                                499,
+                                507,
+                                520
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        499,
+                                        507,
+                                        520
+                                    ],
+                                    "type": "text",
+                                    "content": "【定理】高斯过程经过线性系统后，得到的也是高斯过程。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        11,
+                        522,
+                        90,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                11,
+                                522,
+                                90,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        522,
+                                        90,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "证明：略"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        12,
+                        0,
+                        232,
+                        18
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                0,
+                                232,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        0,
+                                        232,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "三、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        0,
+                                        232,
+                                        18
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        0,
+                                        232,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": " 的功率谱"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        804,
+                        15,
+                        947,
+                        80
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                804,
+                                15,
+                                947,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        804,
+                                        15,
+                                        947,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "— 芝 | 麻 | 研 | 途 —"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                960,
+                539
+            ],
+            "page_idx": 5,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        43,
+                        42,
+                        601,
+                        244
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                42,
+                                601,
+                                244
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        42,
+                                        601,
+                                        244
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{r l} & {P _ {Y} (\\omega) = \\int_ {- \\infty} ^ {+ \\infty} R _ {Y} (\\tau) e ^ {- j \\omega \\tau} \\mathrm{d} \\tau = \\int_ {- \\infty} ^ {+ \\infty} \\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\nu) R _ {X} (\\tau - \\mu + \\nu) \\mathrm{d} \\nu \\mathrm{d} \\mu\\right) e ^ {- j \\omega \\tau} \\mathrm{d} \\tau} \\\\ & {\\quad \\frac {\\text {换元} \\tau^ {\\prime} = \\tau - \\mu + \\upsilon}{\\int_ {- \\infty} ^ {+ \\infty} \\left(\\int_ {- \\infty} ^ {+ \\infty} \\int_ {- \\infty} ^ {+ \\infty} h (\\mu) h (\\nu) R _ {X} (\\tau^ {\\prime}) \\mathrm{d} \\nu \\mathrm{d} \\mu\\right) e ^ {- j \\omega (\\tau^ {\\prime} + \\mu - \\nu)} \\mathrm{d} \\tau^ {\\prime}}} \\\\ & {\\quad = \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\mu) e ^ {- j \\omega \\mu} \\mathrm{d} \\mu\\right) \\bullet \\left(\\int_ {- \\infty} ^ {+ \\infty} h (\\upsilon) e ^ {j \\omega \\upsilon} \\mathrm{d} \\upsilon\\right) \\bullet \\left(\\int_ {- \\infty} ^ {+ \\infty} R _ {X} (\\tau^ {\\prime}) e ^ {- j \\omega \\tau^ {\\prime}} \\mathrm{d} \\tau^ {\\prime}\\right)} \\\\ & {\\quad = H (\\omega) H ^ {*} (\\omega) P _ {X} (\\omega)} \\\\ & {\\quad = | H (\\omega) | ^ {2} \\cdot P _ {X} (\\omega)} \\end{array}",
+                                    "image_path": "af5f49058c9f395c5dd904fd2abf16867ff39846b51429ffdc1924a3b1b37793.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        12,
+                        260,
+                        207,
+                        287
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                12,
+                                260,
+                                207,
+                                287
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        12,
+                                        260,
+                                        207,
+                                        287
+                                    ],
+                                    "type": "text",
+                                    "content": "即 "
+                                },
+                                {
+                                    "bbox": [
+                                        12,
+                                        260,
+                                        207,
+                                        287
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{Y}(f) = \\left|H(f)\\right|^{2}\\cdot P_{X}(f)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        41,
+                        298,
+                        624,
+                        318
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                41,
+                                298,
+                                624,
+                                318
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "Remark: ① 计算 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R_{Y}(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": " 很难。我们通常先求功率谱 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{Y}(\\omega)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "，对其反变换来计算 "
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "R_{Y}(\\tau)"
+                                },
+                                {
+                                    "bbox": [
+                                        41,
+                                        298,
+                                        624,
+                                        318
+                                    ],
+                                    "type": "text",
+                                    "content": "。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        13,
+                        321,
+                        636,
+                        377
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                13,
+                                321,
+                                636,
+                                377
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "text",
+                                    "content": "② 上式结果其实不要求输入过程平稳。前面确定性信号我们已经推到过满足 "
+                                },
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "P_{y}(\\omega) = \\left|H(\\omega)\\right|^{2}\\cdot P_{x}(\\omega)"
+                                },
+                                {
+                                    "bbox": [
+                                        13,
+                                        321,
+                                        636,
+                                        377
+                                    ],
+                                    "type": "text",
+                                    "content": " ，我们只需对该式两边求数学期望，便可直接得到上式结果！"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        11,
+                        398,
+                        249,
+                        419
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                11,
+                                398,
+                                249,
+                                419
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "text",
+                                    "content": "四、输出过程 "
+                                },
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        11,
+                                        398,
+                                        249,
+                                        419
+                                    ],
+                                    "type": "text",
+                                    "content": " 的概率分布"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        10,
+                        440,
+                        638,
+                        498
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                10,
+                                440,
+                                638,
+                                498
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "text",
+                                    "content": "在已知输入过程概率分布的情况下, 总可以由 "
+                                },
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "Y(t) = \\int_{-\\infty}^{+\\infty} h(\\tau) X(t - \\tau) \\mathrm{d}\\tau"
+                                },
+                                {
+                                    "bbox": [
+                                        10,
+                                        440,
+                                        638,
+                                        498
+                                    ],
+                                    "type": "text",
+                                    "content": " 来确定输出过程的概率分布。这里我们只考虑经常会遇到的一类情形:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        48,
+                        499,
+                        507,
+                        520
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                48,
+                                499,
+                                507,
+                                520
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        48,
+                                        499,
+                                        507,
+                                        520
+                                    ],
+                                    "type": "text",
+                                    "content": "【定理】高斯过程经过线性系统后，得到的也是高斯过程。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        11,
+                        522,
+                        90,
+                        539
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                11,
+                                522,
+                                90,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        522,
+                                        90,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "证明：略"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "medium",
+    "_ocr_enable": true,
+    "_version_name": "3.4.4"
+}
