@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>超越数二 第三套 · 计时器</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;padding:14px;font-family:-apple-system,"PingFang SC",sans-serif;background:#f6f7f9;color:#1f2328}
+.wrap{max-width:760px;margin:0 auto;background:#fff;border:1px solid #e3e6ea;border-radius:14px;padding:14px 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #eee;padding-bottom:10px;margin-bottom:8px}
+h1{font-size:16px;margin:0}
+.sub{font-size:12px;color:#6b7280;margin-top:2px}
+.tabs{display:flex;gap:6px;margin:8px 0}
+.tab{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid #d0d5db;background:#fff;cursor:pointer}
+.tab.on{background:#0f766e;color:#fff;border-color:#0f766e}
+.mono{font-family:Menlo,Monaco,monospace;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:8px 4px;border-bottom:1px solid #f0f1f3;font-size:13px}
+.row .num{min-width:64px}.row .time{min-width:52px}.row select{width:88px}.row .note{flex-basis:100%;display:flex;gap:6px}.row .note input:first-child{width:110px;flex:none}.row .note input:last-child{flex:1}
+.row.run{background:#ecfdf5}
+.row.done{opacity:.72}
+.num{font-weight:600}
+.tag{font-size:11px;color:#6b7280}
+.tgt{font-size:11px;color:#6b7280;text-align:right}
+.time{text-align:right;font-weight:600}
+.time.over{color:#b45309}
+input,select{font-size:12px;padding:3px 5px;border:1px solid #d0d5db;border-radius:6px}
+.btns{display:flex;gap:4px}
+button{font-size:12px;padding:4px 8px;border-radius:7px;border:1px solid #d0d5db;background:#fff;cursor:pointer}
+button.go{background:#0f766e;color:#fff;border-color:#0f766e}
+button.stop{background:#b45309;color:#fff;border-color:#b45309}
+.note{grid-column:2 / -1}
+.foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid #eee;font-size:13px}
+.copy{background:#0f766e;color:#fff;border-color:#0f766e;padding:6px 12px}
+textarea{width:100%;margin-top:8px;font-size:12px;font-family:Menlo,monospace;border:1px solid #d0d5db;border-radius:8px;padding:6px;display:none}
+.toast{font-size:12px;color:#047857;margin-left:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>超越数二 · 第三套 计时器</h1>
+      <div class="sub">点"开始"计时，同一时间只跑一题。答案、把握、卡点填好后点底部"复制作答"。</div>
+    </div>
+    <div class="mono" id="prog">完成 0/22</div>
+  </div>
+  <div class="tabs">
+    <span class="tab on" data-f="all">全部</span>
+    <span class="tab" data-f="选择">选择 1–10</span>
+    <span class="tab" data-f="填空">填空 11–16</span>
+    <span class="tab" data-f="解答">解答 17–22</span>
+  </div>
+  <div id="list"></div>
+  <div class="foot">
+    <div>总用时 <span class="mono" id="total">00:00</span>　<span class="tag">参考：选择 3′/题，填空 4′/题，解答 10–14′/题</span></div>
+    <div><button class="copy" onclick="copyAll()">复制作答</button><span class="toast" id="toast"></span></div>
+  </div>
+  <textarea id="out" rows="8" readonly></textarea>
+</div>
+<script>
+const T={选择:180,填空:240};
+const sol={17:600,18:840,19:600,20:720,21:840,22:840};
+const items=[];
+for(let i=1;i<=22;i++){const k=i<=10?'选择':i<=16?'填空':'解答';items.push({n:i,k,tgt:k==='解答'?sol[i]:T[k],t:0,st:'ready',ans:'',conf:'',note:''});}
+let cur=null,tick=null,filter='all';
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function render(){
+  const L=document.getElementById('list');L.innerHTML='';
+  items.filter(x=>filter==='all'||x.k===filter).forEach(x=>{
+    const d=document.createElement('div');d.className='row'+(x.st==='run'?' run':'')+(x.st==='done'?' done':'');
+    d.innerHTML=`<div class="num">${x.n} <span class="tag">${x.k}</span></div>
+      <div class="tgt">目标 ${fmt(x.tgt)}</div>
+      <div class="time mono ${x.t>x.tgt?'over':''}" id="t${x.n}">${fmt(x.t)}</div>
+      <div><select onchange="setv(${x.n},'conf',this.value)"><option value="">把握</option>${['有把握','半猜','蒙的','放弃'].map(o=>`<option ${x.conf===o?'selected':''}>${o}</option>`).join('')}</select></div>
+      <div class="btns">${x.st==='run'?`<button class="stop" onclick="stop(${x.n})">暂停</button>`:`<button class="go" onclick="start(${x.n})">${x.t?'继续':'开始'}</button>`}<button onclick="done(${x.n})">${x.st==='done'?'✓':'完成'}</button></div>
+      <div class="note">
+        <input placeholder="答案" value="${x.ans}" oninput="setv(${x.n},'ans',this.value)">
+        <input placeholder="思路 / 卡在哪一步（可简写）" value="${x.note}" oninput="setv(${x.n},'note',this.value)">
+      </div>`;
+    L.appendChild(d);
+  });
+  document.getElementById('prog').textContent=`完成 ${items.filter(x=>x.st==='done').length}/22`;
+  document.getElementById('total').textContent=fmt(items.reduce((a,x)=>a+x.t,0));
+}
+function setv(n,k,v){items[n-1][k]=v;}
+function start(n){if(cur)stop(cur,true);cur=n;items[n-1].st='run';
+  tick=setInterval(()=>{const x=items[n-1];x.t++;const e=document.getElementById('t'+n);if(e){e.textContent=fmt(x.t);e.classList.toggle('over',x.t>x.tgt);}
+  document.getElementById('total').textContent=fmt(items.reduce((a,x)=>a+x.t,0));},1000);render();}
+function stop(n,silent){clearInterval(tick);tick=null;if(items[n-1].st==='run')items[n-1].st='paused';cur=null;if(!silent)render();}
+function done(n){if(cur===n)stop(n,true);items[n-1].st='done';render();}
+function copyAll(){
+  const lines=['超越数二 第三套 作答','总用时 '+fmt(items.reduce((a,x)=>a+x.t,0))];
+  items.forEach(x=>{if(!x.t&&!x.ans&&!x.note)return;lines.push(`${x.n}. 答案:${x.ans||'—'} | 用时:${fmt(x.t)} | 把握:${x.conf||'—'}${x.note?' | 思路:'+x.note:''}`);});
+  const txt=lines.join('\n');const o=document.getElementById('out');o.value=txt;o.style.display='block';
+  const ok=()=>{document.getElementById('toast').textContent='已复制，到聊天里粘贴';};
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok,()=>{o.select();document.execCommand('copy');ok();});else{o.select();document.execCommand('copy');ok();}
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(z=>z.classList.remove('on'));t.classList.add('on');filter=t.dataset.f;render();});
+render();
+</script>
+</body>
+</html>
