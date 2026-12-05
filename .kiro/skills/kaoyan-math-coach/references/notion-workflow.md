@@ -21,7 +21,15 @@ Keep the question-bank organization and the error-review organization separate. 
 - Overview page: `考研数学进度总览`
 - Overview page URL: `https://app.notion.com/p/3b0af6c3060581689ab6c56958775b7d`
 
-This tracker is pre-populated from the local Obsidian question-bank files: one `最小节` row per file with a `题量` line, summary rows for each `大节` and `学科`, and overall rows. The current baseline counts the sections the student has explicitly completed in the study sequence. A closeout updates the leaf row to its full question count and then recalculates the containing large chapter, subject, three-subject total, and all-question-bank total. Use the question count in the source file, never the number of Notion records or method cards. The current baseline is 572 completed questions from the 49 smallest sections preceding `已知极限（存在）确定参数`; that current section has 51 questions and remains `进行中`, with `0` completed until closeout.
+This tracker is pre-populated from the local Obsidian question-bank files: one `最小节` row per file with a `题量` line, summary rows for each `大节` and `学科`, and overall rows. The current baseline counts the sections the student has explicitly completed in the study sequence. A closeout updates the leaf row to its full question count and then recalculates the containing large chapter, subject, three-subject total, and all-question-bank total. Use the question count in the source file, never the number of Notion records or method cards.
+
+The live tracker is authoritative; read it before any closeout instead of trusting the snapshot below. Snapshot verified on 2026-11-28 (53 completed smallest sections):
+
+- 三科总计 617/4612; 全部题库 617/4619
+- 高数 586/3343 (01 极限 572/984; 06 多元微分 14/395)
+- 线代 31/952 (04 线性方程组 31/224)
+- 概率 0/317; 套卷 0/7
+- Current section `已知极限（存在）确定参数`: 51 questions, `进行中`, `0` completed until closeout.
 
 ## Delayed Method Network
 
@@ -43,14 +51,19 @@ Fetch the database before creating or updating records because the schema may ev
 
 ## Current Properties
 
+Verified against the live schema on 2026-11-28.
+
 - `题目标题`: title
 - `日期`: date
 - `知识模块`: 高等数学 / 线性代数 / 概率论与数理统计
+- `专题目录` / `章节目录` / `小节目录` / `题型目录` / `题库路径`: text; fill from the local question-bank location when known
 - `细分知识点`: multi-select; extend options only when a new recurring topic requires it
 - `题型`: 选择题 / 填空题 / 解答题
-- `错误类型`: 入口选择错误 / 结构信号漏看 / 知识点不熟 / 计算失误 / 做题策略问题 / 时间管理风险
-- `掌握状态`: 待复盘 / 已纠偏 / 待二刷 / 已掌握
-- `考场风险`: 低 / 中 / 高
+- `题型分类`: multi-select; currently only 计算能力专题
+- `错误类型`: multi-select: 入口选择错误 / 结构信号漏看 / 知识点不熟 / 计算失误 / 做题策略问题 / 时间管理风险 / 审题陷阱. Still mark exactly one primary layer; add a second tag only for a clearly evidenced secondary cause.
+- `掌握状态`: 待复盘 / 已纠偏 / 待二刷 / 已掌握 / 待复核 / 突破掌握
+- `考场风险`: 低 / 中 / 高 are the defaults; the select also holds a few legacy long-form options such as 高（易放弃横切转硬算）. Prefer the short options for new records.
+- `方法节点`: relation to `考研数学题型与方法网络`; link only after that section's method node exists at closeout
 - `二刷日期`: date
 - `一句话沉淀`: text
 - `首次耗时（分钟）`: number
