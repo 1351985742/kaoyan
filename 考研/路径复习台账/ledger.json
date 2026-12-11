@@ -20337,6 +20337,28 @@
           "next_action": "按第一遍学习进入 B02。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a59ed1e3f71d081",
+          "session_id": "2026-12-07-ode-b01-issued-unanswered",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "本会话讲B01做题路径导览（先整理乘积、先记零解、再分离），并发出7题题组；用户随后要求先过基础，题组未作答。",
+            "整体流程": "未验证",
+            "中间处理": "零因子与初值定分支仅讲解，无作答证据。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "7题题组已发未答：4440、4437、4488、4489、4490、4523、4441；计时器 de_b01_timer.html。"
+          ],
+          "next_action": "基础结构过完后回到B01题组。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20371,6 +20393,29 @@
           ],
           "next_action": "评价实际思路，不要求整题算出。",
           "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "6a9b4afadc6046b4",
+          "session_id": "2026-12-07-ode-b02-detail-requested",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户明确要求“B02成对系数详细讲讲”，表明此前未看懂积/商导数的反向识别；已用识别口诀与例题重讲。",
+            "整体流程": "未验证",
+            "中间处理": "积型（y系数是y′系数的导数）、商型（差一个负号）的识别仅讲解；自测“cos x·y′+sin x·y=1”未作答。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "q4471 自2026-11-01起未作答。",
+            "检查题 cos x·y′+sin x·y=1 待作答（见本日补充文档#2）。"
+          ],
+          "next_action": "用检查题和q4471取得作答证据。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
           "notion_sync": "未使用"
         }
       ]
@@ -20495,6 +20540,29 @@
           "next_action": "继续 B02 题目。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "356113c49bf38935",
+          "session_id": "2026-12-07-ode-b03-abs-note",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "用户明确要求详讲B03附注一（积分因子中绝对值可去），此前未懂；已按“μ′=pμ对μ线性、符号被C吸收、解所在区间符号固定”重讲。",
+            "整体流程": "未验证",
+            "中间处理": "绝对值去除仅讲解；与2026-11-02“太抽象”反馈同属抽象先行导致不懂。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "检查题 y′−2y/x=x 待作答。",
+            "q4449 只说过“套公式”，代入与积分未展示。"
+          ],
+          "next_action": "用检查题验证；q4449 按需检查代入与积分。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20523,6 +20591,51 @@
           ],
           "next_action": "根据用户理解继续概念或练习。",
           "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "5eacda96f901239e",
+          "session_id": "2026-12-07-ode-b04-flow-trigger",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "自拟2 y′=(x+y)/x",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户答“第二个可以换”。题组附提示“其中一道不用换元，有一道会失效”。",
+              "review_mark": "主要路径清楚",
+              "mark_reason": "B04换元可行；但本题可直接按一阶线性/商型配对，用户未指出先查直接法。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "只给判断，未谈具体处理。",
+              "calculation_executed": "未展示"
+            },
+            {
+              "question_id": "自拟3 y′=y²/x²+x",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户答“第三个不能换”。",
+              "review_mark": "路径已预测",
+              "mark_reason": "正确判断次数不齐，B04失效。",
+              "calculation_mark": "无须单列",
+              "calculation_reason": "判断题，无计算片段。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "用户先说没看懂比例齐次型，再说看懂流程但没懂必要性和触发条件；重讲后自测判断正确。",
+            "整体流程": "“u=y/x→y=ux→y′=u+xu′→可分离”的流程用户表示已看懂大体流程。",
+            "中间处理": "y′=u+xu′ 需把u当x的函数用乘积法则，是本次明确卡点；讲后理解。",
+            "完整执行": "未展示完整计算。"
+          },
+          "fragments": [],
+          "followups": [
+            "回访：新题中是否先检查分离变量与一阶线性，再考虑换元（方法排序）。"
+          ],
+          "next_action": "在B01及后续题组中观察方法排序。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
           "notion_sync": "未使用"
         }
       ]
@@ -20553,6 +20666,40 @@
           "next_action": "依据用户反馈继续微分方程学习。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "7c979c854f221bc9",
+          "session_id": "2026-12-07-ode-b05-flow-trigger",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "自拟4 e^y·y′+e^y=x",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户先答“第四个可以换”，随即说“第4个也不用换吧”；讲解后答“第四题想对了，没问题”。",
+              "review_mark": "方向待确认",
+              "mark_reason": "最终确认换元方向，但曾把“看出整体导数”与“换元”分开，存在犹豫。",
+              "calculation_mark": "处理有疑惑",
+              "calculation_reason": "看出(e^y)′后是否还需按一阶线性处理剩余 +e^y 项表达犹豫。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "用户没看懂因变量整体代换，重讲后能判断触发条件。",
+            "整体流程": "令u=g(y)、u′=g′(y)y′ 的流程已懂大体。",
+            "中间处理": "u′=2yy′ 需链式法则是本次卡点；e^y·y′ 看出(e^y)′后犹豫是否还算换元，后确认。",
+            "完整执行": "未展示完整计算。"
+          },
+          "fragments": [],
+          "followups": [
+            "检查题 cos y·y′+sin y=1 换元后方程待作答。"
+          ],
+          "next_action": "后续题中确认能写出换元后的线性方程。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20582,6 +20729,40 @@
           "next_action": "依据用户反馈继续微分方程学习。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b0a6535a368f5acf",
+          "session_id": "2026-12-07-ode-b06-flow-trigger",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "自拟1 y′=√(x+y)",
+              "mode": "思路回顾",
+              "independence": "提示后",
+              "evidence": "用户答“第一个可以换”。",
+              "review_mark": "路径已预测",
+              "mark_reason": "正确识别只以x+y出现且包在根号内。",
+              "calculation_mark": "未涉及",
+              "calculation_reason": "未写换元后的方程。",
+              "calculation_executed": "未展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "用户没看懂线性组合换元，重讲后判断正确。",
+            "整体流程": "u=ax+by+c、u′=a+by′ 后可分离，流程已懂大体。",
+            "中间处理": "翻译y′一步为本次卡点，讲后理解。",
+            "完整执行": "未展示完整计算。"
+          },
+          "fragments": [],
+          "followups": [
+            "无新增；在题组中验证执行。"
+          ],
+          "next_action": "B06题组中验证。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20610,6 +20791,28 @@
           ],
           "next_action": "根据用户理解继续教学",
           "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b6bf801d29d378e9",
+          "session_id": "2026-12-07-ode-b07-taught-unverified",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "本会话讲解必要性、失效情形与触发条件；原自测答案由教练先行公布，不能作为用户作答证据。",
+            "整体流程": "未验证",
+            "中间处理": "仅讲解。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "新检查题 y′=y/(2x+y³) 待作答（见本日补充文档#10）。"
+          ],
+          "next_action": "用新检查题取得作答证据。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
           "notion_sync": "未使用"
         }
       ]
@@ -20669,6 +20872,28 @@
           "next_action": "依据用户理解继续二阶方程教学。",
           "problem_records": [],
           "notion_sync": "未使用"
+        },
+        {
+          "path_id": "60e9802950cf3d05",
+          "session_id": "2026-12-07-ode-b10-taught-unverified",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "本会话讲解必要性、失效情形与触发条件；原自测答案由教练先行公布，不能作为用户作答证据。",
+            "整体流程": "未验证",
+            "中间处理": "仅讲解。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "新检查题 y″=y′+x 待作答（见本日补充文档#10）。"
+          ],
+          "next_action": "用新检查题取得作答证据。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20697,6 +20922,28 @@
           ],
           "next_action": "根据用户理解继续教学。",
           "problem_records": [],
+          "notion_sync": "未使用"
+        },
+        {
+          "path_id": "b6c3aa6fe5797f16",
+          "session_id": "2026-12-07-ode-b11-taught-unverified",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "本会话讲解必要性、失效情形与触发条件；原自测答案由教练先行公布，不能作为用户作答证据。",
+            "整体流程": "未验证",
+            "中间处理": "仅讲解。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "新检查题 y″=2yy′ 待作答（见本日补充文档#10）。"
+          ],
+          "next_action": "用新检查题取得作答证据。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
           "notion_sync": "未使用"
         }
       ]
@@ -20809,6 +21056,29 @@
             "二阶常系数线性方程-学习笔记.md"
           ],
           "notion_sync": "待同步"
+        },
+        {
+          "path_id": "fc96ae8f61eb7878",
+          "session_id": "2026-12-07-ode-b13-goal-homog-particular",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [],
+          "assessment": {
+            "题型识别与方法选择": "B13复发不清（11-02“讲得不够清楚”，12-07“没看懂，要干什么这是”）；用户指出教练把B13“直接过掉”，要求全面讲。已改为“目标→三步→例子”重讲，再分讲齐次通解（三种根）与特解（照右边猜、在齐次解里则乘x）。",
+            "整体流程": "未验证",
+            "中间处理": "齐次通解练习5题、特解检查4题均未作答；齐次练习答案已由教练公布，不作证据。",
+            "完整执行": "未验证"
+          },
+          "fragments": [],
+          "followups": [
+            "特解检查题4道待作答：y″−4y=e^{2x}（算系数）、y″+2y′+y=x、y″+y=cos x、y″−y′=3。",
+            "齐次通解新题3道待作答（见本日补充文档#22）。"
+          ],
+          "next_action": "先收4道特解检查题完成B13收口，再进入A组。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md"
+          ],
+          "notion_sync": "未使用"
         }
       ]
     },
@@ -20898,6 +21168,63 @@
           "next_action": "继续基础学习，适时结合题目检验。",
           "problem_records": [
             "B12-已知一解降阶-学习记录.md"
+          ],
+          "notion_sync": "待同步"
+        },
+        {
+          "path_id": "321a514f7d63702a",
+          "session_id": "2026-12-07-ode-b12-4436-and-concepts",
+          "date": "2026-12-07",
+          "status": "进行中",
+          "questions": [
+            {
+              "question_id": "4436",
+              "mode": "完整作答",
+              "independence": "提示后",
+              "evidence": "用户：“算出来答案是e的x括号里面1/2x²+C1x+C2。这个AB两个选项我都不知道是什么意味。”后又说：“也算出来是ln u等于ln x绝对值，但是我算出来是加一个常数。”",
+              "review_mark": "需纠偏",
+              "mark_reason": "降阶方向正确；全部解因去对数错误而错；未完成选项判断。",
+              "calculation_mark": "处理有误",
+              "calculation_reason": "ln|w|=ln|x|+C 去对数写成 w=x+C，应为 w=Cx。",
+              "calculation_executed": "已展示"
+            }
+          ],
+          "assessment": {
+            "题型识别与方法选择": "B12复发未懂（11-02、12-07）：用户依次表示没看懂B12、不懂“u那一项”指什么及消失必然性、不知y₁是什么、不知消项后怎么继续、误以为消项要求已知解是e^x；逐一讲通后用户宣布本路径完成。",
+            "整体流程": "用户能复述“带u本身的项等于0”，并在4436中正确降阶到 w′=w/x。",
+            "中间处理": "去对数常数位置有误；不知道v′系数规律 2y₁′+Py₁（效率）。",
+            "完整执行": "4436已展示计算，结果错误。"
+          },
+          "fragments": [
+            {
+              "fragment_id": "4436-log-constant",
+              "question_id": "4436",
+              "input_context": "w′=w/x 分离积分得 ln|w|=ln|x|+C",
+              "conditions": "去对数",
+              "task_kind": "执行",
+              "result": "有误：写成 w=x+C，积分得 e^x(x²/2+C₁x+C₂)，常数个数超过阶数",
+              "evidence": "用户原话见题目活动"
+            },
+            {
+              "fragment_id": "4436-quantifier",
+              "question_id": "4436",
+              "input_context": "选项“一定是/一定不是”，u为任意非零解",
+              "conditions": "需按全部解 e^x(a+bx²) 比对并举反例",
+              "task_kind": "识别与选择",
+              "result": "受阻：用户表示不知道A、B是什么意思",
+              "evidence": "“这个AB两个选项我都不知道是什么意味”"
+            }
+          ],
+          "followups": [
+            "4436 独立重做：2026-12-10；变式（u+x²e^x、u′ 是否一定是解）：2026-12-14；同构题：2026-12-21。",
+            "检查题：y″−2y′+y=0 中令 y=u·x² 与 y=u·eˣ，预测u项系数，待作答。",
+            "状态记已纠偏，不记掌握。"
+          ],
+          "next_action": "按3/7/14天安排回访4436。",
+          "problem_records": [
+            "2026-12-07-微分方程基础复习-未掌握点识别与补充.md",
+            "pending/4436-2026-12-07-b12-reduction-of-order.md",
+            "../计算能力专题｜微分方程.md"
           ],
           "notion_sync": "待同步"
         }
