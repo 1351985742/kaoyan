@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>偏导组合 · 7 题 计时控制台</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --foreground: #1f2937; --muted-foreground: #6b7280; --card: #ffffff;
+      --border: #e5e7eb; --secondary: #f3f4f6; --accent: #e5e7eb; --background: #f9fafb;
+    }
+    @font-face {
+      font-family: 'TimerMono';
+      src: local('Menlo'), local('Monaco'), local('Courier New'), monospace;
+    }
+    .font-mono-timer {
+      font-family: 'TimerMono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-1">
+  <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5 shadow-sm max-w-xl mx-auto">
+
+    <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-[var(--border)]">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-teal-500 animate-pulse"></span>
+          <h2 class="text-sm font-bold tracking-tight">偏导组合 · 7 题</h2>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">一阶组合 5 题 + 二阶组合 2 题（第 7 题为进阶）</p>
+      </div>
+      <span id="overallProgress" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--secondary)]">完成: 0 / 7</span>
+    </div>
+
+    <div id="itemsContainer" class="space-y-1.5 max-h-[460px] overflow-y-auto pr-1"></div>
+
+    <div class="mt-3 pt-2.5 border-t border-[var(--border)] flex items-center justify-between gap-3">
+      <div class="text-xs text-[var(--muted-foreground)]">
+        总耗时: <span id="totalTimeDisplay" class="font-mono-timer font-semibold text-[var(--foreground)]">00:00</span>
+      </div>
+      <button onclick="exportAndCopy()" class="px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-medium text-xs shadow-sm cursor-pointer">
+        一键复制整组作答
+      </button>
+    </div>
+
+    <div id="exportDrawer" class="mt-2.5 pt-2 border-t border-[var(--border)] hidden">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-[11px] font-semibold text-[var(--muted-foreground)]">作答与耗时文本（可全选复制）：</span>
+        <button onclick="selectDrawerText()" class="text-[11px] text-teal-600 hover:underline cursor-pointer">全选并复制</button>
+      </div>
+      <textarea id="drawerText" rows="9" readonly
+        class="w-full text-[11px] font-mono-timer p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] resize-none focus:outline-none"></textarea>
+    </div>
+
+    <div id="toast" class="mt-2 p-2 bg-emerald-500/10 border border-emerald-500/30 rounded-xl text-center text-xs text-emerald-700 font-medium hidden">
+      ✅ 已复制，直接粘贴到聊天框发送
+    </div>
+  </div>
+
+  <script>
+    const items = [
+      { id: '2495', num: '1', name: '26版 1000 第十三章强化16 · z=f[xy, ln x+g(xy)]（选择）', targetMins: 2, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2478', num: '2', name: '1995 数三 · z=xy·f(y/x)', targetMins: 2, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2479', num: '3', name: '2019 数二 · z=y·f(y²/x)', targetMins: 2, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2481', num: '4', name: '2019 数一 · z=f(sin y−sin x)+xy', targetMins: 2, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2480', num: '5', name: '26版 1000 第十三章基础3 · z=y·f(x^(y²))', targetMins: 3, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2519', num: '6', name: '900 A类34 · g=x²+y²−f(x+y, xy)', targetMins: 5, elapsed: 0, state: 'ready', answer: '', conf: '' },
+      { id: '2489', num: '7', name: '26版 660 第233题 · z=x f(x−y)+y g(x+y)（选择）', targetMins: 5, elapsed: 0, state: 'ready', answer: '', conf: '' }
+    ];
+
+    let activeIndex = null;
+    let ticker = null;
+
+    function formatSecs(s) {
+      const m = Math.floor(s / 60);
+      return String(m).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    }
+
+    function escapeHtml(s) {
+      return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function render() {
+      const container = document.getElementById('itemsContainer');
+      container.innerHTML = '';
+      let finishedCount = 0, totalElapsed = 0;
+
+      items.forEach((item, idx) => {
+        totalElapsed += item.elapsed;
+        if (item.state === 'finished') finishedCount++;
+        const isRunning = item.state === 'running';
+        const isFinished = item.state === 'finished';
+        const isPaused = item.state === 'paused';
+
+        const row = document.createElement('div');
+        row.className = 'p-2 rounded-xl border ' + (isRunning
+          ? 'bg-teal-500/10 border-teal-500/40'
+          : isFinished ? 'bg-emerald-500/5 border-emerald-500/20' : 'bg-[var(--secondary)]/40 border-[var(--border)]');
+
+        row.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-xs font-medium truncate">第 ${item.num} 题 · ${item.name}</div>
+              <div class="text-[10px] text-[var(--muted-foreground)]">目标: ${item.targetMins} 分钟 · ID ${item.id}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="font-mono-timer text-xs font-semibold">${formatSecs(item.elapsed)}</span>
+              ${!isRunning
+                ? `<button onclick="startTimer(${idx})" class="px-1.5 py-0.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[11px] cursor-pointer">${isPaused ? '继续' : isFinished ? '重测' : '开始'}</button>`
+                : `<button onclick="pauseTimer(${idx})" class="px-1.5 py-0.5 rounded-lg bg-amber-500/20 border border-amber-500/30 text-[11px] cursor-pointer">暂停</button>`}
+              ${isRunning || isPaused
+                ? `<button onclick="finishTimer(${idx})" class="px-1.5 py-0.5 rounded-lg bg-emerald-600 text-white text-[11px] cursor-pointer">完成</button>` : ''}
+              <button onclick="resetTimer(${idx})" class="px-1.5 py-0.5 rounded-lg border border-[var(--border)] text-[11px] cursor-pointer">重置</button>
+            </div>
+          </div>
+          <div class="mt-1.5 flex gap-1.5">
+            <input value="${escapeHtml(item.answer)}" oninput="items[${idx}].answer=this.value" placeholder="答案 / 卡在哪一步"
+              class="flex-1 min-w-0 text-[11px] px-2 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+            <select onchange="items[${idx}].conf=this.value" class="text-[11px] px-1 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+              ${['', '有把握', '一般', '没把握', '跳过'].map(o => `<option ${o === item.conf ? 'selected' : ''} value="${o}">${o || '把握'}</option>`).join('')}
+            </select>
+            <button onclick="copyOne(${idx})" class="px-1.5 py-0.5 rounded-lg border border-[var(--border)] text-[11px] cursor-pointer">复制本题</button>
+          </div>
+        `;
+        container.appendChild(row);
+      });
+
+      document.getElementById('overallProgress').innerText = `完成: ${finishedCount} / ${items.length}`;
+      document.getElementById('totalTimeDisplay').innerText = formatSecs(totalElapsed);
+    }
+
+    function tickRender() {
+      // Update only timers to keep input focus while typing.
+      const spans = document.querySelectorAll('#itemsContainer .font-mono-timer');
+      items.forEach((it, i) => { if (spans[i]) spans[i].innerText = formatSecs(it.elapsed); });
+      document.getElementById('totalTimeDisplay').innerText = formatSecs(items.reduce((a, it) => a + it.elapsed, 0));
+    }
+
+    function startTimer(idx) {
+      if (activeIndex !== null && activeIndex !== idx && items[activeIndex].state === 'running') {
+        items[activeIndex].state = 'paused';
+      }
+      clearInterval(ticker);
+      activeIndex = idx;
+      items[idx].state = 'running';
+      ticker = setInterval(() => { items[idx].elapsed++; tickRender(); }, 1000);
+      render();
+    }
+
+    function pauseTimer(idx) { clearInterval(ticker); items[idx].state = 'paused'; render(); }
+    function finishTimer(idx) { clearInterval(ticker); items[idx].state = 'finished'; activeIndex = null; render(); }
+    function resetTimer(idx) {
+      if (activeIndex === idx) { clearInterval(ticker); activeIndex = null; }
+      items[idx].elapsed = 0; items[idx].state = 'ready'; render();
+    }
+
+    function lineFor(it) {
+      const t = it.elapsed > 0 ? formatSecs(it.elapsed) : '未计时';
+      return `第 ${it.num} 题（ID ${it.id}）：${it.answer || '（未填）'}｜把握：${it.conf || '未选'}｜用时 ${t}`;
+    }
+
+    function generateReportText() {
+      const lines = ['【偏导组合 · 7 题作答】'];
+      items.forEach(it => lines.push(lineFor(it)));
+      lines.push('总用时: ' + formatSecs(items.reduce((a, it) => a + it.elapsed, 0)));
+      return lines.join('\n');
+    }
+
+    function copyText(text) {
+      const drawer = document.getElementById('exportDrawer');
+      const drawerText = document.getElementById('drawerText');
+      drawerText.value = text;
+      drawer.classList.remove('hidden');
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showToast).catch(selectDrawerText);
+      } else {
+        selectDrawerText();
+      }
+    }
+
+    function exportAndCopy() { copyText(generateReportText()); }
+    function copyOne(idx) { copyText(lineFor(items[idx])); }
+
+    function selectDrawerText() {
+      const drawerText = document.getElementById('drawerText');
+      drawerText.focus();
+      drawerText.select();
+      try { document.execCommand('copy'); showToast(); } catch (err) { /* manual copy */ }
+    }
+
+    function showToast() {
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    render();
+  </script>
+</body>
+</html>
